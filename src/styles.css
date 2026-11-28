@@ -1,0 +1,154 @@
+@import 'tailwindcss';
+
+/* ---------- Tokens ---------- */
+:root {
+  --ground: #f6f7f9;
+  --surface: #ffffff;
+  --sunk: #eef0f3;
+  --ink: #14171c;
+  --muted: #5b6472;
+  --line: #dde1e7;
+  --accent: #1f4fd1;
+  --accent-ink: #ffffff;
+  --flag: #b45309;
+  --good: #15803d;
+  --bad: #b42318;
+  --mark: #fde68a;
+  --focus: #1f4fd1;
+  --shadow: 0 1px 2px rgb(15 23 42 / 0.06), 0 8px 24px rgb(15 23 42 / 0.06);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --ground: #0f1216;
+    --surface: #171b21;
+    --sunk: #1e232b;
+    --ink: #e8ebf0;
+    --muted: #9aa3b2;
+    --line: #2a313b;
+    --accent: #7c9cff;
+    --accent-ink: #0b1020;
+    --flag: #f0a54a;
+    --good: #4ade80;
+    --bad: #f87171;
+    --mark: #6b5a12;
+    --focus: #9db4ff;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.3);
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --ground: #0f1216;
+  --surface: #171b21;
+  --sunk: #1e232b;
+  --ink: #e8ebf0;
+  --muted: #9aa3b2;
+  --line: #2a313b;
+  --accent: #7c9cff;
+  --accent-ink: #0b1020;
+  --flag: #f0a54a;
+  --good: #4ade80;
+  --bad: #f87171;
+  --mark: #6b5a12;
+  --focus: #9db4ff;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.3);
+  color-scheme: dark;
+}
+
+/* Reading size, chosen by the student in the exam's settings */
+:root { --read: 1.0625rem; }
+:root[data-text='large'] { --read: 1.25rem; }
+:root[data-text='xl'] { --read: 1.45rem; }
+
+@theme {
+  --color-ground: var(--ground);
+  --color-surface: var(--surface);
+  --color-sunk: var(--sunk);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-flag: var(--flag);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Inter Variable', ui-sans-serif, sans-serif;
+  --font-serif: 'Source Serif 4 Variable', Georgia, serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+}
+
+html, body, #root { height: 100%; }
+body {
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Tinted pairs for categories and states, derived from the theme */
+.tint-accent { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: color-mix(in srgb, var(--accent) 80%, var(--ink)); }
+.tint-flag { background: color-mix(in srgb, var(--flag) 14%, var(--surface)); color: color-mix(in srgb, var(--flag) 80%, var(--ink)); }
+.tint-good { background: color-mix(in srgb, var(--good) 12%, var(--surface)); color: color-mix(in srgb, var(--good) 80%, var(--ink)); }
+.tint-bad { background: color-mix(in srgb, var(--bad) 12%, var(--surface)); color: color-mix(in srgb, var(--bad) 80%, var(--ink)); }
+.tint-muted { background: var(--sunk); color: var(--muted); }
+
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+
+/* ---------- Rendered pack text ---------- */
+.prose-exam { font-family: var(--font-serif); font-size: var(--read); line-height: 1.65; }
+.prose-exam p { margin: 0 0 0.85em; }
+.prose-exam p:last-child { margin-bottom: 0; }
+.prose-exam h1, .prose-exam h2, .prose-exam h3 { font-family: var(--font-sans); font-weight: 650; margin: 1.1em 0 0.5em; line-height: 1.3; }
+.prose-exam h1 { font-size: 1.25em; } .prose-exam h2 { font-size: 1.12em; } .prose-exam h3 { font-size: 1em; }
+.prose-exam ul, .prose-exam ol { padding-left: 1.4em; margin: 0 0 0.85em; }
+.prose-exam ul { list-style: disc; } .prose-exam ol { list-style: decimal; }
+.prose-exam code { font-family: var(--font-mono); font-size: 0.88em; background: var(--sunk); padding: 0.1em 0.35em; border-radius: 4px; }
+.prose-exam pre { font-family: var(--font-mono); font-size: 0.85em; background: var(--sunk); padding: 0.8em 1em; border-radius: 8px; overflow-x: auto; margin: 0 0 0.85em; line-height: 1.5; }
+.prose-exam pre code { background: none; padding: 0; }
+.prose-exam table { border-collapse: collapse; margin: 0 0 0.85em; font-family: var(--font-sans); font-size: 0.9em; }
+.prose-exam th, .prose-exam td { border: 1px solid var(--line); padding: 0.35em 0.7em; text-align: left; }
+.prose-exam th { background: var(--sunk); font-weight: 600; }
+.prose-exam blockquote { border-left: 3px solid var(--line); padding-left: 1em; color: var(--muted); }
+.prose-exam img { max-width: 100%; height: auto; }
+.prose-exam .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.2em 0; }
+.prose-exam .line-num { counter-increment: line; }
+
+/* Highlights the student makes */
+mark.ep-hl { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1px; box-decoration-break: clone; -webkit-box-decoration-break: clone; cursor: pointer; }
+
+/* Eliminated options: the strike is drawn whole, no animation needed to read it */
+.struck .opt-text { text-decoration: line-through; text-decoration-thickness: 2px; color: var(--muted); }
+
+/* MathLive field */
+math-field { font-size: 1.35rem; width: 100%; padding: 0.5rem 0.75rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); --caret-color: var(--accent); --selection-background-color: color-mix(in srgb, var(--accent) 25%, transparent); --contains-highlight-background-color: transparent; }
+math-field:focus-within { outline: 2px solid var(--focus); outline-offset: 1px; }
+math-field::part(menu-toggle) { display: none; }
+
+/* CodeMirror */
+.cm-editor { font-size: 0.92rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.cm-editor.cm-focused { outline: 2px solid var(--focus); outline-offset: 1px; }
+.cm-scroller { font-family: var(--font-mono) !important; }
+.cm-gutters { background: var(--sunk) !important; border-right: 1px solid var(--line) !important; color: var(--muted) !important; border-radius: 10px 0 0 10px; }
+.cm-content { caret-color: var(--ink); }
+.cm-activeLine { background: color-mix(in srgb, var(--accent) 5%, transparent) !important; }
+.cm-activeLineGutter { background: transparent !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; }
+}
+
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+
+/* Full-bleed alternating band without a card edge */
+.band { box-shadow: 0 0 0 100vmax var(--surface); clip-path: inset(0 -100vmax); background: var(--surface); }

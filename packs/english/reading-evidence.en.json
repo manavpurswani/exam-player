@@ -1,0 +1,177 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.english.reading-evidence",
+  "title": "Reading: main ideas, evidence and inference",
+  "subject": "English",
+  "level": "Upper secondary",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [{ "name": "Exam Player contributors" }],
+  "license": "CC-BY-SA-4.0",
+  "description": "Two original passages, one informational and one literary, with questions on central ideas, word meaning, evidence and inference, and a short written response.",
+  "tags": ["reading", "comprehension", "evidence", "inference", "writing"],
+  "instructions": "Each passage appears beside its questions. Select text in a passage to highlight it, and use **ABC** to cross out choices you have ruled out.",
+  "stimuli": [
+    {
+      "id": "bees",
+      "title": "Passage 1: City bees",
+      "body": "Bees that forage in cities often find more kinds of flowers than bees on nearby farms, where a single crop can cover every field for miles. In one study, researchers collected pollen from hives placed in gardens, parks and rooftops across a mid-sized city, and from hives on the surrounding farmland. Under the microscope, the urban samples contained pollen from roughly twice as many plant species.\n\nThat variety matters. A colony that feeds on one crop eats well for a few weeks while that crop is in bloom and then faces a long gap. City bees, by contrast, move from cherry blossom in spring to lime trees in early summer and to garden lavender and ivy in the autumn. The researchers found that urban colonies stored food more steadily across the season.\n\nNone of this makes the city a paradise. Urban hives face pesticides on lawns, heat from pavement and competition when too many beekeepers crowd one neighbourhood. But the study suggests that a patchwork of small, unplanned green spaces, from window boxes to the weeds along railway lines, can add up to something a single vast field cannot offer."
+    },
+    {
+      "id": "harbour",
+      "title": "Passage 2: The harbour light",
+      "body": "Every evening at six, Ines climbed the ninety-one steps of the harbour light, though the lamp had run on a timer for eleven years. Her nephew had shown her the switch box twice. \"It doesn't need you, Tía,\" he said, not unkindly, the second time.\n\nShe went anyway. At the top she wiped the salt from the glass with the same grey cloth, checked the logbook no inspector had opened since the timer arrived, and wrote the date and the words *light lit* in her slanting hand. Below her the fishing boats came in one by one, their engines softening as they reached the breakwater.\n\nOn the night of the storm the power failed across the whole coast. The timer clicked uselessly in the dark. Ines was already halfway up the stairs, the old brass lantern swinging from her wrist, before anyone in the village thought to wonder whether the light would come on at all."
+    }
+  ],
+  "sections": [
+    {
+      "id": "reading",
+      "title": "Reading",
+      "minutes": 25,
+      "calculator": "none",
+      "instructions": "Nine questions, 25 minutes. Questions 1 to 5 refer to Passage 1. Questions 6 to 9 refer to Passage 2.",
+      "questions": [
+        {
+          "id": "re-q1",
+          "type": "choice",
+          "stimulus": "bees",
+          "prompt": "Which choice best states the main idea of Passage 1?",
+          "points": 1,
+          "options": [
+            { "id": "a", "text": "Cities are safer places than farms for honeybees to live." },
+            { "id": "b", "text": "Varied urban green spaces can give bees a more diverse and steady food supply than farmland." },
+            { "id": "c", "text": "Farmers should plant more kinds of crops to protect bees." },
+            { "id": "d", "text": "Too many beekeepers in cities are harming bee colonies." }
+          ],
+          "answer": ["b"],
+          "explanation": "The passage reports more pollen variety in cities and steadier food storage, and ends by saying small green spaces add up to something a single field cannot offer. Choice A is contradicted by the third paragraph."
+        },
+        {
+          "id": "re-q2",
+          "type": "choice",
+          "stimulus": "bees",
+          "prompt": "As used in the second paragraph, \"gap\" most nearly means",
+          "points": 1,
+          "options": [
+            { "id": "a", "text": "an opening in a fence" },
+            { "id": "b", "text": "a difference in opinion" },
+            { "id": "c", "text": "a period without enough food" },
+            { "id": "d", "text": "a space between two fields" }
+          ],
+          "answer": ["c"],
+          "explanation": "The colony \"eats well\" while the crop blooms and then \"faces a long gap\": a time when food is scarce."
+        },
+        {
+          "id": "re-q3",
+          "type": "choice",
+          "stimulus": "bees",
+          "prompt": "Which finding from the study most directly supports the claim that variety \"matters\" for colonies?",
+          "points": 1,
+          "options": [
+            { "id": "a", "text": "Hives were placed in gardens, parks and rooftops." },
+            { "id": "b", "text": "Urban samples contained pollen from about twice as many species." },
+            { "id": "c", "text": "Urban colonies stored food more steadily across the season." },
+            { "id": "d", "text": "Urban hives face heat from pavement." }
+          ],
+          "answer": ["c"],
+          "explanation": "B shows that city bees have more variety. C shows that the variety has an effect on the colony, which is the claim being supported."
+        },
+        {
+          "id": "re-q4",
+          "type": "choice",
+          "stimulus": "bees",
+          "prompt": "The third paragraph mainly serves to",
+          "points": 1,
+          "options": [
+            { "id": "a", "text": "reject the study's conclusion" },
+            { "id": "b", "text": "acknowledge drawbacks while keeping the main point" },
+            { "id": "c", "text": "introduce a second, unrelated study" },
+            { "id": "d", "text": "describe how to start an urban hive" }
+          ],
+          "answer": ["b"],
+          "explanation": "\"None of this makes the city a paradise\" concedes problems, and \"But the study suggests…\" returns to the main point."
+        },
+        {
+          "id": "re-q5",
+          "type": "text",
+          "stimulus": "bees",
+          "prompt": "Name **one** example the passage gives of an \"unplanned\" green space. Answer in two words or fewer.",
+          "points": 1,
+          "accept": ["window boxes", "window box", "weeds", "railway weeds", "railway lines", "railway line"],
+          "explanation": "The passage names window boxes and the weeds along railway lines."
+        },
+        {
+          "id": "re-q6",
+          "type": "choice",
+          "stimulus": "harbour",
+          "prompt": "Why does Ines keep climbing to the light each evening?",
+          "points": 1,
+          "options": [
+            { "id": "a", "text": "She doesn't trust the timer to work." },
+            { "id": "b", "text": "Her nephew asks her to check it." },
+            { "id": "c", "text": "The passage suggests it is a habit and a duty she still values." },
+            { "id": "d", "text": "An inspector requires the logbook to be signed." }
+          ],
+          "answer": ["c"],
+          "explanation": "She goes \"anyway\" and repeats the same small rituals; nothing in the text says she distrusts the timer. The logbook has not been opened by an inspector in years."
+        },
+        {
+          "id": "re-q7",
+          "type": "choice",
+          "stimulus": "harbour",
+          "prompt": "The nephew's comment, \"It doesn't need you, Tía,\" is best described as",
+          "points": 1,
+          "options": [
+            { "id": "a", "text": "a cruel insult" },
+            { "id": "b", "text": "gentle but dismissive" },
+            { "id": "c", "text": "a warning about danger" },
+            { "id": "d", "text": "a joke they both enjoy" }
+          ],
+          "answer": ["b"],
+          "explanation": "The narrator says he said it \"not unkindly\", yet the words dismiss her role."
+        },
+        {
+          "id": "re-q8",
+          "type": "choice",
+          "stimulus": "harbour",
+          "prompt": "Which detail best prepares the reader for the ending?",
+          "points": 1,
+          "options": [
+            { "id": "a", "text": "The lamp has run on a timer for eleven years." },
+            { "id": "b", "text": "The boats' engines soften near the breakwater." },
+            { "id": "c", "text": "She writes the date in a slanting hand." },
+            { "id": "d", "text": "The timer depends on a power supply." }
+          ],
+          "answer": ["a"],
+          "explanation": "Establishing early that the light depends entirely on the timer sets up the storm, when the timer fails and only Ines can light it. D is true by implication but isn't a detail the passage gives before the storm."
+        },
+        {
+          "id": "re-q9",
+          "type": "long",
+          "stimulus": "harbour",
+          "prompt": "How does the writer use small, repeated actions to develop Ines's character? Refer closely to the passage.",
+          "points": 6,
+          "wordLimit": 250,
+          "rubric": [
+            { "id": "idea", "title": "Insight into character", "levels": [
+              { "points": 0, "descriptor": "No relevant point about Ines" },
+              { "points": 1, "descriptor": "A simple point (she is stubborn, she likes the lighthouse)" },
+              { "points": 2, "descriptor": "A developed point, e.g. her rituals show loyalty and readiness that the ending rewards" }
+            ] },
+            { "id": "evidence", "title": "Use of evidence", "levels": [
+              { "points": 0, "descriptor": "No reference to the text" },
+              { "points": 1, "descriptor": "General reference or long, unexplained quotation" },
+              { "points": 2, "descriptor": "Short, precise quotations or references (the cloth, the logbook, \"light lit\")" }
+            ] },
+            { "id": "method", "title": "Comments on the writer's method", "levels": [
+              { "points": 0, "descriptor": "Retells the story only" },
+              { "points": 1, "descriptor": "Notices repetition or routine" },
+              { "points": 2, "descriptor": "Explains the effect of the repetition, e.g. how routine builds to the final reversal" }
+            ] }
+          ],
+          "modelAnswer": "The writer builds Ines through routine rather than description. She climbs \"every evening at six\" although \"the lamp had run on a timer for eleven years\", and she repeats the same gestures: wiping the glass \"with the same grey cloth\" and writing \"*light lit*\" in a logbook no one reads. These details make her seem old-fashioned, even unnecessary, which her nephew gently says out loud.\n\nThe repetition pays off in the final paragraph. When the power fails, the habit everyone thought pointless becomes readiness: she is \"already halfway up the stairs\" before anyone else has thought about the light. The small actions show loyalty and quiet competence, and the ending reverses the nephew's judgement."
+        }
+      ]
+    }
+  ]
+}

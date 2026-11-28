@@ -1,0 +1,123 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.physics.mecanica-fuerzas-es",
+  "title": "Mecánica: fuerzas y movimiento",
+  "subject": "Física",
+  "level": "Secundaria superior",
+  "language": "es",
+  "version": "1.0.0",
+  "authors": [{ "name": "Colaboradores de Exam Player" }],
+  "license": "CC-BY-SA-4.0",
+  "description": "Cinemática con aceleración constante, leyes de Newton, caída libre y planos inclinados. Con calculadora científica.",
+  "tags": ["física", "mecánica", "newton", "cinemática"],
+  "instructions": "Una sección de 30 minutos con calculadora científica. Usa $g = 9{,}8$ m/s² salvo que se indique otra cosa. Puedes escribir decimales con coma o con punto.",
+  "sections": [
+    {
+      "id": "mec",
+      "title": "Fuerzas y movimiento",
+      "minutes": 30,
+      "calculator": "scientific",
+      "instructions": "Ocho preguntas, 30 minutos. Tienes una hoja de fórmulas en **Reference**, en la barra superior.",
+      "reference": "**Cinemática (aceleración constante)**\n\n$v = v_0 + at$\n\n$x = v_0 t + \\tfrac{1}{2}at^2$\n\n$v^2 = v_0^2 + 2ax$\n\n**Dinámica**\n\n$F_{neta} = ma$\n\n$P = mg$, con $g = 9{,}8$ m/s²\n\nEn un plano inclinado sin rozamiento: $a = g\\sin\\theta$",
+      "questions": [
+        {
+          "id": "mf-q1",
+          "type": "numeric",
+          "prompt": "Un auto parte del reposo y acelera de forma constante a $3$ m/s² durante $6$ s. ¿Qué distancia recorre en ese tiempo?",
+          "points": 1,
+          "answer": 54,
+          "tolerance": 0.5,
+          "unit": "m",
+          "explanation": "$x = \\tfrac{1}{2}at^2 = \\tfrac{1}{2}(3)(6^2) = 54$ m."
+        },
+        {
+          "id": "mf-q2",
+          "type": "numeric",
+          "prompt": "Sobre un cuerpo de $5$ kg actúa una fuerza neta de $20$ N. ¿Cuál es su aceleración?",
+          "points": 1,
+          "answer": 4,
+          "unit": "m/s²",
+          "explanation": "$a = F/m = 20/5 = 4$ m/s²."
+        },
+        {
+          "id": "mf-q3",
+          "type": "choice",
+          "prompt": "Si se duplica la masa de un objeto y la fuerza neta sobre él no cambia, su aceleración",
+          "points": 1,
+          "options": [
+            { "id": "a", "text": "se duplica" },
+            { "id": "b", "text": "no cambia" },
+            { "id": "c", "text": "se reduce a la mitad" },
+            { "id": "d", "text": "se reduce a la cuarta parte" }
+          ],
+          "answer": ["c"],
+          "explanation": "Con $F$ fija, $a = F/m$ es inversamente proporcional a la masa."
+        },
+        {
+          "id": "mf-q4",
+          "type": "numeric",
+          "prompt": "Se deja caer una piedra desde $20$ m de altura. Sin tener en cuenta el aire, ¿con qué rapidez llega al suelo? Redondea a una cifra decimal.",
+          "points": 2,
+          "answer": 19.8,
+          "tolerance": 0.06,
+          "unit": "m/s",
+          "explanation": "$v^2 = 2gh = 2(9{,}8)(20) = 392$, así que $v = \\sqrt{392} \\approx 19{,}8$ m/s."
+        },
+        {
+          "id": "mf-q5",
+          "type": "numeric",
+          "prompt": "¿Cuál es el peso, en la Tierra, de una persona de $70$ kg?",
+          "points": 1,
+          "answer": 686,
+          "tolerance": 1,
+          "unit": "N",
+          "explanation": "$P = mg = 70 \\times 9{,}8 = 686$ N."
+        },
+        {
+          "id": "mf-q6",
+          "type": "choice",
+          "prompt": "Una nadadora empuja la pared de la piscina con los pies y sale hacia adelante. ¿Qué ley explica mejor este movimiento?",
+          "points": 1,
+          "options": [
+            { "id": "a", "text": "Primera ley de Newton (inercia)" },
+            { "id": "b", "text": "Segunda ley de Newton ($F = ma$) únicamente" },
+            { "id": "c", "text": "Tercera ley de Newton (acción y reacción)" },
+            { "id": "d", "text": "Ley de gravitación universal" }
+          ],
+          "answer": ["c"],
+          "explanation": "Ella ejerce una fuerza sobre la pared y la pared ejerce sobre ella una fuerza igual y opuesta, que la impulsa."
+        },
+        {
+          "id": "mf-q7",
+          "type": "numeric",
+          "prompt": "Un bloque se desliza por un plano inclinado $30°$ sin rozamiento. ¿Cuál es su aceleración a lo largo del plano?",
+          "points": 2,
+          "answer": 4.9,
+          "tolerance": 0.05,
+          "unit": "m/s²",
+          "explanation": "$a = g\\sin\\theta = 9{,}8 \\times \\sin 30° = 9{,}8 \\times 0{,}5 = 4{,}9$ m/s². Cuidado: la calculadora debe estar en grados (DEG)."
+        },
+        {
+          "id": "mf-q8",
+          "type": "long",
+          "prompt": "Cuando un autobús frena de golpe, los pasajeros de pie se inclinan hacia adelante. Explica por qué, usando las leyes de Newton.",
+          "points": 4,
+          "wordLimit": 120,
+          "rubric": [
+            { "id": "ley", "title": "Identifica la ley", "levels": [
+              { "points": 0, "descriptor": "No menciona la inercia ni la primera ley" },
+              { "points": 1, "descriptor": "Menciona la inercia sin explicarla" },
+              { "points": 2, "descriptor": "Explica que un cuerpo mantiene su velocidad si no actúa una fuerza neta sobre él" }
+            ] },
+            { "id": "aplica", "title": "Aplica la ley a la situación", "levels": [
+              { "points": 0, "descriptor": "Sin aplicación" },
+              { "points": 1, "descriptor": "Dice que el autobús frena y la persona no" },
+              { "points": 2, "descriptor": "Explica que la fuerza de frenado actúa sobre el autobús y los pies, no sobre el cuerpo superior, que sigue avanzando" }
+            ] }
+          ],
+          "modelAnswer": "Por la **primera ley de Newton**, un cuerpo mantiene su velocidad salvo que una fuerza neta actúe sobre él. Al frenar, la fuerza de frenado detiene el autobús y, por el rozamiento, los pies del pasajero. La parte superior del cuerpo no recibe esa fuerza al mismo tiempo, así que sigue moviéndose hacia adelante a la velocidad anterior: por eso el pasajero se inclina."
+        }
+      ]
+    }
+  ]
+}

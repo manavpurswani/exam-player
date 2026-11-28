@@ -1,0 +1,48 @@
+{
+  "name": "exam-player",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node scripts/build-library.mjs && vite",
+    "build": "node scripts/build-library.mjs && tsc -p . && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "validate": "node scripts/build-library.mjs --check",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/lang-python": "^6.2.1",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.2",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "@fontsource-variable/source-serif-4": "^5.3.1",
+    "codemirror": "^6.0.2",
+    "dompurify": "^3.5.0",
+    "framer-motion": "^14.14.0",
+    "idb": "^8.0.4",
+    "katex": "^0.19.1",
+    "lz-string": "^1.5.0",
+    "marked": "^18.3.0",
+    "mathjs": "^15.3.0",
+    "mathlive": "^0.111.4",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react-swc": "^4.3.3",
+    "fake-indexeddb": "^6.2.8",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.3.8",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^4.1.12"
+  }
+}
