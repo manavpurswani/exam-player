@@ -70,10 +70,24 @@ describe('maths equivalence', () => {
     expect(mathEquivalent('2e^{2x}\\left(x+1\\right)+e^{2x}', 'e^{2x}(2x+3)')).toBe(true);
     expect(mathEquivalent('\\cos x\\cdot x^2+2x\\sin x', '2x\\sin x+x^2\\cos x')).toBe(true);
   });
+  it('handles logs, roots, powers of functions, products and equations', () => {
+    expect(mathEquivalent('\\ln x', '\\ln x')).toBe(true);
+    expect(mathEquivalent('\\sqrt{x}', 'x^{1/2}')).toBe(true);
+    expect(mathEquivalent('\\arcsin x', '\\arcsin x')).toBe(true);
+    expect(mathEquivalent('xy', 'yx', ['x', 'y'])).toBe(true);
+    expect(mathEquivalent('\\sin^2 x+\\cos^2 x', '1')).toBe(true);
+    expect(mathEquivalent('\\log_2 8', '3')).toBe(true);
+    expect(mathEquivalent('3=x', 'x=3')).toBe(true);
+    expect(mathEquivalent('2x=6', 'x=3')).toBe(true);
+    expect(mathEquivalent('x^2+y^2=1', 'y^2+x^2=1', ['x', 'y'])).toBe(true);
+    expect(mathEquivalent('x+10^{-9}', 'x')).toBe(false);
+    expect(mathEquivalent('x=4', 'x=3')).toBe(false);
+  });
+
   it('rejects different expressions and junk', () => {
     expect(mathEquivalent('2x+1', '2x+2')).toBe(false);
     expect(mathEquivalent('x=3', 'y=3', ['x', 'y'])).toBe(false);
-    expect(mathEquivalent('\\unknown{x}', 'x')).toBe(false);
+    expect(mathEquivalent('\\unknown{x}', 'x')).toBe(null);
     expect(mathEquivalent('', 'x')).toBe(false);
   });
 });

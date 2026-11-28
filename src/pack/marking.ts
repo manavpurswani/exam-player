@@ -69,7 +69,10 @@ export function autoMark(q: Question, r: Response | undefined): Mark | null {
     }
     case 'math': {
       if (r?.kind !== 'math' || !r.latex.trim()) return zero;
-      return q.accept.some((a) => mathEquivalent(r.latex, a, q.variables ?? ['x'])) ? full : zero;
+      const results = q.accept.map((a) => mathEquivalent(r.latex, a, q.variables ?? ['x']));
+      if (results.includes(true)) return full;
+      // Notation the checker can't evaluate goes to a person instead of scoring zero.
+      return results.includes(null) ? null : zero;
     }
     case 'long':
       return isAnswered(r) ? null : zero;

@@ -69,15 +69,38 @@ export function latexToExpr(latex: string): string {
         out += n ? `nthRoot(${latexToExpr(a)}, ${latexToExpr(n)})` : `sqrt(${latexToExpr(a)})`;
         i = j;
       } else if (FUNCS[name]) {
-        // \sin^2 x  ->  sin(x)^2 is rare in answers; support \sin x and \sin(x)
-        while (s[i] === ' ') i++;
-        if (s[i] === '(' || s.startsWith('\\left(', i)) {
-          out += ` ${FUNCS[name]}`;
-        } else {
-          const [a, j] = readArg(s, i);
-          out += ` ${FUNCS[name]}(${latexToExpr(a)})`;
+        // \log_b x  ->  log(x, b)
+        let base = '';
+        if (name === 'log' && s[i] === '_') {
+          const [b, j] = readArg(s, i + 1);
+          base = latexToExpr(b);
           i = j;
         }
+        // \sin^2 x  ->  (sin(x))^(2)
+        let power = '';
+        if (s[i] === '^') {
+          const [p, j] = readArg(s, i + 1);
+          power = latexToExpr(p);
+          i = j;
+        }
+        while (s[i] === ' ') i++;
+        let arg: string;
+        if (s[i] === '(') {
+          let depth = 0;
+          let j = i;
+          for (; j < s.length; j++) {
+            if (s[j] === '(') depth++;
+            else if (s[j] === ')' && --depth === 0) break;
+          }
+          arg = s.slice(i + 1, j);
+          i = j + 1;
+        } else {
+          const [a, j] = readArg(s, i);
+          arg = a;
+          i = j;
+        }
+        const fn = base ? `log(${latexToExpr(arg)}, ${base})` : `${FUNCS[name]}(${latexToExpr(arg)})`;
+        out += power ? ` (${fn})^(${power})` : ` ${fn}`;
       } else {
         throw new Error(`unsupported \\${name}`);
       }
@@ -87,7 +110,7 @@ export function latexToExpr(latex: string): string {
     if (ch === '^' || ch === '_') {
       const [a, j] = readArg(s, i + 1);
       if (ch === '^') out += `^(${latexToExpr(a)})`;
-      // subscripts are dropped (x_1 is treated as x1 below is out of scope)
+      // subscripts on plain symbols are dropped
       i = j;
       continue;
     }
@@ -101,13 +124,21 @@ export function latexToExpr(latex: string): string {
   return out.replace(/\)\s*\(/g, ')*(').replace(/(^|[^a-zA-Z])([a-zA-Z])\s*\(/g, (m, pre, v) => (FUNCS[v] ? m : `${pre}${v}*(`));
 }
 
+const KNOWN = new Set(['pi', 'e', 'sqrt', 'nthRoot', 'log', 'log10', 'exp', 'Infinity', ...Object.values(FUNCS)]);
+
+/** "xy" with variables x and y means x*y, not one unknown called xy. */
+function splitVariables(expr: string, vars: string[]): string {
+  const single = new Set(vars.filter((v) => v.length === 1));
+  return expr.replace(/[a-zA-Z]{2,}/g, (word) => (!KNOWN.has(word) && [...word].every((c) => single.has(c)) ? [...word].join('*') : word));
+}
+
 function splitEquation(latex: string): { lhs?: string; rhs: string } {
   const parts = latex.split('=');
   if (parts.length === 2) return { lhs: parts[0].trim(), rhs: parts[1].trim() };
   return { rhs: latex };
 }
 
-/** Deterministic pseudo-random points so marking is reproducible. */
+/** Deterministic points so marking is reproducible. Half are positive, so logs and roots get real values. */
 function* points(vars: string[], n: number) {
   let seed = 12345;
   const rnd = () => {
@@ -116,36 +147,69 @@ function* points(vars: string[], n: number) {
   };
   for (let k = 0; k < n; k++) {
     const scope: Record<string, number> = {};
-    for (const v of vars) scope[v] = Math.round((rnd() * 6 - 3) * 1000) / 1000 || 0.37;
+    for (const v of vars) {
+      const r = k % 2 === 0 ? 0.1 + rnd() * 2.9 : rnd() * 6 - 3;
+      scope[v] = Math.round(r * 1000) / 1000 || 0.37;
+    }
     yield scope;
   }
 }
 
-export function mathEquivalent(answerLatex: string, acceptLatex: string, vars: string[] = ['x']): boolean {
-  try {
-    const a = splitEquation(answerLatex);
-    const b = splitEquation(acceptLatex);
-    if (b.lhs && a.lhs && a.lhs.replace(/\s/g, '') !== b.lhs.replace(/\s/g, '')) return false;
-    const fa = compile(latexToExpr(a.rhs));
-    const fb = compile(latexToExpr(b.rhs));
-    let compared = 0;
-    for (const scope of points(vars, 24)) {
-      let va: unknown, vb: unknown;
-      try {
-        va = fa.evaluate({ ...scope });
-        vb = fb.evaluate({ ...scope });
-      } catch {
-        continue;
-      }
-      if (typeof va !== 'number' || typeof vb !== 'number') return false;
-      if (!Number.isFinite(va) || !Number.isFinite(vb)) continue;
-      const tol = 1e-6 * Math.max(1, Math.abs(va), Math.abs(vb));
-      if (Math.abs(va - vb) > tol) return false;
-      compared++;
-      if (compared >= 8) break;
+type Evaluator = (scope: Record<string, number>) => number | null;
+
+function evaluator(latex: string, vars: string[]): Evaluator {
+  const f = compile(splitVariables(latexToExpr(latex), vars));
+  return (scope) => {
+    try {
+      const v = f.evaluate({ ...scope });
+      return typeof v === 'number' && Number.isFinite(v) ? v : null; // complex or undefined here: skip this point
+    } catch {
+      return null;
     }
-    return compared >= 3;
+  };
+}
+
+/**
+ * true: equivalent. false: different. null: the answer uses notation the
+ * checker can't evaluate, so a person should mark it rather than the
+ * student silently losing the marks.
+ */
+export function mathEquivalent(answerLatex: string, acceptLatex: string, vars: string[] = ['x']): boolean | null {
+  if (!answerLatex.trim()) return false;
+  const a = splitEquation(answerLatex);
+  const b = splitEquation(acceptLatex);
+  if (Boolean(a.lhs) !== Boolean(b.lhs)) return false;
+  let fa: Evaluator, fb: Evaluator;
+  try {
+    // Equations compare (lhs - rhs) up to a constant factor, so x=3 matches 3=x and 2x=6.
+    fa = a.lhs ? evaluator(`(${a.lhs})-(${a.rhs})`, vars) : evaluator(a.rhs, vars);
+  } catch {
+    return null;
+  }
+  try {
+    fb = b.lhs ? evaluator(`(${b.lhs})-(${b.rhs})`, vars) : evaluator(b.rhs, vars);
   } catch {
     return false;
   }
+  const equation = Boolean(a.lhs);
+  let ratio: number | null = null;
+  let compared = 0;
+  for (const scope of points(vars, 40)) {
+    const va = fa(scope);
+    const vb = fb(scope);
+    if (va === null || vb === null) continue;
+    const tol = 1e-11 * Math.max(1, Math.abs(va), Math.abs(vb));
+    if (equation) {
+      if (Math.abs(vb) < tol) {
+        if (Math.abs(va) > tol) return false;
+      } else {
+        const r = va / vb;
+        if (ratio === null) ratio = r;
+        if (Math.abs(r - ratio) > 1e-9 * Math.max(1, Math.abs(ratio)) || ratio === 0) return false;
+      }
+    } else if (Math.abs(va - vb) > tol) return false;
+    compared++;
+    if (compared >= 10) break;
+  }
+  return compared >= 3 ? true : null;
 }
