@@ -5,6 +5,7 @@ import { renderMarkdown } from '../lib/md';
 import { href } from '../lib/router';
 import { Chip, LinkButton, Page } from '../ui/kit';
 import { FlagIcon } from '../exam/icons';
+import { PenTick, PenUnderline } from '../ui/pen';
 
 /* ---------- Hero demo: the real exam screen, one student action per step ---------- */
 
@@ -124,7 +125,7 @@ function MathDemo() {
         <Chip tone="accent">Section 2 · Graphing calculator</Chip>
       </div>
       <div className="rounded-xl border-2 border-accent px-4 py-2 prose-exam" dangerouslySetInnerHTML={{ __html: html }} />
-      <p className="mt-3 text-sm text-good">Accepted. Equivalent forms like x(2 sin x + x cos x) are marked right too.</p>
+      <p className="mt-3 flex items-start gap-2 text-sm"><PenTick className="mt-[-2px] size-6" /><span><span className="font-semibold text-pen">Marked right.</span> Equivalent forms like x(2 sin x + x cos x) are accepted too.</span></p>
     </div>
   );
 }
@@ -273,9 +274,7 @@ export function Home() {
         <motion.div initial={{ y: 10 }} animate={{ y: 0 }} transition={{ duration: 0.25, ease: 'easeOut' }}>
           <h1 className="font-display text-5xl font-semibold leading-[1.03] tracking-tight sm:text-6xl">
             Sit the exam{' '}
-            <span className="whitespace-nowrap" style={{ backgroundImage: 'linear-gradient(transparent 58%, var(--mark) 58%, var(--mark) 92%, transparent 92%)' }}>
-              before the exam.
-            </span>
+            <PenUnderline>before the exam.</PenUnderline>
           </h1>
           <p className="mt-5 max-w-md text-lg text-muted">Timed, on-screen practice that feels like the real thing. Open question packs, any subject, any language. Free, and it works offline.</p>
           <div className="mt-7 flex flex-wrap gap-3">

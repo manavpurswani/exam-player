@@ -9,6 +9,7 @@ import { href } from '../lib/router';
 import { getAttempt, saveAttempt } from '../store/db';
 import { Button, Card, Chip, Empty, fmtShort, LinkButton, Page, Skeleton } from '../ui/kit';
 import { QuestionReview } from './Review';
+import { PenCircle } from '../ui/pen';
 
 export const HABIT_COPY: Record<Habit['id'], { label: string; title: (n: number) => string; body: string }> = {
   rushing: {
@@ -212,10 +213,13 @@ export function Results({ id }: { id: string }) {
       <div className="mt-8 grid gap-4 md:grid-cols-[1.1fr_1fr]">
         <Card className="p-6">
           <p className="text-sm text-muted">Score</p>
-          <p className="mt-1 flex items-baseline gap-2">
-            <span className="num text-5xl font-semibold tracking-tight">{score.points}</span>
-            <span className="num text-xl text-muted">/ {score.max}</span>
-            <span className="num ml-2 text-lg font-medium">{pct}%</span>
+          <p className="mt-1 flex items-center gap-3">
+            {/* Circled in red pen, like the total on a marked script */}
+            <PenCircle className="-ml-3">
+              <span className="num text-5xl font-semibold tracking-tight">{score.points}</span>
+              <span className="num ml-2 text-xl text-muted">/ {score.max}</span>
+            </PenCircle>
+            <span className="num text-lg font-medium text-pen">{pct}%</span>
           </p>
           {score.pending.length > 0 && (
             <p className="mt-2 text-sm text-flag">

@@ -8,8 +8,11 @@
   --ink: #14171c;
   --muted: #5b6472;
   --line: #dde1e7;
-  --accent: #1f4fd1;
+  --accent: #2440b3;
   --accent-ink: #ffffff;
+  /* The examiner's red pen: marks, ticks and circled scores. Never a button colour. */
+  --pen: #d22f27;
+  --grid: color-mix(in srgb, #2440b3 9%, transparent);
   --flag: #b45309;
   --good: #15803d;
   --bad: #b42318;
@@ -27,8 +30,10 @@
     --ink: #e8ebf0;
     --muted: #9aa3b2;
     --line: #2a313b;
-    --accent: #7c9cff;
+    --accent: #8fa2ff;
     --accent-ink: #0b1020;
+    --pen: #ff6a5c;
+    --grid: color-mix(in srgb, #8fa2ff 7%, transparent);
     --flag: #f0a54a;
     --good: #4ade80;
     --bad: #f87171;
@@ -45,8 +50,10 @@
   --ink: #e8ebf0;
   --muted: #9aa3b2;
   --line: #2a313b;
-  --accent: #7c9cff;
+  --accent: #8fa2ff;
   --accent-ink: #0b1020;
+  --pen: #ff6a5c;
+  --grid: color-mix(in srgb, #8fa2ff 7%, transparent);
   --flag: #f0a54a;
   --good: #4ade80;
   --bad: #f87171;
@@ -73,6 +80,7 @@
   --color-flag: var(--flag);
   --color-good: var(--good);
   --color-bad: var(--bad);
+  --color-pen: var(--pen);
   --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
   --font-display: 'Bricolage Grotesque Variable', 'Inter Variable', ui-sans-serif, sans-serif;
   --font-serif: 'Source Serif 4 Variable', Georgia, serif;
@@ -151,4 +159,21 @@ h1, h2, h3 { text-wrap: balance; }
 p, li { text-wrap: pretty; }
 
 /* Full-bleed alternating band without a card edge */
-.band { box-shadow: 0 0 0 100vmax var(--surface); clip-path: inset(0 -100vmax); background: var(--surface); }
+/* Alternate landing bands are graph paper: the page an exam is worked out on. */
+.band {
+  box-shadow: 0 0 0 100vmax var(--surface);
+  clip-path: inset(0 -100vmax);
+  background-color: var(--surface);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: center;
+}
+
+/* Red-pen marks: drawn complete at rest; the stroke draws in once where motion is allowed. */
+.pen-stroke { stroke: var(--pen); fill: none; stroke-linecap: round; stroke-linejoin: round; }
+@media (prefers-reduced-motion: no-preference) {
+  .pen-draw { stroke-dasharray: 1; stroke-dashoffset: 0; animation: pen-draw 0.28s ease-out 0.15s backwards; }
+  @keyframes pen-draw { from { stroke-dashoffset: 1; } }
+}
