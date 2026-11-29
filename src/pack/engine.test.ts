@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { createAttempt, reduceAttempt } from './attempt';
 import { findHabits, itemStats } from './insights';
 import { autoMark, parseNumber, scoreAttempt } from './marking';
+import { acceptResult } from './results';
 import { latexToExpr, mathEquivalent } from './mathcheck';
 import type { Attempt, Pack } from './types';
 import { validatePack } from './validate.js';
@@ -82,6 +83,22 @@ describe('maths equivalence', () => {
     expect(mathEquivalent('x^2+y^2=1', 'y^2+x^2=1', ['x', 'y'])).toBe(true);
     expect(mathEquivalent('x+10^{-9}', 'x')).toBe(false);
     expect(mathEquivalent('x=4', 'x=3')).toBe(false);
+  });
+
+  it('reads function arguments and inverse and absolute notation the usual way', () => {
+    // \sin x^2 is sin(x^2), not (sin x)^2
+    expect(mathEquivalent('\\sin x^2', '(\\sin x)^2')).toBe(false);
+    expect(mathEquivalent('\\sin x^2', '\\sin(x^2)')).toBe(true);
+    expect(mathEquivalent('\\sin 2x', '2\\sin x\\cos x')).toBe(true);
+    // \tan^{-1} is arctan, not a reciprocal
+    expect(mathEquivalent('\\tan^{-1}x', '\\arctan x')).toBe(true);
+    expect(mathEquivalent('\\sin^{-1}\\left(x\\right)', '\\arcsin x')).toBe(true);
+    // absolute value in every common spelling
+    expect(mathEquivalent('|x|', '\\sqrt{x^2}')).toBe(true);
+    expect(mathEquivalent('\\left|x-1\\right|', '|1-x|')).toBe(true);
+    expect(mathEquivalent('\\lvert x\\rvert', '|x|')).toBe(true);
+    expect(mathEquivalent('2|x|+1', '1+|2x|')).toBe(true);
+    expect(mathEquivalent('|x|', 'x')).toBe(false);
   });
 
   it('rejects different expressions and junk', () => {
@@ -184,5 +201,33 @@ describe('attempt + habits', () => {
     expect(stats[0].facility).toBe(0.5);
     expect(stats[0].choices).toEqual({ A: 1, B: 1 });
     expect(stats[4].pendingMarks).toBe(0); // both blank long answers auto-score 0
+  });
+});
+
+describe('importing a student result', () => {
+  const assignment = { schema: 'exam-assignment/1' as const, meta: { id: 'as1', className: '10A', teacher: 'T', showResults: 'immediately' as const }, pack, createdAt: '2026-11-29' };
+  const submitted = (): Attempt => {
+    const a = createAttempt(pack, 'Ana', assignment.meta, 0);
+    return { ...a, responses: { q1: { kind: 'choice', selected: ['A'] }, q4: { kind: 'text', value: 'Paris' } }, status: 'submitted' };
+  };
+
+  it('marks against the teacher\'s key, not the one in the file', () => {
+    const forged = submitted();
+    forged.pack = { ...pack, sections: [{ ...pack.sections[0], questions: pack.sections[0].questions.map((q) => (q.id === 'q1' && q.type === 'choice' ? { ...q, answer: ['A'] } : q)) }] };
+    forged.marks = { q5: { points: 3, by: 'teacher' } };
+    const accepted = acceptResult(forged, assignment);
+    const score = scoreAttempt(accepted);
+    expect(score.questions.find((q) => q.id === 'q1')?.points).toBe(0);
+    expect(score.questions.find((q) => q.id === 'q4')?.points).toBe(1);
+    expect(accepted.marks).toEqual({});
+  });
+
+  it('keeps the teacher\'s marks when the same file is imported again', () => {
+    const marked = { ...acceptResult(submitted(), assignment), marks: { q5: { points: 2, by: 'teacher' as const } } };
+    expect(acceptResult(submitted(), assignment, marked).marks).toEqual({ q5: { points: 2, by: 'teacher' } });
+  });
+
+  it('refuses a result for another assignment', () => {
+    expect(() => acceptResult({ ...submitted(), assignment: { ...assignment.meta, id: 'other' } }, assignment)).toThrow();
   });
 });

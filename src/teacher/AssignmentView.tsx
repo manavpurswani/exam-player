@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { habitPrevalence, itemStats } from '../pack/insights';
 import { scoreAttempt } from '../pack/marking';
+import { acceptResult } from '../pack/results';
 import type { Assignment, Attempt, Mark } from '../pack/types';
 import { downloadJson, downloadText, fromShareCode, readFile, shareLink, slug } from '../lib/files';
 import { href } from '../lib/router';
@@ -52,7 +53,8 @@ function AddResults({ a, onAdded }: { a: Assignment; onAdded: () => void }) {
       if (at instanceof Error) problems.push(at.message);
       else if (at.assignment?.id !== a.meta.id) problems.push(`${at.studentName}: this result is for a different assignment.`);
       else {
-        await saveResult(at);
+        const existing = (await listResults(a.meta.id)).find((r) => r.id === at.id);
+        await saveResult(acceptResult(at, a, existing));
         ok++;
       }
     }

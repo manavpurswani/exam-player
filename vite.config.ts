@@ -11,7 +11,8 @@ export default defineConfig({
     react(),
     tailwindcss(),
     VitePWA({
-      registerType: 'autoUpdate',
+      // A new version waits until every tab is closed: an update must never swap code under a running exam.
+      registerType: 'prompt',
       includeAssets: ['icon.svg', 'mathlive-fonts/*'],
       manifest: {
         name: 'Exam Player',

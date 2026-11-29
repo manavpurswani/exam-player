@@ -12,6 +12,25 @@ const FUNCS: Record<string, string> = {
   ln: 'log', log: 'log10', exp: 'exp',
 };
 
+/**
+ * A function's bare argument, by the usual convention: \sin 2x is sin(2x) and
+ * \sin x^2 is sin(x^2). Reads letters, digits and powers up to a space,
+ * operator or the next command. Falls back to readArg for {groups}.
+ */
+function readTerm(s: string, i: number): [string, number] {
+  while (s[i] === ' ') i++;
+  if (s[i] === '{' || s[i] === '\\') return readArg(s, i);
+  let j = i;
+  while (j < s.length) {
+    if (/[A-Za-z0-9.]/.test(s[j])) j++;
+    else if (s[j] === '^' && j > i) j = readArg(s, j + 1)[1];
+    else break;
+  }
+  return j > i ? [s.slice(i, j), j] : readArg(s, i);
+}
+
+const INVERSE: Record<string, string> = { sin: 'asin', cos: 'acos', tan: 'atan' };
+
 /** Read a {group} or a single token starting at i. Returns [content, nextIndex]. */
 function readArg(s: string, i: number): [string, number] {
   while (s[i] === ' ') i++;
@@ -36,6 +55,7 @@ function readArg(s: string, i: number): [string, number] {
 export function latexToExpr(latex: string): string {
   let s = latex
     .replace(/\\left|\\right|\\displaystyle/g, '')
+    .replace(/\\[lr]vert|\\vert|\\mid/g, '|')
     .replace(/\\[,;:! ]|~/g, ' ')
     .replace(/\\mathrm\{e\}|\\exponentialE/g, 'e')
     .replace(/\\operatorname\{([a-z]+)\}/g, '\\$1')
@@ -47,6 +67,7 @@ export function latexToExpr(latex: string): string {
 
   let out = '';
   let i = 0;
+  let bars = 0;
   while (i < s.length) {
     const rest = s.slice(i);
     const cmd = /^\\([a-zA-Z]+)/.exec(rest);
@@ -95,18 +116,29 @@ export function latexToExpr(latex: string): string {
           arg = s.slice(i + 1, j);
           i = j + 1;
         } else {
-          const [a, j] = readArg(s, i);
+          const [a, j] = readTerm(s, i);
           arg = a;
           i = j;
         }
-        const fn = base ? `log(${latexToExpr(arg)}, ${base})` : `${FUNCS[name]}(${latexToExpr(arg)})`;
-        out += power ? ` (${fn})^(${power})` : ` ${fn}`;
+        // \tan^{-1} x is the inverse function, not 1/tan x.
+        const inverse = power.replace(/[()\s]/g, '') === '-1' && INVERSE[name];
+        const fn = base ? `log(${latexToExpr(arg)}, ${base})` : `${inverse || FUNCS[name]}(${latexToExpr(arg)})`;
+        out += power && !inverse ? ` (${fn})^(${power})` : ` ${fn}`;
       } else {
         throw new Error(`unsupported \\${name}`);
       }
       continue;
     }
     const ch = s[i];
+    // |x|: a bar opens unless it follows something it could close.
+    if (ch === '|') {
+      const before = out.trimEnd().slice(-1);
+      const closes = bars > 0 && /[A-Za-z0-9.)]/.test(before);
+      out += closes ? ')' : ' abs(';
+      bars += closes ? -1 : 1;
+      i++;
+      continue;
+    }
     if (ch === '^' || ch === '_') {
       const [a, j] = readArg(s, i + 1);
       if (ch === '^') out += `^(${latexToExpr(a)})`;
@@ -119,6 +151,7 @@ export function latexToExpr(latex: string): string {
     else out += ch;
     i++;
   }
+  if (bars !== 0) throw new Error('unbalanced |');
   // implicit multiplication between a closing bracket or a single-letter
   // variable and an opening bracket: (x+1)(x-1), x(x+1)
   return out.replace(/\)\s*\(/g, ')*(').replace(/(^|[^a-zA-Z])([a-zA-Z])\s*\(/g, (m, pre, v) => (FUNCS[v] ? m : `${pre}${v}*(`));
