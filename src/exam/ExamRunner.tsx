@@ -235,7 +235,8 @@ export function ExamRunner({ id }: { id: string }) {
   const tool = 'inline-flex flex-col items-center gap-0.5 rounded-lg px-2.5 py-1 text-[11px] font-medium text-muted hover:bg-sunk hover:text-ink';
 
   return (
-    <div className="flex h-full flex-col bg-ground">
+    // The timed exam scrolls its own panes natively; page smoothing stays out of it.
+    <div className="flex h-full flex-col bg-ground" data-lenis-prevent>
       {/* Top bar */}
       <header className="grid h-16 shrink-0 grid-cols-[1fr_auto_1fr] items-center gap-2 border-b border-line bg-surface px-3 sm:px-5">
         <div className="min-w-0">

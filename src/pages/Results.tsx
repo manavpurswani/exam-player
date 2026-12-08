@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { useEffect, useState } from 'react';
+import { scrollPage } from '../lib/smooth-scroll';
 import { autoMark } from '../pack/marking';
 import { budgetMs, findHabits, questionLabel, type Habit } from '../pack/insights';
 import { scoreAttempt } from '../pack/marking';
@@ -72,7 +73,7 @@ function TimeChart({ attempt }: { attempt: Attempt }) {
           const s = score.questions.find((x) => x.id === q.id)!;
           const color = s.points === null ? 'var(--flag)' : s.points >= s.max ? 'var(--good)' : s.points > 0 ? 'var(--accent)' : 'var(--bad)';
           return (
-            <a key={q.id} href={`#r-${q.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(`r-${q.id}`)?.scrollIntoView({ behavior: 'instant' as ScrollBehavior, block: 'start' }); }} className="group relative flex h-full min-w-0 flex-1 items-end" title={`${questionLabel(attempt, q.id)}: ${fmtShort(t)}`}>
+            <a key={q.id} href={`#r-${q.id}`} onClick={(e) => { e.preventDefault(); const el = document.getElementById(`r-${q.id}`); if (el) scrollPage(el, true); }} className="group relative flex h-full min-w-0 flex-1 items-end" title={`${questionLabel(attempt, q.id)}: ${fmtShort(t)}`}>
               <span className="absolute inset-x-0 border-t border-dashed border-muted/60" style={{ bottom: `${(budgetMs(attempt, q.id) / max) * 100}%` }} />
               <motion.span
                 className="block h-full w-full origin-bottom rounded-t-sm group-hover:brightness-110"
@@ -114,7 +115,7 @@ export function HabitList({ attempt }: { attempt: Attempt }) {
           {h.questions.length > 0 && (
             <p className="mt-2 flex flex-wrap gap-1">
               {h.questions.slice(0, 12).map((q) => (
-                <a key={q} href={`#r-${q}`} onClick={(e) => { e.preventDefault(); document.getElementById(`r-${q}`)?.scrollIntoView({ behavior: 'instant' as ScrollBehavior }); }} className="num rounded bg-surface/70 px-1.5 text-xs font-semibold text-ink hover:bg-surface">
+                <a key={q} href={`#r-${q}`} onClick={(e) => { e.preventDefault(); const el = document.getElementById(`r-${q}`); if (el) scrollPage(el, true); }} className="num rounded bg-surface/70 px-1.5 text-xs font-semibold text-ink hover:bg-surface">
                   {questionLabel(attempt, q)}
                 </a>
               ))}

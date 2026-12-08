@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { scrollPage } from './smooth-scroll';
 
 /** Hash routing so the static build works from any path, offline, with no server config. */
 export function useRoute(): string[] {
@@ -11,7 +12,7 @@ export function useRoute(): string[] {
   useEffect(() => {
     const on = () => {
       setRoute(read());
-      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+      scrollPage(0);
     };
     window.addEventListener('hashchange', on);
     return () => window.removeEventListener('hashchange', on);
