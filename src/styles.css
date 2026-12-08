@@ -2,13 +2,13 @@
 
 /* ---------- Tokens ---------- */
 :root {
-  --ground: #f6f7f9;
+  --ground: #f7f8fa;
   --surface: #ffffff;
   --sunk: #eef0f3;
   --ink: #14171c;
   --muted: #5b6472;
   --line: #dde1e7;
-  --accent: #2440b3;
+  --accent: #1f3a8a;
   --accent-ink: #ffffff;
   /* The examiner's red pen: marks, ticks and circled scores. Never a button colour. */
   --pen: #d22f27;
@@ -17,7 +17,7 @@
   --good: #15803d;
   --bad: #b42318;
   --mark: #fde68a;
-  --focus: #1f4fd1;
+  --focus: #2b4cc0;
   --shadow: 0 1px 2px rgb(15 23 42 / 0.06), 0 8px 24px rgb(15 23 42 / 0.06);
   color-scheme: light;
 }
