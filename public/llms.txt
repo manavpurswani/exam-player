@@ -1,0 +1,19 @@
+# Exam Player
+
+> Exam Player is a free, open-source web app for practising on-screen exams. A student picks a question pack and sits a timed exam with a question navigator, flagging, highlighting, an equation editor and a Python editor, then sees time per question and their answers against the mark scheme. It works offline, needs no account, and keeps everything on the device.
+
+It is not affiliated with any exam board, ships no past papers, and is not proctoring software. Packs are plain files, so anyone can write and share one in any subject and any language. Community packs are CC BY-SA 4.0 unless the pack says otherwise. The code is MIT licensed.
+
+## What it does
+
+- Timed sections with calculator rules per section (none, basic, scientific or graphing), autosave, and a clock that pauses while the exam is closed.
+- Question types: multiple choice, numeric, short text, equations marked by mathematical meaning (2(x+1) counts as 2x+2), essays and proofs marked against a rubric, and Python code checked by hidden tests.
+- A split view with the source text beside the question.
+- Results that show time per question and habits such as rushing, never returning to flagged questions, or changing right answers to wrong ones.
+- For teachers: a pack editor, assignments shared as a single link, rubric marking and a CSV gradebook. Results travel as files the students send, with no server involved.
+
+## Links
+
+- [Open Exam Player](https://manavpurswani.github.io/exam-player/)
+- [Source code and README](https://github.com/manavpurswani/exam-player)
+- [Pack format](https://github.com/manavpurswani/exam-player/blob/main/docs/pack-format.md)
