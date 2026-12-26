@@ -1,3 +1,4 @@
+import { sittingSummary } from '../pack/attempt';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { habitPrevalence, itemStats } from '../pack/insights';
 import { scoreAttempt } from '../pack/marking';
@@ -257,7 +258,7 @@ export function AssignmentView({ id }: { id: string }) {
   };
 
   const gradebook = () => {
-    const rows: (string | number)[][] = [['Student', 'Score', 'Max', 'Percent', 'Still to mark', 'Time (min)', 'Submitted', ...qs.map((_, i) => `Q${i + 1}`)]];
+    const rows: (string | number)[][] = [['Student', 'Score', 'Max', 'Percent', 'Still to mark', 'Time (min)', 'Conditions', 'Submitted', ...qs.map((_, i) => `Q${i + 1}`)]];
     for (const r of results) {
       const s = scoreAttempt(r);
       rows.push([
@@ -267,6 +268,7 @@ export function AssignmentView({ id }: { id: string }) {
         s.max ? Math.round((s.points / s.max) * 100) : 0,
         s.pending.length,
         Math.round(Object.values(r.timeMs).reduce((x, y) => x + y, 0) / 60000),
+        sittingSummary(r) ?? 'Standard',
         r.submittedAt ? new Date(r.submittedAt).toISOString() : '',
         ...s.questions.map((q) => (q.points === null ? '' : q.points)),
       ]);
@@ -332,6 +334,7 @@ export function AssignmentView({ id }: { id: string }) {
                     <th className="px-4 py-2 font-medium">Score</th>
                     <th className="px-4 py-2 font-medium">To mark</th>
                     <th className="px-4 py-2 font-medium">Time</th>
+                    <th className="px-4 py-2 font-medium">Conditions</th>
                     <th className="px-4 py-2 font-medium">Submitted</th>
                     <th />
                   </tr>
@@ -346,6 +349,7 @@ export function AssignmentView({ id }: { id: string }) {
                         <td className="num px-4 py-2">{s.points} / {s.max}</td>
                         <td className="px-4 py-2">{s.pending.length ? <Chip tone="flag">{s.pending.length}</Chip> : <Chip tone="good">Done</Chip>}</td>
                         <td className="num px-4 py-2">{fmtShort(Object.values(r.timeMs).reduce((x, y) => x + y, 0))}</td>
+                        <td className="px-4 py-2 text-sm text-muted">{sittingSummary(r) ?? 'Standard'}</td>
                         <td className="px-4 py-2 text-muted">
                           {r.submittedAt ? new Date(r.submittedAt).toLocaleString() : ''} {late && <Chip tone="bad">Late</Chip>}
                         </td>

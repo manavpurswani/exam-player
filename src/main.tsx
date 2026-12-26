@@ -8,6 +8,9 @@ import 'katex/dist/katex.min.css';
 import './styles.css';
 import { App } from './App';
 import { SmoothScroll } from './lib/smooth-scroll';
+import { applyPrefs } from './lib/prefs';
+
+applyPrefs();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

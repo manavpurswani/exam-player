@@ -1,4 +1,7 @@
+import { MotionConfig } from 'framer-motion';
 import { lazy, Suspense, useEffect, useState } from 'react';
+import { usePrefs } from './lib/prefs';
+import { ScreenOverlays } from './ui/Overlays';
 import { fromShareCode, type Loaded } from './lib/files';
 import { href, useRoute } from './lib/router';
 import { Home } from './pages/Home';
@@ -45,10 +48,14 @@ function Shared({ code }: { code: string }) {
 }
 
 export function App() {
+  const prefs = usePrefs();
   return (
-    <Suspense fallback={<div className="mx-auto max-w-4xl space-y-4 p-10"><Skeleton className="h-12 w-2/3" /><Skeleton className="h-64" /></div>}>
-      <Routes />
-    </Suspense>
+    <MotionConfig reducedMotion={prefs.motion === 'reduce' ? 'always' : 'user'}>
+      <Suspense fallback={<div className="mx-auto max-w-4xl space-y-4 p-10"><Skeleton className="h-12 w-2/3" /><Skeleton className="h-64" /></div>}>
+        <Routes />
+      </Suspense>
+      <ScreenOverlays />
+    </MotionConfig>
   );
 }
 

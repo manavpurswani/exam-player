@@ -63,10 +63,72 @@
   color-scheme: dark;
 }
 
-/* Reading size, chosen by the student in the exam's settings */
+/* High contrast, light: black on white with strong edges. */
+:root[data-theme='contrast'] {
+  --ground: #ffffff;
+  --surface: #ffffff;
+  --sunk: #ececec;
+  --ink: #000000;
+  --muted: #1f1f1f;
+  --line: #000000;
+  --accent: #0b2a8f;
+  --accent-ink: #ffffff;
+  --pen: #b00000;
+  --grid: transparent;
+  --flag: #7a3d00;
+  --good: #005a1e;
+  --bad: #a00000;
+  --mark: #ffe94d;
+  --focus: #b00000;
+  --shadow: none;
+  color-scheme: light;
+}
+/* High contrast, dark: yellow on black. */
+:root[data-theme='contrast-dark'] {
+  --ground: #000000;
+  --surface: #000000;
+  --sunk: #1a1a1a;
+  --ink: #ffe94d;
+  --muted: #fff2a8;
+  --line: #ffe94d;
+  --accent: #7fd8ff;
+  --accent-ink: #000000;
+  --pen: #ff8a80;
+  --grid: transparent;
+  --flag: #ffb74d;
+  --good: #8dff9a;
+  --bad: #ff8a80;
+  --mark: #2d5bff;
+  --focus: #ffffff;
+  --shadow: none;
+  color-scheme: dark;
+}
+:root[data-theme^='contrast'] :focus-visible { outline-width: 3px; }
+
+/* Text size scales the whole interface (everything is in rem), like a magnifier that keeps the layout. */
 :root { --read: 1.0625rem; }
-:root[data-text='large'] { --read: 1.25rem; }
-:root[data-text='xl'] { --read: 1.45rem; }
+:root[data-text='large'] { font-size: 112.5%; }
+:root[data-text='xl'] { font-size: 125%; }
+:root[data-text='xxl'] { font-size: 150%; }
+
+/* Reading support: wider spacing and alternative typefaces */
+:root[data-spacing='wide'] .prose-exam,
+:root[data-spacing='wide'] .opt-text { line-height: 2; letter-spacing: 0.035em; word-spacing: 0.16em; }
+:root[data-spacing='wide'] .prose-exam p { margin-bottom: 1.3em; }
+:root[data-font='sans'] .prose-exam { font-family: var(--font-sans); }
+:root[data-font='hyperlegible'] body, :root[data-font='hyperlegible'] .prose-exam { font-family: 'Atkinson Hyperlegible', var(--font-sans); }
+:root[data-font='dyslexic'] body, :root[data-font='dyslexic'] .prose-exam { font-family: 'OpenDyslexic', var(--font-sans); }
+:root[data-font='dyslexic'] .prose-exam { font-size: calc(var(--read) * 0.92); }
+
+/* Colour overlays, like a tinted reading sheet laid over the screen. Multiply keeps text dark. */
+.ep-overlay { position: fixed; inset: 0; pointer-events: none; z-index: 100; mix-blend-mode: multiply; }
+:root[data-overlay='cream'] .ep-overlay { background: #fff1c7; }
+:root[data-overlay='blue'] .ep-overlay { background: #cfe5ff; }
+:root[data-overlay='magenta'] .ep-overlay { background: #f7d3f0; }
+:root[data-overlay='green'] .ep-overlay { background: #d3f2cf; }
+:root[data-overlay='yellow'] .ep-overlay { background: #fff59e; }
+:root[data-overlay='grey'] .ep-overlay { background: #dedede; }
+:root:not([data-overlay]) .ep-overlay { display: none; }
 
 @theme {
   --color-ground: var(--ground);
@@ -149,6 +211,7 @@ math-field::part(menu-toggle) { display: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+:root[data-motion='reduce'] *, :root[data-motion='reduce'] *::before, :root[data-motion='reduce'] *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 
 @media print {
   .no-print { display: none !important; }
@@ -174,6 +237,9 @@ p, li { text-wrap: pretty; }
 /* Red-pen marks: drawn complete at rest; the stroke draws in once where motion is allowed. */
 .pen-stroke { stroke: var(--pen); fill: none; stroke-linecap: round; stroke-linejoin: round; }
 @media (prefers-reduced-motion: no-preference) {
-  .pen-draw { stroke-dasharray: 1; stroke-dashoffset: 0; animation: pen-draw 0.28s ease-out 0.15s backwards; }
+  :root:not([data-motion='reduce']) .pen-draw { stroke-dasharray: 1; stroke-dashoffset: 0; animation: pen-draw 0.28s ease-out 0.15s backwards; }
   @keyframes pen-draw { from { stroke-dashoffset: 1; } }
 }
+
+/* Visible only when focused: the skip link */
+.sr-only-focusable:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; padding: 0; }

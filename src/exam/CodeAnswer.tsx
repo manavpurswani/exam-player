@@ -16,7 +16,7 @@ const theme = EditorView.theme({
 
 type Out = { kind: 'run'; stdout?: string; error?: string } | { kind: 'tests'; tests: CodeTestResult[] } | null;
 
-export default function CodeAnswer({ q, value, onChange }: { q: CodeQuestion; value: string; onChange: (src: string) => void }) {
+export default function CodeAnswer({ q, value, onChange, readOnly = false }: { q: CodeQuestion; value: string; onChange: (src: string) => void; readOnly?: boolean }) {
   const host = useRef<HTMLDivElement>(null);
   const view = useRef<EditorView | null>(null);
   const cb = useRef(onChange);
@@ -34,6 +34,7 @@ export default function CodeAnswer({ q, value, onChange }: { q: CodeQuestion; va
         python(),
         keymap.of([indentWithTab]),
         theme,
+        EditorView.editable.of(!readOnly),
         EditorView.contentAttributes.of({ 'aria-label': 'Python code editor' }),
         EditorView.updateListener.of((u) => u.docChanged && cb.current(u.state.doc.toString())),
       ],
@@ -41,7 +42,7 @@ export default function CodeAnswer({ q, value, onChange }: { q: CodeQuestion; va
     view.current = v;
     return () => v.destroy();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [q.id]);
+  }, [q.id, readOnly]);
 
   const exec = async (tests: boolean) => {
     const src = view.current?.state.doc.toString() ?? '';

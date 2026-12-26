@@ -4,6 +4,7 @@
  * check it. Thresholds are deliberately simple and documented here.
  */
 import { autoMark, isAnswered, scoreAttempt } from './marking';
+import { isPractice, settingsOf } from './attempt';
 import type { Attempt, Question } from './types';
 
 export interface Habit {
@@ -30,7 +31,7 @@ function median(xs: number[]): number {
 export function budgetMs(attempt: Attempt, qid: string): number {
   const s = attempt.pack.sections.find((sec) => sec.questions.some((q) => q.id === qid));
   if (!s) return 0;
-  return (s.minutes * 60_000) / s.questions.length;
+  return (s.minutes * 60_000 * settingsOf(attempt).timeMultiplier) / s.questions.length;
 }
 
 export function questionLabel(attempt: Attempt, qid: string): string {
@@ -113,14 +114,21 @@ export function findHabits(attempt: Attempt): Habit[] {
   for (const s of attempt.pack.sections) {
     const start = attempt.log.find((e) => e.type === 'section-start' && e.section === s.id)?.t;
     if (start === undefined) continue;
-    const end = start + s.minutes * 60_000;
+    const allowed = s.minutes * 60_000 * settingsOf(attempt).timeMultiplier;
+    const end = start + allowed;
     const firsts = s.questions
       .map((q) => attempt.log.find((e) => e.type === 'answer' && e.q === q.id))
       .filter((e): e is NonNullable<typeof e> => !!e);
-    const late = firsts.filter((e) => e.t >= end - s.minutes * 6_000);
+    const late = firsts.filter((e) => e.t >= end - allowed / 10);
     if (firsts.length >= 3 && late.length / firsts.length >= 1 / 3) surge.push(...late.map((e) => e.q!));
   }
   if (surge.length) habits.push({ id: 'late-surge', tone: 'watch', count: surge.length, questions: surge });
+
+  // Practice is untimed, so pacing habits would be noise there.
+  if (isPractice(attempt)) {
+    const pacing = new Set<Habit['id']>(['rushing', 'time-sink', 'ran-out-of-time', 'late-surge']);
+    habits.splice(0, habits.length, ...habits.filter((h) => !pacing.has(h.id)));
+  }
 
   // 8. Interruptions: the exam was closed or the device slept, then resumed.
   const pauses = attempt.log.filter((e) => e.type === 'pause').length;

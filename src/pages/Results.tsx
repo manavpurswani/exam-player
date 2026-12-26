@@ -2,6 +2,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { scrollPage } from '../lib/smooth-scroll';
 import { autoMark } from '../pack/marking';
+import { isPractice, sectionMs, sittingSummary } from '../pack/attempt';
 import { budgetMs, findHabits, questionLabel, type Habit } from '../pack/insights';
 import { scoreAttempt } from '../pack/marking';
 import type { Attempt, Mark } from '../pack/types';
@@ -241,7 +242,8 @@ export function Results({ id }: { id: string }) {
         <Card className="p-6">
           <p className="text-sm text-muted">Time</p>
           <p className="num mt-1 text-3xl font-semibold">{fmtShort(totalMs)}</p>
-          <p className="text-sm text-muted">of {attempt.pack.sections.reduce((a, s) => a + s.minutes, 0)} minutes allowed</p>
+          <p className="text-sm text-muted">{isPractice(attempt) ? 'untimed practice' : `of ${Math.round(attempt.pack.sections.reduce((t, _s, i) => t + sectionMs(attempt, i), 0) / 60_000)} minutes allowed`}</p>
+          {sittingSummary(attempt) && <p className="mt-2"><Chip tone="accent">{sittingSummary(attempt)}</Chip></p>}
           <ul className="mt-4 space-y-1.5 text-sm">
             <li className="flex justify-between"><span>Answered</span><span className="num">{qs.filter((q) => attempt.responses[q.id]).length} / {qs.length}</span></li>
             <li className="flex justify-between"><span>Auto-marked correct</span><span className="num">{qs.filter((q) => autoMark(q, attempt.responses[q.id])?.points === q.points && q.points > 0).length}</span></li>

@@ -1,7 +1,7 @@
 import type Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
 import { ReactLenis, useLenis } from 'lenis/react';
-import { useReducedMotion } from 'framer-motion';
+import { useReduce } from './prefs';
 import { useEffect } from 'react';
 
 let current: Lenis | undefined;
@@ -23,7 +23,7 @@ function Register() {
  * plain native scrolling. Anything that scrolls on its own (text areas, panels, lists) keeps native scrolling too.
  */
 export function SmoothScroll() {
-  const reduced = useReducedMotion();
+  const reduced = useReduce();
   if (reduced) return null;
   return (
     <ReactLenis root options={{ lerp: 0.12, allowNestedScroll: true }}>

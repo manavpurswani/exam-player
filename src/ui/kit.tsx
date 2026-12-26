@@ -1,5 +1,8 @@
 import { motion } from 'framer-motion';
-import type { ButtonHTMLAttributes, ReactNode } from 'react';
+import { useState, type ButtonHTMLAttributes, type ReactNode, type Ref } from 'react';
+import { prefsChanged, usePrefs } from '../lib/prefs';
+import { Dialog } from './Dialog';
+import { DisplaySettings } from './DisplaySettings';
 import { href } from '../lib/router';
 
 type Variant = 'primary' | 'secondary' | 'ghost' | 'danger';
@@ -17,7 +20,7 @@ export function Button({
   className = '',
   children,
   ...rest
-}: ButtonHTMLAttributes<HTMLButtonElement> & { variant?: Variant; size?: 'sm' | 'md' | 'lg' }) {
+}: ButtonHTMLAttributes<HTMLButtonElement> & { variant?: Variant; size?: 'sm' | 'md' | 'lg'; ref?: Ref<HTMLButtonElement> }) {
   const sz = size === 'sm' ? 'h-8 px-3 text-sm' : size === 'lg' ? 'h-12 px-6 text-base' : 'h-10 px-4 text-sm';
   return (
     <button
@@ -79,15 +82,54 @@ export function Logo({ className = '' }: { className?: string }) {
   );
 }
 
+/** Opens display and reading settings from any page. */
+export function DisplayButton({ className = '' }: { className?: string }) {
+  const [open, setOpen] = useState(false);
+  const p = usePrefs();
+  const n = prefsChanged(p);
+  return (
+    <>
+      <button type="button" onClick={() => setOpen(true)} className={`inline-flex min-h-10 items-center gap-1.5 rounded-md px-3 text-muted hover:bg-sunk hover:text-ink ${className}`} aria-haspopup="dialog">
+        <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 16 8.5 4h1L15 16M5.3 11.5h6.4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /><path d="M14.5 9.5c1.6 0 2.5.8 2.5 2.3V16m0-2.7c-.4 1.7-1.5 2.9-3 2.9-1.2 0-2-.7-2-1.7 0-1.3 1.3-1.9 5-1.9" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" /></svg>
+        <span className="max-sm:sr-only">Display</span>{n ? <span className="num rounded bg-sunk px-1 text-[11px] text-ink">{n}</span> : null}
+      </button>
+      <Dialog open={open} onClose={() => setOpen(false)} title="Display and reading" wide>
+        <DisplaySettings onDone={() => setOpen(false)} />
+      </Dialog>
+    </>
+  );
+}
+
+const NAV: [string, string][] = [
+  ['library', 'Library'],
+  ['history', 'My exams'],
+  ['teach', 'Teach'],
+];
+
 export function SiteHeader({ right }: { right?: ReactNode }) {
+  const [menu, setMenu] = useState(false);
+  const link = 'flex min-h-10 items-center rounded-md px-3 text-muted hover:bg-sunk hover:text-ink';
   return (
     <header className="no-print border-b border-line bg-surface/80 backdrop-blur supports-[backdrop-filter]:bg-surface/70 sticky top-0 z-30">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4">
-        <Logo />
-        <nav className="flex items-center gap-1 text-sm">
-          <a className="rounded-md px-3 py-1.5 text-muted hover:bg-sunk hover:text-ink" href={href('library')}>Library</a>
-          <a className="rounded-md px-3 py-1.5 text-muted hover:bg-sunk hover:text-ink" href={href('history')}>My exams</a>
-          <a className="rounded-md px-3 py-1.5 text-muted hover:bg-sunk hover:text-ink" href={href('teach')}>Teach</a>
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-4">
+        <Logo className="shrink-0" />
+        <nav aria-label="Main" className="flex items-center gap-0.5 text-sm">
+          <div className="hidden items-center gap-0.5 sm:flex">
+            {NAV.map(([to, label]) => <a key={to} className={link} href={href(to)}>{label}</a>)}
+          </div>
+          <a className={`${link} sm:hidden`} href={href('library')}>Library</a>
+          <DisplayButton />
+          <div className="relative sm:hidden">
+            <button type="button" className={link} aria-expanded={menu} aria-controls="site-menu" onClick={() => setMenu(!menu)}>
+              <span className="sr-only">Menu</span>
+              <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 6h13M3.5 10h13M3.5 14h13" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
+            </button>
+            {menu && (
+              <div id="site-menu" className="absolute right-0 top-12 w-44 rounded-xl border border-line bg-surface p-1.5 shadow-[var(--shadow)]">
+                {NAV.slice(1).map(([to, label]) => <a key={to} className={`${link} w-full`} href={href(to)} onClick={() => setMenu(false)}>{label}</a>)}
+              </div>
+            )}
+          </div>
           {right}
         </nav>
       </div>
@@ -122,12 +164,15 @@ export function SiteFooter() {
 export function Page({ children, wide = false }: { children: ReactNode; wide?: boolean }) {
   return (
     <div className="min-h-full flex flex-col">
+      <a href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus(); }} className="sr-only-focusable fixed left-3 top-3 z-[60] rounded-lg bg-ink px-4 py-2 text-sm font-medium text-ground">Skip to content</a>
       <SiteHeader />
       <motion.main
+        id="main"
+        tabIndex={-1}
         initial={{ y: 8 }}
         animate={{ y: 0 }}
         transition={{ duration: 0.2, ease: 'easeOut' }}
-        className={`mx-auto w-full flex-1 px-4 pt-10 ${wide ? 'max-w-6xl' : 'max-w-4xl'}`}
+        className={`mx-auto w-full flex-1 px-4 pt-10 focus:outline-none ${wide ? 'max-w-6xl' : 'max-w-4xl'}`}
       >
         {children}
       </motion.main>

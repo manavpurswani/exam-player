@@ -14,7 +14,7 @@ const TEMPLATES: { label: string; latex: string; insert: string }[] = [
   { label: 'Absolute value', latex: '|x|', insert: '\\left|#0\\right|' },
 ];
 
-export default function MathAnswer({ value, onChange }: { value: string; onChange: (latex: string) => void }) {
+export default function MathAnswer({ value, onChange, readOnly = false }: { value: string; onChange: (latex: string) => void; readOnly?: boolean }) {
   const ref = useRef<MathfieldElement>(null);
   const cb = useRef(onChange);
   cb.current = onChange;
@@ -34,10 +34,14 @@ export default function MathAnswer({ value, onChange }: { value: string; onChang
     if (mf && mf.value !== value) mf.value = value;
   }, [value]);
 
+  useEffect(() => {
+    if (ref.current) ref.current.readOnly = readOnly;
+  }, [readOnly]);
+
   return (
     <div>
       <p className="mb-2 text-sm font-medium text-muted" id="math-label">Your answer</p>
-      <div className="mb-2 flex flex-wrap gap-1.5" role="toolbar" aria-label="Insert maths">
+      <div className={`mb-2 flex flex-wrap gap-1.5 ${readOnly ? 'hidden' : ''}`} role="toolbar" aria-label="Insert maths">
         {TEMPLATES.map((t) => (
           <button
             key={t.label}

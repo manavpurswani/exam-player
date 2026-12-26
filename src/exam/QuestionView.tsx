@@ -1,9 +1,15 @@
-import { lazy, Suspense, useMemo } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { isPractice } from '../pack/attempt';
+import { autoMark } from '../pack/marking';
+import { usePrefs } from '../lib/prefs';
+import { canSpeak, speak, speakableText, stopSpeaking } from '../lib/speech';
+import { Html, SchemeView } from '../pages/Review';
+import { runPython } from './python';
 import type { AttemptAction } from '../pack/attempt';
 import { parseNumber } from '../pack/marking';
 import type { Attempt, ChoiceQuestion, Question, Response } from '../pack/types';
 import { renderMarkdown } from '../lib/md';
-import { Skeleton, inputCls } from '../ui/kit';
+import { Button, Skeleton, inputCls } from '../ui/kit';
 import { Highlightable } from './Highlightable';
 
 const MathAnswer = lazy(() => import('./MathAnswer'));
@@ -29,6 +35,7 @@ export function QuestionHeader({
   setEliminate: (v: boolean) => void;
 }) {
   const flagged = !!attempt.flags[q.id];
+  const prefs = usePrefs();
   return (
     <div className="mb-5 flex items-center gap-3 border-b border-dashed border-line pb-3">
       <span className="num flex h-8 min-w-8 items-center justify-center rounded-md bg-ink px-2 text-sm font-semibold text-ground">{number}</span>
@@ -41,6 +48,7 @@ export function QuestionHeader({
         <FlagIcon filled={flagged} />
         {flagged ? 'Marked for review' : 'Mark for review'}
       </button>
+      {prefs.readAloud && canSpeak() && <ReadAloud lang={attempt.pack.language} qid={q.id} />}
       <span className="ml-auto text-xs text-muted num">
         {q.points} {q.points === 1 ? 'point' : 'points'}
       </span>
@@ -57,6 +65,34 @@ export function QuestionHeader({
         </button>
       )}
     </div>
+  );
+}
+
+/** Reads the question and its choices with the device's voices. */
+function ReadAloud({ lang, qid }: { lang: string; qid: string }) {
+  const [on, setOn] = useState(false);
+  useEffect(() => () => stopSpeaking(), [qid]);
+  useEffect(() => setOn(false), [qid]);
+  const toggle = () => {
+    if (on) {
+      stopSpeaking();
+      setOn(false);
+      return;
+    }
+    const root = document.querySelector(`[data-question="${CSS.escape(qid)}"]`);
+    if (!root) return;
+    const parts: string[] = [];
+    const prompt = root.querySelector('[data-speak="prompt"]');
+    if (prompt) parts.push(speakableText(prompt));
+    root.querySelectorAll('[data-speak="option"]').forEach((o) => parts.push(`${o.getAttribute('data-letter')}. ${speakableText(o)}`));
+    setOn(true);
+    speak(parts.join('. '), lang, () => setOn(false));
+  };
+  return (
+    <button type="button" onClick={toggle} aria-pressed={on} className={`inline-flex h-8 items-center gap-1.5 rounded-md px-2.5 text-sm font-medium ${on ? 'tint-accent' : 'text-muted hover:bg-sunk hover:text-ink'}`}>
+      <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8v4h3l4 3.5v-11L6 8z" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" /><path d="M13 7.5a3.5 3.5 0 0 1 0 5M15.2 5.3a6.6 6.6 0 0 1 0 9.4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>
+      {on ? 'Stop' : 'Read aloud'}
+    </button>
   );
 }
 
@@ -100,7 +136,7 @@ function ChoiceAnswer({ q, attempt, dispatch, eliminate }: { q: ChoiceQuestion; 
               >
                 {LETTERS[i]}
               </span>
-              <span className="opt-text prose-exam min-w-0 flex-1 pt-0.5" dangerouslySetInnerHTML={{ __html: renderMarkdown(o.text, true) }} />
+              <span data-speak="option" data-letter={LETTERS[i]} className="opt-text prose-exam min-w-0 flex-1 pt-0.5" dangerouslySetInnerHTML={{ __html: renderMarkdown(o.text, true) }} />
             </button>
             {eliminate && (
               <button
@@ -167,13 +203,13 @@ function AnswerArea({ q, attempt, dispatch, eliminate }: { q: Question; attempt:
     case 'math':
       return (
         <Suspense fallback={<Skeleton className="h-14" />}>
-          <MathAnswer value={r?.kind === 'math' ? r.latex : ''} onChange={(latex) => set(latex.trim() ? { kind: 'math', latex } : null)} />
+          <MathAnswer value={r?.kind === 'math' ? r.latex : ''} onChange={(latex) => set(latex.trim() ? { kind: 'math', latex } : null)} readOnly={!!attempt.checked?.[q.id]} />
         </Suspense>
       );
     case 'code':
       return (
         <Suspense fallback={<Skeleton className="h-72" />}>
-          <CodeAnswer q={q} value={r?.kind === 'code' ? r.source : q.starter ?? ''} onChange={(source) => set(source.trim() && source !== q.starter ? { kind: 'code', source } : null)} />
+          <CodeAnswer q={q} value={r?.kind === 'code' ? r.source : q.starter ?? ''} onChange={(source) => set(source.trim() && source !== q.starter ? { kind: 'code', source } : null)} readOnly={!!attempt.checked?.[q.id]} />
         </Suspense>
       );
   }
@@ -196,11 +232,76 @@ export function QuestionView({
 }) {
   const html = useMemo(() => renderMarkdown(q.prompt), [q.prompt]);
   const key = `q:${q.id}`;
+  const locked = !!attempt.checked?.[q.id];
   return (
-    <div>
-      <QuestionHeader number={number} attempt={attempt} q={q} dispatch={dispatch} eliminate={eliminate} setEliminate={setEliminate} />
-      <Highlightable html={html} ranges={attempt.highlights[key] ?? []} onChange={(ranges) => dispatch({ type: 'highlight', key, ranges })} className="mb-6" />
-      <AnswerArea q={q} attempt={attempt} dispatch={dispatch} eliminate={eliminate} />
+    <div data-question={q.id}>
+      <QuestionHeader number={number} attempt={attempt} q={q} dispatch={dispatch} eliminate={eliminate && !locked} setEliminate={setEliminate} />
+      <div data-speak="prompt">
+        <Highlightable html={html} ranges={attempt.highlights[key] ?? []} onChange={(ranges) => dispatch({ type: 'highlight', key, ranges })} className="mb-6" />
+      </div>
+      <fieldset disabled={locked} className="min-w-0">
+        <legend className="sr-only">Your answer to question {number}</legend>
+        <AnswerArea q={q} attempt={attempt} dispatch={dispatch} eliminate={eliminate && !locked} />
+      </fieldset>
+      {isPractice(attempt) && <PracticeCheck q={q} attempt={attempt} dispatch={dispatch} />}
+    </div>
+  );
+}
+
+/**
+ * Practice mode: check one answer and see the mark scheme straight away.
+ * Checking locks the answer, so the final score stays honest.
+ */
+function PracticeCheck({ q, attempt, dispatch }: { q: Question; attempt: Attempt; dispatch: (a: AttemptAction) => void }) {
+  const r = attempt.responses[q.id];
+  const checked = !!attempt.checked?.[q.id];
+  const [busy, setBusy] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+  const answered = !!r;
+  useEffect(() => {
+    if (checked) box.current?.focus();
+  }, [checked]);
+  const check = async () => {
+    if (q.type === 'code' && r?.kind === 'code' && !r.tests) {
+      setBusy(true);
+      const res = await runPython(r.source, q.tests);
+      if (res.tests) dispatch({ type: 'code-tests', q: q.id, tests: res.tests });
+      setBusy(false);
+    }
+    dispatch({ type: 'check', q: q.id });
+  };
+  if (!checked) {
+    const isLong = q.type === 'long' || (q.type === 'code' && q.rubric);
+    return (
+      <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-dashed border-line pt-4">
+        <Button onClick={check} disabled={!answered || busy}>{busy ? 'Running your code…' : isLong ? 'Show the mark scheme' : 'Check answer'}</Button>
+        <span className="text-sm text-muted">{answered ? 'Checking locks this answer.' : 'Answer first, then check.'}</span>
+      </div>
+    );
+  }
+  const mark = autoMark(q, r);
+  const tone = mark === null ? 'muted' : mark.points >= q.points ? 'good' : mark.points > 0 ? 'flag' : 'bad';
+  const verdict = mark === null ? 'Compare your answer with the mark scheme' : mark.points >= q.points ? 'Correct' : mark.points > 0 ? `Partly right: ${mark.points} of ${q.points}` : 'Not quite';
+  const correctChoice = q.type === 'choice' ? q.options.map((o, i) => (q.answer.includes(o.id) ? `${LETTERS[i]}` : null)).filter(Boolean).join(', ') : '';
+  return (
+    <div ref={box} tabIndex={-1} role="status" className="mt-6 rounded-xl border border-line bg-surface p-4 focus:outline-none">
+      <p className={`inline-flex rounded-md px-2 py-0.5 text-sm font-semibold tint-${tone}`}>{verdict}</p>
+      {q.type === 'choice' ? (
+        <p className="mt-3 text-sm"><span className="text-muted">Correct answer:</span> <strong>{correctChoice}</strong></p>
+      ) : (
+        <div className="mt-3">
+          <p className="mb-1 text-sm text-muted">{q.type === 'long' ? 'Model answer' : 'Mark scheme'}</p>
+          <SchemeView q={q} />
+        </div>
+      )}
+      {q.type === 'long' && (
+        <ul className="mt-3 space-y-1 text-sm">
+          {q.rubric.map((c) => (
+            <li key={c.id}><span className="font-medium">{c.title}:</span> <span className="text-muted">{c.levels[c.levels.length - 1].descriptor}</span></li>
+          ))}
+        </ul>
+      )}
+      {q.explanation && <Html md={q.explanation} className="mt-3 border-t border-line pt-3 !text-[15px]" />}
     </div>
   );
 }

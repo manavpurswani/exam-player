@@ -168,6 +168,9 @@ export type LogType =
   | 'section-end'
   | 'pause'
   | 'resume'
+  | 'break-start'
+  | 'break-end'
+  | 'check'
   | 'submit';
 
 export interface LogEvent {
@@ -203,8 +206,33 @@ export interface AssignmentMeta {
   showResults: 'immediately' | 'after-marking';
 }
 
+/**
+ * How the student chose to sit this attempt. Recorded on the result so a
+ * teacher always sees the conditions (extra time, breaks, practice mode).
+ */
+export interface AttemptSettings {
+  /** 'exam': timed, answers hidden until the end. 'practice': untimed, check each answer as you go. */
+  mode: 'exam' | 'practice';
+  /** Multiplies every section's time: 1, 1.25, 1.5 or 2. */
+  timeMultiplier: number;
+  /** Pause the clock for a break at any time. */
+  breaks: boolean;
+}
+
 export interface Attempt {
   id: string;
+  /** Missing on attempts saved before accommodations existed: read as a standard timed exam. */
+  settings?: AttemptSettings;
+  /** Set while the student is on a break; the exam clock does not run. Epoch ms. */
+  breakSince?: number;
+  /** Total break time, ms. */
+  breakMs?: number;
+  /** Between sections: the next section's clock starts when the student continues. */
+  between?: boolean;
+  /** Practice mode: questions whose answer has been checked (and is now locked). */
+  checked?: Record<string, boolean>;
+  /** One scratch notepad for the whole attempt. */
+  notes?: string;
   pack: Pack;
   studentName: string;
   assignment?: AssignmentMeta;

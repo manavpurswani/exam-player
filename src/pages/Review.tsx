@@ -6,7 +6,7 @@ import { Chip, fmtShort, textareaCls } from '../ui/kit';
 import { LETTERS } from '../exam/icons';
 import { budgetMs } from '../pack/insights';
 
-function Html({ md, inline, className = '' }: { md: string; inline?: boolean; className?: string }) {
+export function Html({ md, inline, className = '' }: { md: string; inline?: boolean; className?: string }) {
   const html = useMemo(() => renderMarkdown(md, inline), [md, inline]);
   return <div className={`prose-exam ${className}`} dangerouslySetInnerHTML={{ __html: html }} />;
 }
@@ -64,7 +64,7 @@ function ResponseView({ q, attempt }: { q: Question; attempt: Attempt }) {
   }
 }
 
-function SchemeView({ q }: { q: Question }) {
+export function SchemeView({ q }: { q: Question }) {
   switch (q.type) {
     case 'choice':
       return null;
