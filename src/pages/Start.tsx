@@ -112,7 +112,8 @@ export function PackOverview({ pack, assignment }: { pack: Pack; assignment?: As
     <div className="grid gap-8 md:grid-cols-[1.3fr_1fr]">
       <div>
         <div className="flex flex-wrap gap-1.5">
-          <Chip tone="accent">{pack.subject}</Chip>
+          {pack.curriculum && <Chip tone="accent">{pack.curriculum}</Chip>}
+          <Chip tone={pack.curriculum ? 'muted' : 'accent'}>{pack.subject}</Chip>
           <Chip>{pack.level}</Chip>
           {languageName(pack.language) !== pack.subject && <Chip>{languageName(pack.language)}</Chip>}
         </div>
@@ -124,6 +125,13 @@ export function PackOverview({ pack, assignment }: { pack: Pack; assignment?: As
           </p>
         )}
         {pack.description && <p className="mt-3 text-muted">{pack.description}</p>}
+        {pack.syllabus && (
+          <p className="mt-4 max-w-2xl rounded-xl border border-dashed border-line px-4 py-3 text-sm text-muted">
+            Follows the public{' '}
+            {pack.syllabus.url ? <a className="text-ink underline underline-offset-2" href={pack.syllabus.url} target="_blank" rel="noreferrer noopener">{pack.syllabus.name}</a> : <span className="text-ink">{pack.syllabus.name}</span>}
+            {pack.syllabus.version ? ` (${pack.syllabus.version})` : ''}, checked {new Date(pack.syllabus.checked + 'T12:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })}. Questions are original. Not affiliated with or endorsed by {pack.syllabus.body}.
+          </p>
+        )}
         <div className="mt-6 overflow-hidden rounded-2xl border border-line bg-surface">
           {pack.sections.map((s, i) => (
             <div key={s.id} className="flex flex-wrap items-center gap-x-4 gap-y-1 border-b border-line px-4 py-3 last:border-0">

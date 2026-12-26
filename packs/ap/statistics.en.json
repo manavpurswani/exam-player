@@ -1,0 +1,325 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.statistics",
+  "title": "AP Statistics: data, probability and inference",
+  "subject": "Statistics",
+  "level": "AP Statistics",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Exploring data, study design, probability, sampling distributions, and confidence intervals and tests.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Statistics Course and Exam Description",
+    "version": "2026-27 revision (first exam May 2027)",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A graphing calculator with statistics functions is available throughout, as on the exam. Round as each question asks.",
+  "tags": [
+    "statistics",
+    "probability",
+    "inference",
+    "regression",
+    "sampling"
+  ],
+  "sections": [
+    {
+      "id": "mcq",
+      "title": "Multiple choice and numeric",
+      "minutes": 35,
+      "calculator": "graphing",
+      "reference": "**Standard normal:** $P(Z<1.645)=0.95$, $P(Z<1.96)=0.975$, $P(Z<2.576)=0.995$\n\n**Proportion interval:** $\\hat p \\pm z^*\\sqrt{\\hat p(1-\\hat p)/n}$\n\n**Mean of a binomial:** $np$, **SD:** $\\sqrt{np(1-p)}$",
+      "questions": [
+        {
+          "id": "st-q1",
+          "type": "numeric",
+          "prompt": "Find the median of 4, 7, 7, 8, 10, 12, 15.",
+          "answer": 8,
+          "points": 1
+        },
+        {
+          "id": "st-q2",
+          "type": "choice",
+          "prompt": "A distribution has mean 52 and median 45. Which shape is most likely?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Uniform"
+            },
+            {
+              "id": "b",
+              "text": "Symmetric"
+            },
+            {
+              "id": "c",
+              "text": "Skewed right"
+            },
+            {
+              "id": "d",
+              "text": "Skewed left"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "A long right tail pulls the mean above the median."
+        },
+        {
+          "id": "st-q3",
+          "type": "choice",
+          "prompt": "A researcher randomly assigns 60 volunteers to a new or standard sleep routine and compares test scores. What kind of study is this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A census"
+            },
+            {
+              "id": "b",
+              "text": "A sample survey"
+            },
+            {
+              "id": "c",
+              "text": "An observational study"
+            },
+            {
+              "id": "d",
+              "text": "A randomized experiment"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "The researcher imposes the treatment and assigns it at random."
+        },
+        {
+          "id": "st-q4",
+          "type": "choice",
+          "prompt": "In a regression of exam score on hours studied, the slope is 4.2. Which is the correct interpretation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "4.2% of the variation in scores is explained by hours studied."
+            },
+            {
+              "id": "b",
+              "text": "For each additional hour studied, the predicted score increases by 4.2 points."
+            },
+            {
+              "id": "c",
+              "text": "Students who study score 4.2 points higher on average."
+            },
+            {
+              "id": "d",
+              "text": "Each hour of study causes a 4.2-point gain."
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Slope is the predicted change in $y$ per unit increase in $x$; regression alone doesn't show cause."
+        },
+        {
+          "id": "st-q5",
+          "type": "numeric",
+          "prompt": "Events $A$ and $B$ are independent with $P(A) = 0.3$ and $P(B) = 0.5$. Find $P(A \\text{ or } B)$.",
+          "answer": 0.65,
+          "tolerance": 0.001,
+          "points": 1,
+          "explanation": "$0.3 + 0.5 - (0.3)(0.5) = 0.65$."
+        },
+        {
+          "id": "st-q6",
+          "type": "numeric",
+          "prompt": "A quiz has 10 multiple-choice questions, each with 5 options. A student guesses on all of them. Find the probability of exactly 3 correct. Round to four decimal places.",
+          "answer": 0.2013,
+          "tolerance": 0.0002,
+          "points": 1,
+          "explanation": "$\\binom{10}{3}(0.2)^3(0.8)^7 \\approx 0.2013$."
+        },
+        {
+          "id": "st-q7",
+          "type": "numeric",
+          "prompt": "For the same quiz, what is the expected number of correct answers?",
+          "answer": 2,
+          "points": 1,
+          "explanation": "$np = 10 \\times 0.2 = 2$."
+        },
+        {
+          "id": "st-q8",
+          "type": "numeric",
+          "prompt": "In a random sample of 200 students, 80 walk to school. Find the margin of error for a 95% confidence interval for the proportion who walk. Round to three decimal places.",
+          "answer": 0.068,
+          "tolerance": 0.002,
+          "points": 1,
+          "explanation": "$\\hat p = 0.4$; $1.96\\sqrt{0.4(0.6)/200} \\approx 0.068$."
+        },
+        {
+          "id": "st-q9",
+          "type": "choice",
+          "prompt": "A 95% confidence interval for a mean is (12.1, 15.7). Which statement is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The sample mean is between 12.1 and 15.7 with probability 0.95."
+            },
+            {
+              "id": "b",
+              "text": "If we repeated the sampling many times, about 95% of intervals built this way would capture the true mean."
+            },
+            {
+              "id": "c",
+              "text": "There is a 95% chance the true mean is between 12.1 and 15.7."
+            },
+            {
+              "id": "d",
+              "text": "95% of the data lie between 12.1 and 15.7."
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "The 95% describes the method's long-run capture rate, not the probability for one computed interval."
+        },
+        {
+          "id": "st-q10",
+          "type": "choice",
+          "prompt": "A test of $H_0: p = 0.5$ against $H_a: p > 0.5$ gives a p-value of 0.03. At $\\alpha = 0.05$, what should you conclude?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Reject $H_0$: $p$ is exactly 0.53."
+            },
+            {
+              "id": "b",
+              "text": "Fail to reject $H_0$."
+            },
+            {
+              "id": "c",
+              "text": "Reject $H_0$: there is convincing evidence that $p > 0.5$."
+            },
+            {
+              "id": "d",
+              "text": "Accept $H_0$: $p = 0.5$."
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "The p-value is below $\\alpha$, so the data give convincing evidence for $H_a$. We never 'accept' $H_0$."
+        },
+        {
+          "id": "st-q11",
+          "type": "choice",
+          "prompt": "Which change makes a confidence interval narrower, all else equal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A smaller sample size"
+            },
+            {
+              "id": "b",
+              "text": "More variable data"
+            },
+            {
+              "id": "c",
+              "text": "A higher confidence level"
+            },
+            {
+              "id": "d",
+              "text": "A larger sample size"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "The margin of error shrinks like $1/\\sqrt{n}$."
+        }
+      ]
+    },
+    {
+      "id": "frq",
+      "title": "Free response",
+      "minutes": 15,
+      "calculator": "graphing",
+      "questions": [
+        {
+          "id": "st-q12",
+          "type": "long",
+          "prompt": "A school wants to know whether a new reading app raises reading scores. 40 volunteers are available.\n\n**(a)** Describe how to carry out a completely randomized experiment with these students.\n\n**(b)** Explain why random assignment matters here.\n\n**(c)** Can the results be generalized to all students in the school? Explain.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "(a) Design",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No random assignment or no comparison group."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Random assignment described but vague (no method or no response variable)."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Randomly assigns 20 to the app and 20 to the usual routine with a clear method (names drawn, random numbers), and compares mean reading scores after a set time."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "(b) Purpose of randomization",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or confuses random assignment with random sampling."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Says it makes groups 'fair' without saying why."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Balances other variables (motivation, prior ability) across groups, so a difference can be attributed to the app."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "(c) Scope",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or says yes without reason."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Says no but gives a weak reason."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "No: the students were volunteers, not a random sample of the school, so results apply only to students like these volunteers."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**(a)** Number the 40 students, use a random number generator to pick 20 for the app; the other 20 keep their usual reading routine. After six weeks give both groups the same reading test and compare mean scores.\n\n**(b)** Random assignment spreads other influences, such as motivation or prior reading level, roughly evenly between groups, so a large difference in scores can be attributed to the app.\n\n**(c)** No. The students volunteered, so they are not a random sample of the school. The conclusion applies to students similar to these volunteers.",
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

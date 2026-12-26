@@ -54,6 +54,11 @@ describe('validatePack', () => {
 });
 
 describe('maths equivalence', () => {
+  it('reads xe^{2x} as x times e^{2x}', () => {
+    expect(mathEquivalent('e^{2x}+2xe^{2x}', '(1+2x)e^{2x}', ['x'])).toBe(true);
+    expect(mathEquivalent('xe^{x}', 'x\\cdot e^{x}', ['x'])).toBe(true);
+    expect(mathEquivalent('xe^{x}', 'e^{x}', ['x'])).toBe(false);
+  });
   it('converts common LaTeX', () => {
     expect(latexToExpr('\\frac{1}{2}x')).toBe('((1)/(2))x');
     expect(latexToExpr('\\sqrt{x}')).toBe('sqrt(x)');

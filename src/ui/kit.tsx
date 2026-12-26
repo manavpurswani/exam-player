@@ -145,7 +145,7 @@ export function SiteFooter() {
           <Logo className="text-ink" />
           <p>
             Free and open source. Not affiliated with College Board, ACT, the IB, Cambridge or any exam board, and it ships no past papers. It is
-            not proctoring software.
+            not proctoring software. Exam and curriculum names are trademarks of their owners, used only to say what a pack practises.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-x-10 gap-y-2">

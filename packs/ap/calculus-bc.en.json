@@ -1,0 +1,289 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.calculus-bc",
+  "title": "AP Calculus BC: series, parametric and polar",
+  "subject": "Calculus",
+  "level": "AP Calculus BC",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "The BC-only topics: series and convergence tests, Taylor polynomials and error, parametric and polar curves, integration by parts, logistic growth, Euler's method.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Calculus AB and BC Course and Exam Description",
+    "version": "current edition with fall 2026 clarifications",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Two parts, as on the exam: no calculator, then a graphing calculator.",
+  "tags": [
+    "series",
+    "taylor",
+    "parametric",
+    "polar",
+    "euler's method",
+    "logistic"
+  ],
+  "sections": [
+    {
+      "id": "nocalc",
+      "title": "Part A: No calculator",
+      "minutes": 25,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "bc-q1",
+          "type": "numeric",
+          "prompt": "Find the sum $\\displaystyle\\sum_{n=0}^{\\infty}\\left(\\tfrac{2}{3}\\right)^n$.",
+          "answer": 3,
+          "points": 1,
+          "explanation": "Geometric series with ratio $\\frac23$: $\\frac{1}{1-2/3} = 3$."
+        },
+        {
+          "id": "bc-q2",
+          "type": "choice",
+          "prompt": "What is the coefficient of $x^3$ in the Maclaurin series for $e^{2x}$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$8$"
+            },
+            {
+              "id": "b",
+              "text": "$\\tfrac{2}{3}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\tfrac{4}{3}$"
+            },
+            {
+              "id": "d",
+              "text": "$\\tfrac{1}{6}$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "$e^{u} = \\sum u^n/n!$ with $u = 2x$ gives $\\frac{(2x)^3}{3!} = \\frac{8}{6}x^3$."
+        },
+        {
+          "id": "bc-q3",
+          "type": "choice",
+          "prompt": "For which $x$ does $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{x^n}{n}$ converge?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$-1 \\le x < 1$"
+            },
+            {
+              "id": "b",
+              "text": "$-1 \\le x \\le 1$"
+            },
+            {
+              "id": "c",
+              "text": "$-1 < x < 1$"
+            },
+            {
+              "id": "d",
+              "text": "$-1 < x \\le 1$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "The ratio test gives radius $1$. At $x = 1$ it is the harmonic series (diverges); at $x = -1$ it is the alternating harmonic series (converges)."
+        },
+        {
+          "id": "bc-q4",
+          "type": "choice",
+          "prompt": "Which is $\\displaystyle\\int x e^{x}\\,dx$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$xe^x + e^x + C$"
+            },
+            {
+              "id": "b",
+              "text": "$\\tfrac{1}{2}x^2e^x + C$"
+            },
+            {
+              "id": "c",
+              "text": "$e^x - xe^x + C$"
+            },
+            {
+              "id": "d",
+              "text": "$xe^x - e^x + C$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "By parts with $u = x$, $dv = e^x dx$: $xe^x - \\int e^x dx$."
+        },
+        {
+          "id": "bc-q5",
+          "type": "numeric",
+          "prompt": "A curve is given by $x = t^2$, $y = t^3$. Find $\\dfrac{dy}{dx}$ when $t = 2$.",
+          "answer": 3,
+          "points": 1,
+          "explanation": "$\\frac{dy/dt}{dx/dt} = \\frac{3t^2}{2t} = \\frac{3t}{2} = 3$ at $t=2$."
+        },
+        {
+          "id": "bc-q6",
+          "type": "choice",
+          "prompt": "What is the area enclosed by the polar curve $r = 1 + \\cos\\theta$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$2\\pi$"
+            },
+            {
+              "id": "b",
+              "text": "$\\tfrac{3\\pi}{2}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\pi$"
+            },
+            {
+              "id": "d",
+              "text": "$\\tfrac{\\pi}{2}$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$\\frac12\\int_0^{2\\pi}(1+\\cos\\theta)^2 d\\theta = \\frac12(2\\pi + 0 + \\pi) = \\frac{3\\pi}{2}$."
+        },
+        {
+          "id": "bc-q7",
+          "type": "numeric",
+          "prompt": "Use Euler's method with step $0.5$ to approximate $y(1)$ for $\\dfrac{dy}{dx} = x + y$, $y(0) = 1$.",
+          "answer": 2.5,
+          "points": 1,
+          "explanation": "$y(0.5) \\approx 1 + 0.5(0+1) = 1.5$; $y(1) \\approx 1.5 + 0.5(0.5+1.5) = 2.5$."
+        },
+        {
+          "id": "bc-q8",
+          "type": "choice",
+          "prompt": "A population satisfies $\\dfrac{dP}{dt} = 0.4P\\left(1 - \\dfrac{P}{500}\\right)$ with $P(0) = 40$. At what population is it growing fastest?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$40$"
+            },
+            {
+              "id": "b",
+              "text": "$500$"
+            },
+            {
+              "id": "c",
+              "text": "$250$"
+            },
+            {
+              "id": "d",
+              "text": "$200$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "For logistic growth the rate $kP(1-P/L)$ is largest at half the carrying capacity, $L/2 = 250$."
+        },
+        {
+          "id": "bc-q9",
+          "type": "choice",
+          "prompt": "Which describes $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{n!}{10^n}$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It diverges"
+            },
+            {
+              "id": "b",
+              "text": "It converges conditionally"
+            },
+            {
+              "id": "c",
+              "text": "The ratio test is inconclusive"
+            },
+            {
+              "id": "d",
+              "text": "It converges absolutely"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "Ratio test: $\\frac{(n+1)!/10^{n+1}}{n!/10^n} = \\frac{n+1}{10} \\to \\infty > 1$."
+        }
+      ]
+    },
+    {
+      "id": "calc",
+      "title": "Part B: Graphing calculator",
+      "minutes": 20,
+      "calculator": "graphing",
+      "questions": [
+        {
+          "id": "bc-q10",
+          "type": "numeric",
+          "prompt": "Evaluate $\\displaystyle\\int_1^{\\infty}\\frac{1}{x^2}\\,dx$.",
+          "answer": 1,
+          "points": 1,
+          "explanation": "$\\lim_{b\\to\\infty}\\left[-\\frac1x\\right]_1^b = 0 - (-1) = 1$."
+        },
+        {
+          "id": "bc-q11",
+          "type": "numeric",
+          "prompt": "Find the arc length of $y = \\tfrac{2}{3}x^{3/2}$ from $x = 0$ to $x = 3$. Round to three decimal places.",
+          "answer": 4.667,
+          "tolerance": 0.002,
+          "points": 1,
+          "explanation": "$y' = x^{1/2}$, so $L = \\int_0^3\\sqrt{1+x}\\,dx = \\frac23(4^{3/2} - 1) = \\frac{14}{3} \\approx 4.667$."
+        },
+        {
+          "id": "bc-q12",
+          "type": "choice",
+          "prompt": "The polynomial $x - \\tfrac{x^3}{6}$ is used to approximate $\\sin(0.2)$. Which is the best bound on the error from the Lagrange error bound?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\dfrac{0.2^5}{5!} \\approx 2.7\\times10^{-6}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\dfrac{0.2^3}{3!} \\approx 1.3\\times10^{-3}$"
+            },
+            {
+              "id": "c",
+              "text": "$0.2^5 \\approx 3.2\\times10^{-4}$"
+            },
+            {
+              "id": "d",
+              "text": "$\\dfrac{0.2^4}{4!} \\approx 6.7\\times10^{-5}$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "The next non-zero term is the $x^5$ term, and every derivative of $\\sin$ is at most $1$ in size, so the error is at most $\\frac{0.2^5}{5!}$."
+        }
+      ]
+    }
+  ]
+}

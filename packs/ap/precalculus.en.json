@@ -1,0 +1,254 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.precalculus",
+  "title": "AP Precalculus: functions and models",
+  "subject": "Precalculus",
+  "level": "AP Precalculus",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions (the three units on the exam).",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Precalculus Course and Exam Description",
+    "version": "current edition with fall 2026 clarifications",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-precalculus-course-and-exam-description.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A no-calculator part, then a graphing-calculator part.",
+  "tags": [
+    "functions",
+    "rational functions",
+    "exponential",
+    "logarithms",
+    "trigonometry",
+    "polar"
+  ],
+  "sections": [
+    {
+      "id": "nocalc",
+      "title": "Part A: No calculator",
+      "minutes": 20,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "pc-q1",
+          "type": "choice",
+          "prompt": "The rational function $r(x) = \\dfrac{2x^2 - 8}{x^2 - x - 2}$ has a hole at which $x$-value?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It has no hole"
+            },
+            {
+              "id": "b",
+              "text": "$x = 2$"
+            },
+            {
+              "id": "c",
+              "text": "$x = -1$"
+            },
+            {
+              "id": "d",
+              "text": "$x = -2$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$\\frac{2(x-2)(x+2)}{(x-2)(x+1)}$: the factor $x-2$ cancels, leaving a hole at $x=2$ and a vertical asymptote at $x=-1$."
+        },
+        {
+          "id": "pc-q2",
+          "type": "choice",
+          "prompt": "What is the horizontal asymptote of $r(x) = \\dfrac{2x^2 - 8}{x^2 - x - 2}$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$y = 2$"
+            },
+            {
+              "id": "b",
+              "text": "$y = 0$"
+            },
+            {
+              "id": "c",
+              "text": "$y = 4$"
+            },
+            {
+              "id": "d",
+              "text": "$x = -1$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "The degrees are equal, so the asymptote is the ratio of leading coefficients, $2/1$."
+        },
+        {
+          "id": "pc-q3",
+          "type": "numeric",
+          "prompt": "Solve $\\log_2(x) + \\log_2(x - 2) = 3$.",
+          "answer": 4,
+          "points": 1,
+          "explanation": "$\\log_2(x(x-2)) = 3$, so $x^2 - 2x - 8 = 0$, $x = 4$ or $x=-2$; only $x = 4$ is in the domain."
+        },
+        {
+          "id": "pc-q4",
+          "type": "choice",
+          "prompt": "A function $f$ satisfies $f(x + 1) = 1.5\\,f(x)$ for every $x$. Which kind of function could $f$ be?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Quadratic"
+            },
+            {
+              "id": "b",
+              "text": "Linear"
+            },
+            {
+              "id": "c",
+              "text": "Exponential"
+            },
+            {
+              "id": "d",
+              "text": "Logarithmic"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Equal steps in input multiply the output by the same factor: that is the defining property of exponential functions."
+        },
+        {
+          "id": "pc-q5",
+          "type": "numeric",
+          "prompt": "What is the period of $y = 3\\sin\\!\\left(\\tfrac{\\pi}{4}x\\right) - 1$?",
+          "answer": 8,
+          "points": 1,
+          "explanation": "Period $= \\frac{2\\pi}{\\pi/4} = 8$."
+        },
+        {
+          "id": "pc-q6",
+          "type": "choice",
+          "prompt": "Which point in rectangular coordinates has polar coordinates $(r, \\theta) = \\left(4, \\tfrac{2\\pi}{3}\\right)$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$(2\\sqrt3,\\ -2)$"
+            },
+            {
+              "id": "b",
+              "text": "$(-2,\\ 2\\sqrt3)$"
+            },
+            {
+              "id": "c",
+              "text": "$(2,\\ -2\\sqrt3)$"
+            },
+            {
+              "id": "d",
+              "text": "$(-2\\sqrt3,\\ 2)$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$x = 4\\cos\\frac{2\\pi}{3} = -2$, $y = 4\\sin\\frac{2\\pi}{3} = 2\\sqrt3$."
+        },
+        {
+          "id": "pc-q7",
+          "type": "choice",
+          "prompt": "On which interval is $g(x) = -x^3 + 3x$ increasing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$(-\\sqrt3, \\sqrt3)$"
+            },
+            {
+              "id": "b",
+              "text": "$(-1, 1)$"
+            },
+            {
+              "id": "c",
+              "text": "$(1, \\infty)$"
+            },
+            {
+              "id": "d",
+              "text": "$(-\\infty, -1)$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "The graph rises between its turning points at $x = -1$ and $x = 1$ (where $g$ changes from decreasing to increasing and back)."
+        }
+      ]
+    },
+    {
+      "id": "calc",
+      "title": "Part B: Graphing calculator",
+      "minutes": 15,
+      "calculator": "graphing",
+      "questions": [
+        {
+          "id": "pc-q8",
+          "type": "numeric",
+          "prompt": "A culture doubles every 5 hours and starts with 300 cells. How many cells are there after 12 hours? Round to the nearest whole number.",
+          "answer": 1583,
+          "tolerance": 1,
+          "points": 1,
+          "explanation": "$300\\cdot 2^{12/5} \\approx 1583.4$."
+        },
+        {
+          "id": "pc-q9",
+          "type": "numeric",
+          "prompt": "Solve $5e^{0.3x} = 40$. Round to three decimal places.",
+          "answer": 6.931,
+          "tolerance": 0.002,
+          "points": 1,
+          "explanation": "$e^{0.3x} = 8$, so $x = \\frac{\\ln 8}{0.3} \\approx 6.931$."
+        },
+        {
+          "id": "pc-q10",
+          "type": "choice",
+          "prompt": "The table shows a quantity at equally spaced times: 6, 9, 13.5, 20.25. Which model fits exactly?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$y = 6(1.5)^t$"
+            },
+            {
+              "id": "b",
+              "text": "$y = 6 + 3t$"
+            },
+            {
+              "id": "c",
+              "text": "$y = 6t^{1.5}$"
+            },
+            {
+              "id": "d",
+              "text": "$y = 1.5(6)^t$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "Each value is $1.5$ times the one before, starting from $6$."
+        }
+      ]
+    }
+  ]
+}

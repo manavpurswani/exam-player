@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "validate": "node scripts/build-library.mjs --check",
-    "typecheck": "tsc -p ."
+    "typecheck": "tsc -p .",
+    "check:code": "node scripts/check-code.mjs"
   },
   "dependencies": {
     "@codemirror/commands": "^6.11.2",

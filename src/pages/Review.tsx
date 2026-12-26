@@ -78,6 +78,13 @@ export function SchemeView({ q }: { q: Question }) {
       return q.modelAnswer ? <Html md={q.modelAnswer} className="!text-[15px]" /> : null;
     case 'code':
       return (
+        <div className="space-y-2">
+        {q.solution && (
+          <div>
+            <p className="mb-1 text-xs text-muted">One correct solution</p>
+            <pre className="max-h-80 overflow-auto rounded-lg bg-sunk p-3 font-mono text-[13px] leading-relaxed">{q.solution}</pre>
+          </div>
+        )}
         <ul className="space-y-1 font-mono text-[13px]">
           {q.tests.map((t) => (
             <li key={t.name}>
@@ -85,6 +92,7 @@ export function SchemeView({ q }: { q: Question }) {
             </li>
           ))}
         </ul>
+        </div>
       );
   }
 }

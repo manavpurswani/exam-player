@@ -1,0 +1,307 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.calculus-ab",
+  "title": "AP Calculus AB: mixed practice",
+  "subject": "Calculus",
+  "level": "AP Calculus AB",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Limits, derivatives, integrals and differential equations across all eight AB units. A no-calculator part, then a graphing-calculator part.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Calculus AB and BC Course and Exam Description",
+    "version": "current edition with fall 2026 clarifications",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A short mixed set in the shape of the exam: a no-calculator part, then a part with a graphing calculator. Give exact answers unless a question asks you to round.",
+  "tags": [
+    "limits",
+    "derivatives",
+    "integrals",
+    "differential equations",
+    "related rates"
+  ],
+  "sections": [
+    {
+      "id": "nocalc",
+      "title": "Part A: No calculator",
+      "minutes": 25,
+      "calculator": "none",
+      "instructions": "Ten questions, 25 minutes. No calculator.",
+      "questions": [
+        {
+          "id": "ab-q1",
+          "type": "choice",
+          "prompt": "What is $\\displaystyle\\lim_{x\\to 3}\\frac{x^2-9}{x-3}$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$3$"
+            },
+            {
+              "id": "b",
+              "text": "$6$"
+            },
+            {
+              "id": "c",
+              "text": "The limit does not exist"
+            },
+            {
+              "id": "d",
+              "text": "$0$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Factor: $\\frac{(x-3)(x+3)}{x-3} = x+3$ for $x \\ne 3$, which tends to $6$."
+        },
+        {
+          "id": "ab-q2",
+          "type": "numeric",
+          "prompt": "Evaluate $\\displaystyle\\lim_{x\\to 0}\\frac{\\sin(5x)}{x}$.",
+          "answer": 5,
+          "points": 1,
+          "explanation": "Write it as $5\\cdot\\frac{\\sin(5x)}{5x}$; the second factor tends to $1$."
+        },
+        {
+          "id": "ab-q3",
+          "type": "math",
+          "prompt": "Find $\\dfrac{d}{dx}\\ln(x^2+1)$.",
+          "accept": [
+            "\\frac{2x}{x^2+1}"
+          ],
+          "points": 1,
+          "explanation": "Chain rule: $\\frac{1}{x^2+1}\\cdot 2x$."
+        },
+        {
+          "id": "ab-q4",
+          "type": "math",
+          "prompt": "Find $\\dfrac{d}{dx}\\left(x e^{2x}\\right)$.",
+          "accept": [
+            "e^{2x}+2xe^{2x}",
+            "(1+2x)e^{2x}"
+          ],
+          "points": 1,
+          "explanation": "Product rule: $1\\cdot e^{2x} + x\\cdot 2e^{2x}$."
+        },
+        {
+          "id": "ab-q5",
+          "type": "numeric",
+          "prompt": "The curve $x^2 + y^2 = 25$ passes through $(3, 4)$. Find $\\dfrac{dy}{dx}$ at that point. Give a decimal.",
+          "answer": -0.75,
+          "points": 1,
+          "explanation": "Implicitly, $2x + 2y\\,y' = 0$, so $y' = -x/y = -3/4$."
+        },
+        {
+          "id": "ab-q6",
+          "type": "numeric",
+          "prompt": "Evaluate $\\displaystyle\\int_0^2 (3x^2 - 2x)\\,dx$.",
+          "answer": 4,
+          "points": 1,
+          "explanation": "An antiderivative is $x^3 - x^2$; $(8-4) - 0 = 4$."
+        },
+        {
+          "id": "ab-q7",
+          "type": "choice",
+          "prompt": "A function $f$ has derivative $f'(x) = (x-1)(x+2)^2$. At which $x$-values does $f$ have a relative minimum?",
+          "options": [
+            {
+              "id": "a",
+              "text": "None"
+            },
+            {
+              "id": "b",
+              "text": "$x = -2$ and $x = 1$"
+            },
+            {
+              "id": "c",
+              "text": "$x = 1$ only"
+            },
+            {
+              "id": "d",
+              "text": "$x = -2$ only"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "$f'$ changes from negative to positive at $x=1$. At $x=-2$ the squared factor keeps $f'$ negative on both sides, so there is no extremum there."
+        },
+        {
+          "id": "ab-q8",
+          "type": "choice",
+          "prompt": "The radius of a circle grows at $2$ cm/s. How fast is its area growing when the radius is $5$ cm?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$10\\pi$ cm²/s"
+            },
+            {
+              "id": "b",
+              "text": "$20\\pi$ cm²/s"
+            },
+            {
+              "id": "c",
+              "text": "$4\\pi$ cm²/s"
+            },
+            {
+              "id": "d",
+              "text": "$25\\pi$ cm²/s"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$A = \\pi r^2$, so $\\frac{dA}{dt} = 2\\pi r\\frac{dr}{dt} = 2\\pi(5)(2) = 20\\pi$."
+        },
+        {
+          "id": "ab-q9",
+          "type": "choice",
+          "prompt": "Which is $\\displaystyle\\int \\cos(3x)\\,dx$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$-\\tfrac{1}{3}\\sin(3x) + C$"
+            },
+            {
+              "id": "b",
+              "text": "$3\\sin(3x) + C$"
+            },
+            {
+              "id": "c",
+              "text": "$\\tfrac{1}{3}\\sin(3x) + C$"
+            },
+            {
+              "id": "d",
+              "text": "$\\sin(3x) + C$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Differentiate each option: only $\\frac13\\sin(3x)$ gives back $\\cos(3x)$."
+        },
+        {
+          "id": "ab-q10",
+          "type": "math",
+          "prompt": "Solve $\\dfrac{dy}{dx} = 2xy$ with $y(0) = 3$. Type $y$ as a function of $x$.",
+          "accept": [
+            "3e^{x^2}"
+          ],
+          "points": 1,
+          "explanation": "Separate: $\\frac{dy}{y} = 2x\\,dx$, so $\\ln|y| = x^2 + C$ and $y = Ae^{x^2}$; $y(0)=3$ gives $A = 3$."
+        }
+      ]
+    },
+    {
+      "id": "calc",
+      "title": "Part B: Graphing calculator",
+      "minutes": 20,
+      "calculator": "graphing",
+      "instructions": "Four questions, 20 minutes. A graphing calculator is in the top bar.",
+      "questions": [
+        {
+          "id": "ab-q11",
+          "type": "numeric",
+          "prompt": "A particle moves along a line with velocity $v(t) = t^2 - 4t + 3$ for $0 \\le t \\le 4$. Find the **total distance** it travels.",
+          "answer": 4,
+          "tolerance": 0.01,
+          "points": 1,
+          "explanation": "$v = (t-1)(t-3)$ changes sign at $t=1$ and $t=3$. The pieces have areas $\\frac43, \\frac43, \\frac43$, so the distance is $4$ (the displacement is only $\\frac43$)."
+        },
+        {
+          "id": "ab-q12",
+          "type": "numeric",
+          "prompt": "Find the average value of $f(x) = \\sqrt{x}$ on $[0, 4]$. Round to three decimal places.",
+          "answer": 1.333,
+          "tolerance": 0.002,
+          "points": 1,
+          "explanation": "$\\frac{1}{4}\\int_0^4 \\sqrt{x}\\,dx = \\frac14\\cdot\\frac{2}{3}\\cdot 8 = \\frac43 \\approx 1.333$."
+        },
+        {
+          "id": "ab-q13",
+          "type": "numeric",
+          "prompt": "For $f(x) = x^3$ on $[0, 2]$, find the value $c$ guaranteed by the Mean Value Theorem. Round to three decimal places.",
+          "answer": 1.155,
+          "tolerance": 0.002,
+          "points": 1,
+          "explanation": "$\\frac{f(2)-f(0)}{2} = 4 = 3c^2$, so $c = \\frac{2}{\\sqrt3} \\approx 1.155$."
+        },
+        {
+          "id": "ab-q14",
+          "type": "long",
+          "prompt": "The function $f$ is twice differentiable with $f(2) = 5$, $f'(2) = 0$ and $f''(2) = -3$.\n\n**(a)** Does $f$ have a relative maximum, a relative minimum, or neither at $x = 2$? Justify your answer.\n\n**(b)** Write the equation of the tangent line to $f$ at $x = 2$ and use it to approximate $f(2.1)$. Is the approximation an overestimate or an underestimate? Explain.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "(a) Classification",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Wrong or no conclusion."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Says relative maximum without a valid reason."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Relative maximum, justified by $f'(2)=0$ and $f''(2)<0$ (second derivative test)."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "(b) Tangent line and estimate",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or wrong line."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Line $y = 5$ or estimate $f(2.1) \\approx 5$."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Both the line $y = 5$ and the estimate $5$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "(b) Over or under",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or wrong."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Overestimate, because $f'' < 0$ near $x=2$ makes the graph concave down, below its tangent line."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**(a)** $f'(2) = 0$ and $f''(2) = -3 < 0$, so by the second derivative test $f$ has a relative maximum at $x = 2$.\n\n**(b)** The tangent line is $y = 5 + 0(x-2)$, that is $y = 5$, so $f(2.1) \\approx 5$. Since $f''(2) < 0$ and $f''$ is continuous, $f$ is concave down near $2$ and lies below its tangent line, so $5$ is an **overestimate**.",
+          "math": true,
+          "points": 5
+        }
+      ]
+    }
+  ]
+}

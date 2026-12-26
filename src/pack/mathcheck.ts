@@ -159,9 +159,12 @@ export function latexToExpr(latex: string): string {
 
 const KNOWN = new Set(['pi', 'e', 'sqrt', 'nthRoot', 'log', 'log10', 'exp', 'Infinity', ...Object.values(FUNCS)]);
 
-/** "xy" with variables x and y means x*y, not one unknown called xy. */
+/**
+ * "xy" with variables x and y means x*y, not one unknown called xy. The
+ * constant e joins in too: the editor writes x e^{2x} as "xe^{2x}".
+ */
 function splitVariables(expr: string, vars: string[]): string {
-  const single = new Set(vars.filter((v) => v.length === 1));
+  const single = new Set([...vars.filter((v) => v.length === 1), 'e']);
   return expr.replace(/[a-zA-Z]{2,}/g, (word) => (!KNOWN.has(word) && [...word].every((c) => single.has(c)) ? [...word].join('*') : word));
 }
 

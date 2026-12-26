@@ -13,6 +13,7 @@
   ],
   "license": "CC-BY-SA-4.0",
   "description": "Differentiation rules, limits, tangents and optimisation. A no-calculator section, then a graphing-calculator section.",
+  "stage": "secondary",
   "tags": [
     "calculus",
     "derivatives",

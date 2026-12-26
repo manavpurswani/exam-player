@@ -24,11 +24,34 @@ export interface Pack {
   /** SPDX licence id. Community packs use CC-BY-SA-4.0 by default. */
   license: string;
   description?: string;
+  /**
+   * Where the pack sits in the library: a curriculum or exam it is written
+   * for ("AP", "IB Diploma", "GRE"...), and the stage of education.
+   * Names are used descriptively only; packs are never official material.
+   */
+  curriculum?: string;
+  stage?: Stage;
+  /** The public syllabus the questions follow, and when it was last checked. */
+  syllabus?: Syllabus;
   /** Markdown shown on the start screen. */
   instructions?: string;
   tags?: string[];
   stimuli?: Stimulus[];
   sections: Section[];
+}
+
+export type Stage = 'secondary' | 'admissions' | 'university' | 'graduate';
+
+export interface Syllabus {
+  /** The organisation that publishes the syllabus or runs the exam, e.g. "College Board". */
+  body: string;
+  /** The document's name, e.g. "AP Calculus AB and BC Course and Exam Description". */
+  name: string;
+  /** Its version or effective year, as the publisher states it. */
+  version?: string;
+  url?: string;
+  /** ISO date the pack was last checked against it. */
+  checked: string;
 }
 
 export interface Stimulus {
@@ -128,6 +151,8 @@ export interface CodeQuestion extends QuestionBase {
   language: 'python';
   starter?: string;
   tests: CodeTest[];
+  /** A reference solution: shown after the exam, and run against every test in CI. */
+  solution?: string;
   rubric?: RubricCriterion[];
 }
 

@@ -5,6 +5,7 @@
 const CALCULATORS = ['none', 'basic', 'scientific', 'graphing'];
 const TYPES = ['choice', 'numeric', 'text', 'math', 'long', 'code'];
 const ID = /^[a-z0-9][a-z0-9._-]*$/;
+const STAGES = ['secondary', 'admissions', 'university', 'graduate'];
 
 /**
  * @param {unknown} pack
@@ -26,6 +27,19 @@ export function validatePack(pack) {
   }
   if (!Array.isArray(p.authors) || p.authors.length === 0 || !p.authors.every((a) => a && str(a.name))) {
     err('authors', 'needs at least one { "name": ... }');
+  }
+
+  if (p.curriculum !== undefined && !str(p.curriculum)) err('curriculum', 'must be a non-empty string');
+  if (p.stage !== undefined && !STAGES.includes(p.stage)) err('stage', `one of ${STAGES.join(', ')}`);
+  if (p.syllabus !== undefined) {
+    const sy = p.syllabus;
+    if (!sy || typeof sy !== 'object') err('syllabus', 'must be an object');
+    else {
+      if (!str(sy.body)) err('syllabus.body', 'is required');
+      if (!str(sy.name)) err('syllabus.name', 'is required');
+      if (!str(sy.checked) || !/^\d{4}-\d{2}-\d{2}$/.test(sy.checked)) err('syllabus.checked', 'a date like 2026-12-26');
+      if (sy.url !== undefined && !/^https:\/\//.test(sy.url)) err('syllabus.url', 'must start with https://');
+    }
   }
 
   const stimulusIds = new Set();
@@ -140,6 +154,7 @@ function validateQuestion(q, qp, err, str) {
           if (!str(t?.code)) err(`${qp}.tests[${i}].code`, 'is required');
         });
       if (q.rubric !== undefined) validateRubric(q.rubric, `${qp}.rubric`, err, str);
+      if (q.solution !== undefined && !str(q.solution)) err(`${qp}.solution`, 'must be Python code');
       return;
   }
 }

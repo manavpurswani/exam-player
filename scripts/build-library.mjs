@@ -57,6 +57,9 @@ for (const file of files) {
     authors: pack.authors.map((a) => a.name),
     license: pack.license,
     tags: pack.tags ?? [],
+    curriculum: pack.curriculum,
+    stage: pack.stage,
+    syllabusBody: pack.syllabus?.body,
     types: [...new Set(qs.map((q) => q.type))],
     source: 'library',
     path: `packs/${pack.id}.json`,
@@ -77,7 +80,7 @@ if (check) {
 rmSync(out, { recursive: true, force: true });
 mkdirSync(join(out, 'packs'), { recursive: true });
 for (const e of entries) cpSync(join(root, e.file), join(out, e.path));
-entries.sort((a, b) => a.subject.localeCompare(b.subject) || a.title.localeCompare(b.title));
+entries.sort((a, b) => (a.curriculum ?? '~').localeCompare(b.curriculum ?? '~') || a.subject.localeCompare(b.subject) || a.level.localeCompare(b.level) || a.title.localeCompare(b.title));
 writeFileSync(join(out, 'index.json'), JSON.stringify({ generatedAt: new Date().toISOString(), packs: entries }, null, 1));
 
 // MathLive's fonts, served locally so the equation editor works offline.

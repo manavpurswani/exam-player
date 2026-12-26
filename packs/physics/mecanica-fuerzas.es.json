@@ -6,10 +6,20 @@
   "level": "Secundaria superior",
   "language": "es",
   "version": "1.0.0",
-  "authors": [{ "name": "Colaboradores de Exam Player" }],
+  "authors": [
+    {
+      "name": "Colaboradores de Exam Player"
+    }
+  ],
   "license": "CC-BY-SA-4.0",
   "description": "Cinemática con aceleración constante, leyes de Newton, caída libre y planos inclinados. Con calculadora científica.",
-  "tags": ["física", "mecánica", "newton", "cinemática"],
+  "stage": "secondary",
+  "tags": [
+    "física",
+    "mecánica",
+    "newton",
+    "cinemática"
+  ],
   "instructions": "Una sección de 30 minutos con calculadora científica. Usa $g = 9{,}8$ m/s² salvo que se indique otra cosa. Puedes escribir decimales con coma o con punto.",
   "sections": [
     {
@@ -45,12 +55,26 @@
           "prompt": "Si se duplica la masa de un objeto y la fuerza neta sobre él no cambia, su aceleración",
           "points": 1,
           "options": [
-            { "id": "a", "text": "se duplica" },
-            { "id": "b", "text": "no cambia" },
-            { "id": "c", "text": "se reduce a la mitad" },
-            { "id": "d", "text": "se reduce a la cuarta parte" }
+            {
+              "id": "a",
+              "text": "se duplica"
+            },
+            {
+              "id": "b",
+              "text": "no cambia"
+            },
+            {
+              "id": "c",
+              "text": "se reduce a la mitad"
+            },
+            {
+              "id": "d",
+              "text": "se reduce a la cuarta parte"
+            }
           ],
-          "answer": ["c"],
+          "answer": [
+            "c"
+          ],
           "explanation": "Con $F$ fija, $a = F/m$ es inversamente proporcional a la masa."
         },
         {
@@ -79,12 +103,26 @@
           "prompt": "Una nadadora empuja la pared de la piscina con los pies y sale hacia adelante. ¿Qué ley explica mejor este movimiento?",
           "points": 1,
           "options": [
-            { "id": "a", "text": "Primera ley de Newton (inercia)" },
-            { "id": "b", "text": "Segunda ley de Newton ($F = ma$) únicamente" },
-            { "id": "c", "text": "Tercera ley de Newton (acción y reacción)" },
-            { "id": "d", "text": "Ley de gravitación universal" }
+            {
+              "id": "a",
+              "text": "Primera ley de Newton (inercia)"
+            },
+            {
+              "id": "b",
+              "text": "Segunda ley de Newton ($F = ma$) únicamente"
+            },
+            {
+              "id": "c",
+              "text": "Tercera ley de Newton (acción y reacción)"
+            },
+            {
+              "id": "d",
+              "text": "Ley de gravitación universal"
+            }
           ],
-          "answer": ["c"],
+          "answer": [
+            "c"
+          ],
           "explanation": "Ella ejerce una fuerza sobre la pared y la pared ejerce sobre ella una fuerza igual y opuesta, que la impulsa."
         },
         {
@@ -104,16 +142,42 @@
           "points": 4,
           "wordLimit": 120,
           "rubric": [
-            { "id": "ley", "title": "Identifica la ley", "levels": [
-              { "points": 0, "descriptor": "No menciona la inercia ni la primera ley" },
-              { "points": 1, "descriptor": "Menciona la inercia sin explicarla" },
-              { "points": 2, "descriptor": "Explica que un cuerpo mantiene su velocidad si no actúa una fuerza neta sobre él" }
-            ] },
-            { "id": "aplica", "title": "Aplica la ley a la situación", "levels": [
-              { "points": 0, "descriptor": "Sin aplicación" },
-              { "points": 1, "descriptor": "Dice que el autobús frena y la persona no" },
-              { "points": 2, "descriptor": "Explica que la fuerza de frenado actúa sobre el autobús y los pies, no sobre el cuerpo superior, que sigue avanzando" }
-            ] }
+            {
+              "id": "ley",
+              "title": "Identifica la ley",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No menciona la inercia ni la primera ley"
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Menciona la inercia sin explicarla"
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Explica que un cuerpo mantiene su velocidad si no actúa una fuerza neta sobre él"
+                }
+              ]
+            },
+            {
+              "id": "aplica",
+              "title": "Aplica la ley a la situación",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Sin aplicación"
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Dice que el autobús frena y la persona no"
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Explica que la fuerza de frenado actúa sobre el autobús y los pies, no sobre el cuerpo superior, que sigue avanzando"
+                }
+              ]
+            }
           ],
           "modelAnswer": "Por la **primera ley de Newton**, un cuerpo mantiene su velocidad salvo que una fuerza neta actúe sobre él. Al frenar, la fuerza de frenado detiene el autobús y, por el rozamiento, los pies del pasajero. La parte superior del cuerpo no recibe esa fuerza al mismo tiempo, así que sigue moviéndose hacia adelante a la velocidad anterior: por eso el pasajero se inclina."
         }
