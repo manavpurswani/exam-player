@@ -1,0 +1,384 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.in.neet-ug",
+  "title": "NEET (UG) style: Physics, Chemistry, Biology",
+  "subject": "Mixed",
+  "level": "NEET (UG)",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Single-answer multiple choice across physics, chemistry and biology, with biology weighted double as on the real paper (45 + 45 + 90).",
+  "curriculum": "NEET",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "National Testing Agency",
+    "name": "NEET (UG) syllabus notified by the National Medical Commission",
+    "version": "NEET (UG) 2026 information bulletin",
+    "url": "https://www.nta.gov.in/cms/uploads/neet_Information_Bulletin_2026_6aee60b758.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Four options, one correct. No calculator, as on the pen-and-paper test. The real test marks +4 and −1; this pack shows raw marks.",
+  "tags": [
+    "physics",
+    "chemistry",
+    "botany",
+    "zoology"
+  ],
+  "sections": [
+    {
+      "id": "phy",
+      "title": "Physics",
+      "minutes": 5,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "neet-q1",
+          "type": "choice",
+          "prompt": "The SI unit of magnetic flux is",
+          "options": [
+            {
+              "id": "a",
+              "text": "henry"
+            },
+            {
+              "id": "b",
+              "text": "gauss"
+            },
+            {
+              "id": "c",
+              "text": "tesla"
+            },
+            {
+              "id": "d",
+              "text": "weber"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "neet-q2",
+          "type": "choice",
+          "prompt": "A wire's length is doubled by stretching, keeping its volume constant. Its resistance becomes",
+          "options": [
+            {
+              "id": "a",
+              "text": "4 times"
+            },
+            {
+              "id": "b",
+              "text": "2 times"
+            },
+            {
+              "id": "c",
+              "text": "the same"
+            },
+            {
+              "id": "d",
+              "text": "half"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "$R = \\rho L / A$; doubling $L$ halves $A$."
+        },
+        {
+          "id": "neet-q3",
+          "type": "choice",
+          "prompt": "Which colour of visible light has the largest frequency?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Red"
+            },
+            {
+              "id": "b",
+              "text": "Violet"
+            },
+            {
+              "id": "c",
+              "text": "Green"
+            },
+            {
+              "id": "d",
+              "text": "Yellow"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "chem",
+      "title": "Chemistry",
+      "minutes": 5,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "neet-q4",
+          "type": "choice",
+          "prompt": "The number of moles in 22 g of CO₂ is",
+          "options": [
+            {
+              "id": "a",
+              "text": "1"
+            },
+            {
+              "id": "b",
+              "text": "0.25"
+            },
+            {
+              "id": "c",
+              "text": "0.5"
+            },
+            {
+              "id": "d",
+              "text": "2"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "neet-q5",
+          "type": "choice",
+          "prompt": "Which is an example of a buffer solution?",
+          "options": [
+            {
+              "id": "a",
+              "text": "H₂SO₄ + Na₂SO₄"
+            },
+            {
+              "id": "b",
+              "text": "NaOH + NaCl"
+            },
+            {
+              "id": "c",
+              "text": "CH₃COOH + CH₃COONa"
+            },
+            {
+              "id": "d",
+              "text": "HCl + NaCl"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "neet-q6",
+          "type": "choice",
+          "prompt": "The IUPAC name of CH₃–CO–CH₃ is",
+          "options": [
+            {
+              "id": "a",
+              "text": "ethanone"
+            },
+            {
+              "id": "b",
+              "text": "propanone"
+            },
+            {
+              "id": "c",
+              "text": "propanal"
+            },
+            {
+              "id": "d",
+              "text": "propan-2-ol"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "bio",
+      "title": "Biology (Botany and Zoology)",
+      "minutes": 10,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "neet-q7",
+          "type": "choice",
+          "prompt": "Which organelle is called the powerhouse of the cell?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ribosome"
+            },
+            {
+              "id": "b",
+              "text": "Lysosome"
+            },
+            {
+              "id": "c",
+              "text": "Mitochondrion"
+            },
+            {
+              "id": "d",
+              "text": "Golgi body"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "neet-q8",
+          "type": "choice",
+          "prompt": "In which phase of meiosis does crossing over occur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Metaphase I"
+            },
+            {
+              "id": "b",
+              "text": "Diakinesis"
+            },
+            {
+              "id": "c",
+              "text": "Leptotene"
+            },
+            {
+              "id": "d",
+              "text": "Pachytene of prophase I"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "neet-q9",
+          "type": "choice",
+          "prompt": "The C₄ pathway first fixes CO₂ into",
+          "options": [
+            {
+              "id": "a",
+              "text": "ribulose bisphosphate"
+            },
+            {
+              "id": "b",
+              "text": "3-phosphoglycerate"
+            },
+            {
+              "id": "c",
+              "text": "oxaloacetate"
+            },
+            {
+              "id": "d",
+              "text": "pyruvate"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "neet-q10",
+          "type": "choice",
+          "prompt": "Which blood group is the universal donor (red cells)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A negative"
+            },
+            {
+              "id": "b",
+              "text": "B positive"
+            },
+            {
+              "id": "c",
+              "text": "AB positive"
+            },
+            {
+              "id": "d",
+              "text": "O negative"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "neet-q11",
+          "type": "choice",
+          "prompt": "Which hormone is secreted by the posterior pituitary?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Prolactin"
+            },
+            {
+              "id": "b",
+              "text": "TSH"
+            },
+            {
+              "id": "c",
+              "text": "Growth hormone"
+            },
+            {
+              "id": "d",
+              "text": "Oxytocin"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "The posterior pituitary releases oxytocin and vasopressin made in the hypothalamus."
+        },
+        {
+          "id": "neet-q12",
+          "type": "choice",
+          "prompt": "A cross between two heterozygous tall pea plants gives tall and dwarf offspring in the ratio",
+          "options": [
+            {
+              "id": "a",
+              "text": "1 : 1"
+            },
+            {
+              "id": "b",
+              "text": "3 : 1"
+            },
+            {
+              "id": "c",
+              "text": "1 : 2 : 1"
+            },
+            {
+              "id": "d",
+              "text": "9 : 3 : 3 : 1"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

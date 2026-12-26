@@ -6,9 +6,9 @@ import { Chip, fmtShort, textareaCls } from '../ui/kit';
 import { LETTERS } from '../exam/icons';
 import { budgetMs } from '../pack/insights';
 
-export function Html({ md, inline, className = '' }: { md: string; inline?: boolean; className?: string }) {
+export function Html({ md, inline, className = '', lang }: { md: string; inline?: boolean; className?: string; lang?: string }) {
   const html = useMemo(() => renderMarkdown(md, inline), [md, inline]);
-  return <div className={`prose-exam ${className}`} dangerouslySetInnerHTML={{ __html: html }} />;
+  return <div lang={lang} className={`prose-exam ${className}`} dangerouslySetInnerHTML={{ __html: html }} />;
 }
 
 function MathView({ latex }: { latex: string }) {
@@ -172,10 +172,10 @@ export function QuestionReview({
       {stim && (
         <details className="mb-3 rounded-lg bg-sunk px-3 py-2 text-sm">
           <summary className="cursor-pointer font-medium">{stim.title ?? 'Source'}</summary>
-          <Html md={stim.body} className="mt-2 !text-[15px]" />
+          <Html md={stim.body} lang={attempt.pack.language} className="mt-2 !text-[15px]" />
         </details>
       )}
-      <Html md={q.prompt} className="mb-4" />
+      <Html md={q.prompt} lang={attempt.pack.language} className="mb-4" />
       <div className="grid gap-4 md:grid-cols-2">
         <div>
           <p className="mb-1.5 text-xs font-semibold uppercase tracking-wide text-muted">{markAs === 'teacher' ? 'Student answer' : 'Your answer'}</p>

@@ -1,0 +1,294 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.br.enem-matematica",
+  "title": "ENEM Matemática: prática",
+  "subject": "Matemática",
+  "level": "Ensino médio",
+  "language": "pt-BR",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Questões contextualizadas de cinco alternativas sobre proporção, porcentagem, geometria, funções, estatística e probabilidade, como no segundo dia do Enem.",
+  "curriculum": "ENEM",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "Inep",
+    "name": "Matriz de Referência do Enem: Matemática e suas Tecnologias",
+    "version": "matriz vigente em 2026",
+    "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Cinco alternativas, uma correta. Sem calculadora. No Enem real, Matemática divide o tempo do segundo dia com Ciências da Natureza.",
+  "tags": [
+    "porcentagem",
+    "proporção",
+    "geometria",
+    "estatística",
+    "probabilidade"
+  ],
+  "sections": [
+    {
+      "id": "mat",
+      "title": "Matemática e suas Tecnologias",
+      "minutes": 30,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "enem-q1",
+          "type": "choice",
+          "prompt": "Uma receita de bolo usa 3 ovos para 8 porções. Para fazer 20 porções, mantendo a proporção, são necessários",
+          "options": [
+            {
+              "id": "a",
+              "text": "6 ovos"
+            },
+            {
+              "id": "b",
+              "text": "12 ovos"
+            },
+            {
+              "id": "c",
+              "text": "10 ovos"
+            },
+            {
+              "id": "d",
+              "text": "7,5 ovos, ou seja, 8 ovos na prática"
+            },
+            {
+              "id": "e",
+              "text": "5 ovos"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "$\\frac{3}{8} \\times 20 = 7{,}5$ ovos."
+        },
+        {
+          "id": "enem-q2",
+          "type": "choice",
+          "prompt": "Um produto de R\\$ 200,00 sofre um aumento de 10% e, depois, um desconto de 10%. O preço final é",
+          "options": [
+            {
+              "id": "a",
+              "text": "R\\$ 180,00"
+            },
+            {
+              "id": "b",
+              "text": "R\\$ 220,00"
+            },
+            {
+              "id": "c",
+              "text": "R\\$ 200,00"
+            },
+            {
+              "id": "d",
+              "text": "R\\$ 198,00"
+            },
+            {
+              "id": "e",
+              "text": "R\\$ 202,00"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "enem-q3",
+          "type": "choice",
+          "prompt": "Uma caixa-d'água tem formato de cilindro com raio de 1 m e altura de 2 m. Usando $\\pi \\approx 3$, sua capacidade é de aproximadamente",
+          "options": [
+            {
+              "id": "a",
+              "text": "12 000 litros"
+            },
+            {
+              "id": "b",
+              "text": "600 litros"
+            },
+            {
+              "id": "c",
+              "text": "3 000 litros"
+            },
+            {
+              "id": "d",
+              "text": "60 000 litros"
+            },
+            {
+              "id": "e",
+              "text": "6 000 litros"
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1,
+          "explanation": "$V = \\pi r^2 h \\approx 3 \\cdot 1 \\cdot 2 = 6$ m³ $= 6\\,000$ L."
+        },
+        {
+          "id": "enem-q4",
+          "type": "choice",
+          "prompt": "Um plano de celular cobra R\\$ 30,00 fixos mais R\\$ 0,50 por minuto. A função que dá o valor $V$ em função dos minutos $m$ é",
+          "options": [
+            {
+              "id": "a",
+              "text": "$V = 30{,}5m$"
+            },
+            {
+              "id": "b",
+              "text": "$V = 30m + 0{,}5$"
+            },
+            {
+              "id": "c",
+              "text": "$V = 30 + 0{,}5m$"
+            },
+            {
+              "id": "d",
+              "text": "$V = 30 - 0{,}5m$"
+            },
+            {
+              "id": "e",
+              "text": "$V = 0{,}5(30 + m)$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "enem-q5",
+          "type": "choice",
+          "prompt": "As notas de oito alunos foram 5, 6, 6, 7, 8, 8, 8 e 9. A mediana é",
+          "options": [
+            {
+              "id": "a",
+              "text": "7,5"
+            },
+            {
+              "id": "b",
+              "text": "7,125"
+            },
+            {
+              "id": "c",
+              "text": "6,5"
+            },
+            {
+              "id": "d",
+              "text": "8"
+            },
+            {
+              "id": "e",
+              "text": "7"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "enem-q6",
+          "type": "choice",
+          "prompt": "Em uma urna há 4 bolas azuis e 6 vermelhas. Retirando-se uma bola ao acaso, a probabilidade de ser azul é",
+          "options": [
+            {
+              "id": "a",
+              "text": "40%"
+            },
+            {
+              "id": "b",
+              "text": "60%"
+            },
+            {
+              "id": "c",
+              "text": "66%"
+            },
+            {
+              "id": "d",
+              "text": "4%"
+            },
+            {
+              "id": "e",
+              "text": "25%"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "enem-q7",
+          "type": "choice",
+          "prompt": "Um mapa está na escala 1 : 50 000. Uma distância de 4 cm no mapa corresponde, na realidade, a",
+          "options": [
+            {
+              "id": "a",
+              "text": "2 km"
+            },
+            {
+              "id": "b",
+              "text": "200 m"
+            },
+            {
+              "id": "c",
+              "text": "20 km"
+            },
+            {
+              "id": "d",
+              "text": "4 km"
+            },
+            {
+              "id": "e",
+              "text": "500 m"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "$4 \\times 50\\,000 = 200\\,000$ cm $= 2$ km."
+        },
+        {
+          "id": "enem-q8",
+          "type": "choice",
+          "prompt": "Uma rampa sobe 1 m a cada 12 m de comprimento horizontal. Sua inclinação, em porcentagem, é de aproximadamente",
+          "options": [
+            {
+              "id": "a",
+              "text": "83%"
+            },
+            {
+              "id": "b",
+              "text": "1,2%"
+            },
+            {
+              "id": "c",
+              "text": "12%"
+            },
+            {
+              "id": "d",
+              "text": "0,83%"
+            },
+            {
+              "id": "e",
+              "text": "8,3%"
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

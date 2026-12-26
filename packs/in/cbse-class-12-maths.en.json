@@ -1,0 +1,231 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.in.cbse-class-12-maths",
+  "title": "CBSE Class 12 Mathematics: practice",
+  "subject": "Mathematics",
+  "level": "Class XII",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Relations and functions, algebra, calculus, vectors and 3D geometry, linear programming and probability, weighted like the 2026-27 unit marks.",
+  "curriculum": "CBSE",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "Central Board of Secondary Education",
+    "name": "Mathematics (Code 041), Classes XI-XII curriculum",
+    "version": "2026-27",
+    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Calculators are not used in the CBSE theory paper. Give exact answers where you can.",
+  "tags": [
+    "matrices",
+    "calculus",
+    "vectors",
+    "linear programming",
+    "probability"
+  ],
+  "sections": [
+    {
+      "id": "th",
+      "title": "Theory",
+      "minutes": 45,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "cbse-q1",
+          "type": "choice",
+          "prompt": "What is the principal value of $\\sin^{-1}\\left(-\\frac12\\right)$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$-\\frac{\\pi}{3}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\frac{\\pi}{6}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\frac{7\\pi}{6}$"
+            },
+            {
+              "id": "d",
+              "text": "$-\\frac{\\pi}{6}$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "cbse-q2",
+          "type": "numeric",
+          "prompt": "If $A = \\begin{pmatrix}2 & 3\\\\1 & 4\\end{pmatrix}$, find $|\\operatorname{adj} A|$.",
+          "answer": 5,
+          "points": 1,
+          "explanation": "For a 2×2 matrix, $|\\operatorname{adj}A| = |A| = 5$."
+        },
+        {
+          "id": "cbse-q3",
+          "type": "math",
+          "prompt": "Find $\\dfrac{dy}{dx}$ if $y = \\sin^2(3x)$.",
+          "accept": [
+            "6\\sin(3x)\\cos(3x)",
+            "3\\sin(6x)"
+          ],
+          "points": 1
+        },
+        {
+          "id": "cbse-q4",
+          "type": "math",
+          "prompt": "Evaluate $\\displaystyle\\int \\frac{1}{x^2 + 9}\\,dx$. Omit the constant.",
+          "accept": [
+            "\\frac{1}{3}\\arctan\\left(\\frac{x}{3}\\right)",
+            "\\frac{1}{3}\\tan^{-1}\\left(\\frac{x}{3}\\right)"
+          ],
+          "points": 1
+        },
+        {
+          "id": "cbse-q5",
+          "type": "choice",
+          "prompt": "The order and degree of $\\left(\\dfrac{d^2y}{dx^2}\\right)^3 + \\dfrac{dy}{dx} = 0$ are",
+          "options": [
+            {
+              "id": "a",
+              "text": "order 2, degree 3"
+            },
+            {
+              "id": "b",
+              "text": "order 1, degree 3"
+            },
+            {
+              "id": "c",
+              "text": "order 2, degree 1"
+            },
+            {
+              "id": "d",
+              "text": "order 3, degree 2"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "cbse-q6",
+          "type": "numeric",
+          "prompt": "Find $|\\vec a \\times \\vec b|^2$ for $\\vec a = \\hat i - \\hat j + 2\\hat k$ and $\\vec b = 2\\hat i + \\hat j - \\hat k$.",
+          "answer": 35,
+          "points": 1
+        },
+        {
+          "id": "cbse-q7",
+          "type": "choice",
+          "prompt": "$P(A) = \\frac12$, $P(B) = \\frac13$ and $P(A \\cap B) = \\frac16$. Are $A$ and $B$ independent?",
+          "options": [
+            {
+              "id": "a",
+              "text": "No, because $P(A \\cap B) \\ne 0$"
+            },
+            {
+              "id": "b",
+              "text": "Yes, because $P(A \\cap B) = P(A)P(B)$"
+            },
+            {
+              "id": "c",
+              "text": "No, because $P(A) \\ne P(B)$"
+            },
+            {
+              "id": "d",
+              "text": "Yes, because $P(A) + P(B) < 1$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "cbse-q8",
+          "type": "numeric",
+          "prompt": "Maximise $Z = 3x + 2y$ subject to $x + y \\le 4$, $x \\le 3$, $x, y \\ge 0$.",
+          "answer": 11,
+          "points": 1,
+          "explanation": "Corner points $(0,0)$, $(3,0)$, $(3,1)$, $(0,4)$ give $Z = 0, 9, 11, 8$."
+        },
+        {
+          "id": "cbse-q9",
+          "type": "long",
+          "prompt": "Show that the function $f: \\mathbb{R} \\to \\mathbb{R}$, $f(x) = 3x - 5$, is one-one and onto, and find $f^{-1}$.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "One-one",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Claims it without proof."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$f(x_1) = f(x_2) \\Rightarrow 3x_1 - 5 = 3x_2 - 5 \\Rightarrow x_1 = x_2$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Onto",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Incomplete."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "For any $y$, $x = \\frac{y + 5}{3} \\in \\mathbb{R}$ gives $f(x) = y$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Inverse",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Minor error."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$f^{-1}(y) = \\frac{y + 5}{3}$."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**One-one:** if $3x_1 - 5 = 3x_2 - 5$ then $x_1 = x_2$.\n\n**Onto:** for any real $y$, take $x = \\frac{y+5}{3}$; then $f(x) = y$.\n\n**Inverse:** $f^{-1}(y) = \\dfrac{y + 5}{3}$.",
+          "math": true,
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

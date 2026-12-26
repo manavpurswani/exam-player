@@ -1,0 +1,351 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.in.jee-main",
+  "title": "JEE Main style: Physics, Chemistry, Mathematics",
+  "subject": "Mixed",
+  "level": "JEE Main (Paper 1)",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Each subject has multiple choice (Section A) and integer-answer questions (Section B), as in the 2027 pattern. The real paper marks +4 and −1; this pack shows raw marks.",
+  "curriculum": "JEE Main",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "National Testing Agency",
+    "name": "JEE (Main) syllabus 2027",
+    "version": "2027 (January and April sessions)",
+    "url": "https://jeemain.nta.nic.in/document/syllabus-2027/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Section B answers are whole numbers. No calculator. Use $g = 10$ m s⁻² where needed.",
+  "tags": [
+    "physics",
+    "chemistry",
+    "mathematics",
+    "numerical value"
+  ],
+  "sections": [
+    {
+      "id": "phy",
+      "title": "Physics",
+      "minutes": 15,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "jee-q1",
+          "type": "choice",
+          "prompt": "A body is projected at 30° to the horizontal with speed 20 m s⁻¹. Its maximum height is ($g = 10$ m s⁻²)",
+          "options": [
+            {
+              "id": "a",
+              "text": "5 m"
+            },
+            {
+              "id": "b",
+              "text": "20 m"
+            },
+            {
+              "id": "c",
+              "text": "10 m"
+            },
+            {
+              "id": "d",
+              "text": "2.5 m"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "$H = \\frac{u^2\\sin^2\\theta}{2g} = \\frac{400 \\times 0.25}{20} = 5$ m."
+        },
+        {
+          "id": "jee-q2",
+          "type": "choice",
+          "prompt": "Two resistors of 4 Ω and 12 Ω in parallel are connected to a 6 V ideal cell. The current from the cell is",
+          "options": [
+            {
+              "id": "a",
+              "text": "1.5 A"
+            },
+            {
+              "id": "b",
+              "text": "0.5 A"
+            },
+            {
+              "id": "c",
+              "text": "0.375 A"
+            },
+            {
+              "id": "d",
+              "text": "2 A"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "$R = 3$ Ω, $I = 6/3 = 2$ A."
+        },
+        {
+          "id": "jee-q3",
+          "type": "choice",
+          "prompt": "The de Broglie wavelength of a particle doubles when its kinetic energy",
+          "options": [
+            {
+              "id": "a",
+              "text": "becomes four times"
+            },
+            {
+              "id": "b",
+              "text": "becomes one quarter"
+            },
+            {
+              "id": "c",
+              "text": "doubles"
+            },
+            {
+              "id": "d",
+              "text": "halves"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$\\lambda = h/\\sqrt{2mK}$, so $\\lambda \\propto K^{-1/2}$."
+        },
+        {
+          "id": "jee-q4",
+          "type": "numeric",
+          "prompt": "**Section B.** A 2 kg block is pulled by a 20 N horizontal force on a surface with $\\mu_k = 0.5$ ($g = 10$). Find its acceleration in m s⁻².",
+          "answer": 5,
+          "points": 1
+        },
+        {
+          "id": "jee-q5",
+          "type": "numeric",
+          "prompt": "**Section B.** A lens of focal length +20 cm forms a real image of an object placed 30 cm in front of it. Find the image distance in cm.",
+          "answer": 59,
+          "points": 1,
+          "explanation": "$\\frac1v - \\frac1u = \\frac1f$ with $u = -30$: $v = 60$ cm."
+        }
+      ]
+    },
+    {
+      "id": "chem",
+      "title": "Chemistry",
+      "minutes": 15,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "jee-q6",
+          "type": "choice",
+          "prompt": "Which has the highest first ionisation enthalpy?",
+          "options": [
+            {
+              "id": "a",
+              "text": "B"
+            },
+            {
+              "id": "b",
+              "text": "C"
+            },
+            {
+              "id": "c",
+              "text": "O"
+            },
+            {
+              "id": "d",
+              "text": "N"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "N has a half-filled 2p subshell, more stable than O's."
+        },
+        {
+          "id": "jee-q7",
+          "type": "choice",
+          "prompt": "The hybridisation of the central atom in SF₆ is",
+          "options": [
+            {
+              "id": "a",
+              "text": "dsp²"
+            },
+            {
+              "id": "b",
+              "text": "sp³d"
+            },
+            {
+              "id": "c",
+              "text": "sp³d²"
+            },
+            {
+              "id": "d",
+              "text": "sp³"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "jee-q8",
+          "type": "choice",
+          "prompt": "Which is the strongest acid?",
+          "options": [
+            {
+              "id": "a",
+              "text": "CF₃COOH"
+            },
+            {
+              "id": "b",
+              "text": "HCOOH"
+            },
+            {
+              "id": "c",
+              "text": "CH₃COOH"
+            },
+            {
+              "id": "d",
+              "text": "CCl₃COOH"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "Three fluorines withdraw electron density most strongly, stabilising the conjugate base."
+        },
+        {
+          "id": "jee-q9",
+          "type": "numeric",
+          "prompt": "**Section B.** How many moles of electrons are needed to reduce 1 mol of MnO₄⁻ to Mn²⁺?",
+          "answer": 5,
+          "points": 1
+        },
+        {
+          "id": "jee-q10",
+          "type": "numeric",
+          "prompt": "**Section B.** Find the number of structural isomers (alcohols only) with formula C₄H₁₀O.",
+          "answer": 4,
+          "points": 1,
+          "explanation": "Butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol."
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "Mathematics",
+      "minutes": 15,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "jee-q11",
+          "type": "choice",
+          "prompt": "If $\\alpha, \\beta$ are roots of $x^2 - 5x + 6 = 0$, then $\\alpha^2 + \\beta^2$ equals",
+          "options": [
+            {
+              "id": "a",
+              "text": "25"
+            },
+            {
+              "id": "b",
+              "text": "19"
+            },
+            {
+              "id": "c",
+              "text": "11"
+            },
+            {
+              "id": "d",
+              "text": "13"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "jee-q12",
+          "type": "choice",
+          "prompt": "$\\displaystyle\\lim_{x\\to 0} \\frac{1 - \\cos 2x}{x^2}$ equals",
+          "options": [
+            {
+              "id": "a",
+              "text": "1"
+            },
+            {
+              "id": "b",
+              "text": "4"
+            },
+            {
+              "id": "c",
+              "text": "0"
+            },
+            {
+              "id": "d",
+              "text": "2"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "jee-q13",
+          "type": "choice",
+          "prompt": "The number of ways to choose a committee of 3 from 5 men and 4 women with at least one woman is",
+          "options": [
+            {
+              "id": "a",
+              "text": "10"
+            },
+            {
+              "id": "b",
+              "text": "60"
+            },
+            {
+              "id": "c",
+              "text": "84"
+            },
+            {
+              "id": "d",
+              "text": "74"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "$\\binom93 - \\binom53 = 84 - 10 = 74$."
+        },
+        {
+          "id": "jee-q14",
+          "type": "numeric",
+          "prompt": "**Section B.** Find the coefficient of $x^3$ in $(1 + x)^{8}$.",
+          "answer": 56,
+          "points": 1
+        },
+        {
+          "id": "jee-q15",
+          "type": "numeric",
+          "prompt": "**Section B.** If $\\displaystyle\\int_0^{a} 3x^2\\,dx = 64$, find $a$.",
+          "answer": 4,
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

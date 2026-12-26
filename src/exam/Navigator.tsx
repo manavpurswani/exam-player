@@ -3,17 +3,19 @@ import { isAnswered } from '../pack/marking';
 import type { Attempt, Section } from '../pack/types';
 import { Button } from '../ui/kit';
 import { FlagIcon } from './icons';
+import { useT } from '../lib/i18n';
 
 export function sectionOffset(attempt: Attempt, sectionIndex: number) {
   return attempt.pack.sections.slice(0, sectionIndex).reduce((a, s) => a + s.questions.length, 0);
 }
 
 function Cell({ n, answered, flagged, current, onClick }: { n: number; answered: boolean; flagged: boolean; current: boolean; onClick: () => void }) {
+  const t = useT();
   return (
     <button
       type="button"
       onClick={onClick}
-      aria-label={`Question ${n}${answered ? ', answered' : ', not answered'}${flagged ? ', marked for review' : ''}${current ? ', current' : ''}`}
+      aria-label={`${t('question')} ${n}${answered ? t('cellAnswered') : t('cellNotAnswered')}${flagged ? t('markedSuffix') : ''}${current ? t('cellCurrent') : ''}`}
       className={`relative flex h-10 w-10 items-center justify-center rounded-md text-sm font-semibold num active:scale-[0.97] ${
         answered ? 'bg-accent text-accent-ink' : 'border-2 border-dashed border-[color-mix(in_srgb,var(--ink)_35%,var(--line))] text-ink'
       } ${current ? 'ring-2 ring-ink ring-offset-2 ring-offset-surface' : ''}`}
@@ -29,11 +31,12 @@ function Cell({ n, answered, flagged, current, onClick }: { n: number; answered:
 }
 
 export function Legend() {
+  const t = useT();
   return (
     <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-muted">
-      <span className="flex items-center gap-1.5"><span className="h-3.5 w-3.5 rounded-sm bg-accent" /> Answered</span>
-      <span className="flex items-center gap-1.5"><span className="h-3.5 w-3.5 rounded-sm border-2 border-dashed border-[color-mix(in_srgb,var(--ink)_35%,var(--line))]" /> Not answered</span>
-      <span className="flex items-center gap-1.5 text-flag"><FlagIcon filled /> <span className="text-muted">For review</span></span>
+      <span className="flex items-center gap-1.5"><span className="h-3.5 w-3.5 rounded-sm bg-accent" /> {t('answered')}</span>
+      <span className="flex items-center gap-1.5"><span className="h-3.5 w-3.5 rounded-sm border-2 border-dashed border-[color-mix(in_srgb,var(--ink)_35%,var(--line))]" /> {t('notAnswered')}</span>
+      <span className="flex items-center gap-1.5 text-flag"><FlagIcon filled /> <span className="text-muted">{t('forReview')}</span></span>
     </div>
   );
 }
@@ -72,6 +75,7 @@ export function NavigatorPopover({
   onPick: (id: string) => void;
   onReview: () => void;
 }) {
+  const t = useT();
   return (
     <AnimatePresence>
       {open && (
@@ -79,7 +83,7 @@ export function NavigatorPopover({
           <div className="fixed inset-0 z-30" onClick={onClose} aria-hidden="true" />
           <motion.div
             role="dialog"
-            aria-label="Question navigator"
+            aria-label={t('navigator')}
             initial={{ opacity: 0, y: 8, x: '-50%' }}
             animate={{ opacity: 1, y: 0, x: '-50%' }}
             exit={{ opacity: 0, y: 8, x: '-50%' }}
@@ -91,13 +95,13 @@ export function NavigatorPopover({
                 <p className="font-semibold">{section.title}</p>
                 <div className="mt-2"><Legend /></div>
               </div>
-              <button type="button" onClick={onClose} className="rounded-md p-1 text-muted hover:bg-sunk" aria-label="Close">
+              <button type="button" onClick={onClose} className="rounded-md p-1 text-muted hover:bg-sunk" aria-label={t('close')}>
                 <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
               </button>
             </div>
             <QuestionGrid attempt={attempt} section={section} offset={offset} onPick={(id) => { onPick(id); onClose(); }} />
             <div className="mt-5 flex justify-center">
-              <Button variant="secondary" onClick={() => { onReview(); onClose(); }}>Go to review page</Button>
+              <Button variant="secondary" onClick={() => { onReview(); onClose(); }}>{t('goReview')}</Button>
             </div>
           </motion.div>
         </>

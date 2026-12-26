@@ -96,9 +96,9 @@ function PackCard({ e }: { e: CatalogEntry }) {
         {e.language !== 'en' && <Chip>{languageName(e.language)}</Chip>}
         {e.source === 'local' && <Chip tone="flag">On this device</Chip>}
       </div>
-      <p className="mt-3 font-display text-lg font-semibold leading-snug group-hover:underline">{e.title}</p>
-      <p className="mt-1 text-sm text-muted">{e.level}</p>
-      {e.description && <p className="mt-2 line-clamp-2 text-sm text-muted">{e.description}</p>}
+      <p lang={e.language} className="mt-3 font-display text-lg font-semibold leading-snug group-hover:underline">{e.title}</p>
+      <p lang={e.language} className="mt-1 text-sm text-muted">{e.level}</p>
+      {e.description && <p lang={e.language} className="mt-2 line-clamp-2 text-sm text-muted">{e.description}</p>}
       <div className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 pt-4 text-xs text-muted">
         <span className="num">{e.minutes} min</span>
         <span className="num">{e.questions} questions</span>

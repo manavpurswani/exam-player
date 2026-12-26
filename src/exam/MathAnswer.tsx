@@ -1,22 +1,24 @@
 import { MathfieldElement } from 'mathlive';
 import { useEffect, useRef } from 'react';
+import { useT, type Key } from '../lib/i18n';
 
 // Fonts are copied into the build (scripts/build-library.mjs) so the editor works offline.
 MathfieldElement.fontsDirectory = new URL('mathlive-fonts/', document.baseURI).href;
 MathfieldElement.soundsDirectory = null;
 
-const TEMPLATES: { label: string; latex: string; insert: string }[] = [
-  { label: 'Fraction', latex: '\\frac{a}{b}', insert: '\\frac{#@}{#?}' },
-  { label: 'Power', latex: 'x^n', insert: '#@^{#?}' },
-  { label: 'Square root', latex: '\\sqrt{x}', insert: '\\sqrt{#0}' },
-  { label: 'nth root', latex: '\\sqrt[n]{x}', insert: '\\sqrt[#?]{#0}' },
-  { label: 'Pi', latex: '\\pi', insert: '\\pi' },
-  { label: 'Absolute value', latex: '|x|', insert: '\\left|#0\\right|' },
+const TEMPLATES: { label: Key; latex: string; insert: string }[] = [
+  { label: 'tplFraction', latex: '\\frac{a}{b}', insert: '\\frac{#@}{#?}' },
+  { label: 'tplPower', latex: 'x^n', insert: '#@^{#?}' },
+  { label: 'tplSqrt', latex: '\\sqrt{x}', insert: '\\sqrt{#0}' },
+  { label: 'tplNroot', latex: '\\sqrt[n]{x}', insert: '\\sqrt[#?]{#0}' },
+  { label: 'tplPi', latex: '\\pi', insert: '\\pi' },
+  { label: 'tplAbs', latex: '|x|', insert: '\\left|#0\\right|' },
 ];
 
 export default function MathAnswer({ value, onChange, readOnly = false }: { value: string; onChange: (latex: string) => void; readOnly?: boolean }) {
   const ref = useRef<MathfieldElement>(null);
   const cb = useRef(onChange);
+  const tr = useT();
   cb.current = onChange;
 
   useEffect(() => {
@@ -40,14 +42,14 @@ export default function MathAnswer({ value, onChange, readOnly = false }: { valu
 
   return (
     <div>
-      <p className="mb-2 text-sm font-medium text-muted" id="math-label">Your answer</p>
-      <div className={`mb-2 flex flex-wrap gap-1.5 ${readOnly ? 'hidden' : ''}`} role="toolbar" aria-label="Insert maths">
+      <p className="mb-2 text-sm font-medium text-muted" id="math-label">{tr('yourAnswer')}</p>
+      <div className={`mb-2 flex flex-wrap gap-1.5 ${readOnly ? 'hidden' : ''}`} role="toolbar" aria-label={tr('insertMaths')}>
         {TEMPLATES.map((t) => (
           <button
             key={t.label}
             type="button"
-            title={t.label}
-            aria-label={t.label}
+            title={tr(t.label)}
+            aria-label={tr(t.label)}
             onPointerDown={(e) => e.preventDefault()}
             onClick={() => {
               ref.current?.executeCommand(['insert', t.insert]);
@@ -60,7 +62,7 @@ export default function MathAnswer({ value, onChange, readOnly = false }: { valu
         ))}
       </div>
       <math-field ref={ref as never} aria-labelledby="math-label" math-virtual-keyboard-policy="auto" />
-      <p className="mt-2 text-xs text-muted">Type <kbd className="num">/</kbd> for a fraction, <kbd className="num">^</kbd> for a power, <kbd className="num">sqrt</kbd> for a root. Arrow keys move between parts.</p>
+      <p className="mt-2 text-xs text-muted">{tr('mathHint').split(/(\s\/\s|\s\^\s|\ssqrt\s)/).map((part, i) => (i % 2 ? <span key={i}> <kbd className="num">{part.trim()}</kbd> </span> : part))}</p>
     </div>
   );
 }

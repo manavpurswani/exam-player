@@ -1,0 +1,198 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.es.pau-matematicas-ii",
+  "title": "PAU Matemáticas II: práctica",
+  "subject": "Matemáticas",
+  "level": "2.º de Bachillerato (Ciencias y Tecnología)",
+  "language": "es",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Álgebra, análisis, geometría y probabilidad de Matemáticas II, con preguntas de contexto como en la PAU desde 2025. Cada comunidad publica su propio examen.",
+  "curriculum": "PAU (Spain)",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "Ministerio de Educación, Formación Profesional y Deportes",
+    "name": "Real Decreto 243/2022 (Bachillerato), Matemáticas II",
+    "version": "LOMLOE; PAU según el RD 534/2024, modificado por el RD 482/2025",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5521",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Un único ejercicio de 90 minutos, como en la PAU. Puedes usar una calculadora científica no programable. Justifica tus respuestas.",
+  "tags": [
+    "matrices",
+    "sistemas",
+    "derivadas",
+    "integrales",
+    "geometría",
+    "probabilidad"
+  ],
+  "sections": [
+    {
+      "id": "ej",
+      "title": "Ejercicio de Matemáticas II",
+      "minutes": 90,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "pau-q1",
+          "type": "numeric",
+          "prompt": "Calcula el determinante de $A = \\begin{pmatrix}1 & 2 & 0\\\\0 & 1 & 3\\\\2 & 0 & 1\\end{pmatrix}$.",
+          "answer": 13,
+          "points": 1
+        },
+        {
+          "id": "pau-q2",
+          "type": "choice",
+          "prompt": "Para el sistema $\\begin{cases} x + y + z = 1 \\\\ x + ay + z = 2 \\\\ x + y + az = 3 \\end{cases}$, ¿para qué valor de $a$ el sistema es incompatible?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Para ningún valor de $a$"
+            },
+            {
+              "id": "b",
+              "text": "$a = 1$"
+            },
+            {
+              "id": "c",
+              "text": "$a = 0$"
+            },
+            {
+              "id": "d",
+              "text": "$a = -1$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "El determinante es $(a-1)^2$; se anula solo en $a = 1$. Entonces la primera y la segunda ecuación tienen el mismo primer miembro y distinto término independiente."
+        },
+        {
+          "id": "pau-q3",
+          "type": "numeric",
+          "prompt": "Calcula $\\displaystyle\\lim_{x\\to 0}\\frac{e^x - 1 - x}{x^2}$. Da el resultado en forma decimal.",
+          "answer": 0.5,
+          "tolerance": 1e-09,
+          "points": 1,
+          "explanation": "Aplicando L'Hôpital dos veces: $\\frac{e^x}{2} \\to \\frac12$."
+        },
+        {
+          "id": "pau-q4",
+          "type": "math",
+          "prompt": "Calcula la derivada de $f(x) = \\ln(x^2 + 4)$.",
+          "accept": [
+            "\\frac{2x}{x^2+4}"
+          ],
+          "points": 1
+        },
+        {
+          "id": "pau-q5",
+          "type": "numeric",
+          "prompt": "Calcula el área del recinto limitado por la parábola $y = 4 - x^2$ y el eje $OX$. Da el resultado con dos decimales.",
+          "answer": 10.67,
+          "tolerance": 0.01,
+          "unit": "u²",
+          "points": 1,
+          "explanation": "$\\int_{-2}^{2}(4 - x^2)\\,dx = \\frac{32}{3} \\approx 10{,}67$."
+        },
+        {
+          "id": "pau-q6",
+          "type": "numeric",
+          "prompt": "Calcula la distancia del punto $P(1, 3, -1)$ al plano $\\pi: 2x - 2y + z = 4$.",
+          "answer": 3.0,
+          "tolerance": 0.001,
+          "unit": "u",
+          "points": 1,
+          "explanation": "$d = \\frac{|2 - 6 - 1 - 4|}{\\sqrt{9}} = \\frac{9}{3} = 3$."
+        },
+        {
+          "id": "pau-q7",
+          "type": "numeric",
+          "prompt": "Una prueba detecta una enfermedad que tiene el 2 % de la población. Si la persona está enferma, da positivo el 95 % de las veces; si está sana, da positivo (falso positivo) el 3 %. Una persona da positivo. ¿Cuál es la probabilidad de que esté enferma? Da tres decimales.",
+          "answer": 0.393,
+          "tolerance": 0.001,
+          "points": 1,
+          "explanation": "Teorema de Bayes: $\\frac{0{,}02 \\cdot 0{,}95}{0{,}02 \\cdot 0{,}95 + 0{,}98 \\cdot 0{,}03} \\approx 0.393$."
+        },
+        {
+          "id": "pau-q8",
+          "type": "numeric",
+          "prompt": "El tiempo que tarda un autobús en hacer su recorrido sigue una normal de media 40 min y desviación típica 4 min. ¿Qué probabilidad hay de que tarde entre 36 y 46 min? Da cuatro decimales.",
+          "answer": 0.7745,
+          "tolerance": 0.0005,
+          "points": 1
+        },
+        {
+          "id": "pau-q9",
+          "type": "long",
+          "prompt": "Una empresa fabrica cajas sin tapa a partir de láminas cuadradas de cartón de 30 cm de lado, recortando un cuadrado de lado $x$ en cada esquina y doblando los bordes.\n\n**a)** Expresa el volumen $V(x)$ de la caja e indica su dominio.\n\n**b)** Halla el valor de $x$ que hace máximo el volumen y justifica que es un máximo.\n\n**c)** Calcula ese volumen máximo.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "a) Función y dominio",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Incorrecta."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Función correcta sin dominio, o al revés."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$V(x) = x(30 - 2x)^2$ con $0 < x < 15$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "b) Máximo",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Sin método."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Deriva bien pero no justifica o no descarta $x = 15$."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$V'(x) = (30-2x)(30-6x) = 0$; en el dominio, $x = 5$; $V''(5) < 0$ o cambio de signo, máximo."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "c) Volumen",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Falta."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Error de cálculo."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$V(5) = 5 \\cdot 20^2 = 2000$ cm³."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**a)** La base mide $30 - 2x$ y la altura $x$: $V(x) = x(30 - 2x)^2$, con $0 < x < 15$.\n\n**b)** $V'(x) = (30 - 2x)^2 - 4x(30 - 2x) = (30 - 2x)(30 - 6x)$. Se anula en $x = 15$ (fuera del dominio) y en $x = 5$. $V'$ pasa de positiva a negativa en $x = 5$, luego es un máximo.\n\n**c)** $V(5) = 5 \\cdot 20^2 = 2000$ cm³.",
+          "math": true,
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

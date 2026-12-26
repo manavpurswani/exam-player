@@ -1,0 +1,198 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.de.abitur-mathematik",
+  "title": "Abitur Mathematik: Übungsaufgaben",
+  "subject": "Mathematik",
+  "level": "Gymnasiale Oberstufe, erhöhtes Anforderungsniveau",
+  "language": "de",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Analysis, Analytische Geometrie und Stochastik, mit einem hilfsmittelfreien Teil A und einem Teil B mit Taschenrechner wie im IQB-Aufgabenpool. Die Länder setzen die Prüfung jeweils selbst um.",
+  "curriculum": "Abitur",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "Kultusministerkonferenz (KMK) und IQB",
+    "name": "Bildungsstandards im Fach Mathematik für die Allgemeine Hochschulreife",
+    "version": "KMK-Standards 2012; IQB-Aufgabenpool, Prüfungsjahr 2026",
+    "url": "https://www.iqb.hu-berlin.de/de/schule/sekundarstufe-ii/bildungsstandards-fuer-die-allgemeine-hochschulreife/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Teil A ohne Hilfsmittel, Teil B mit wissenschaftlichem Taschenrechner. Dezimalzahlen mit Komma oder Punkt.",
+  "tags": [
+    "Analysis",
+    "Analytische Geometrie",
+    "Stochastik"
+  ],
+  "sections": [
+    {
+      "id": "a",
+      "title": "Teil A (hilfsmittelfrei)",
+      "minutes": 30,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "abi-q1",
+          "type": "math",
+          "prompt": "Bestimme die erste Ableitung von $f(x) = (2x + 1)e^{-x}$.",
+          "accept": [
+            "(1-2x)e^{-x}",
+            "e^{-x}(1-2x)"
+          ],
+          "points": 1
+        },
+        {
+          "id": "abi-q2",
+          "type": "numeric",
+          "prompt": "Berechne $\\displaystyle\\int_1^{e} \\frac{2}{x}\\,dx$.",
+          "answer": 2,
+          "points": 1
+        },
+        {
+          "id": "abi-q3",
+          "type": "choice",
+          "prompt": "Die Gerade $g: \\vec x = \\begin{pmatrix}1\\\\0\\\\2\\end{pmatrix} + t\\begin{pmatrix}2\\\\1\\\\-1\\end{pmatrix}$ und die Ebene $E: x_1 - x_2 + x_3 = 3$. Welche Aussage stimmt?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$g$ schneidet $E$ in genau einem Punkt"
+            },
+            {
+              "id": "b",
+              "text": "$g$ liegt in $E$"
+            },
+            {
+              "id": "c",
+              "text": "$g$ steht senkrecht auf $E$"
+            },
+            {
+              "id": "d",
+              "text": "$g$ ist echt parallel zu $E$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Richtungsvektor mal Normalenvektor: $2 - 1 - 1 = 0$, also parallel; der Stützpunkt erfüllt $1 - 0 + 2 = 3$, liegt also in $E$."
+        },
+        {
+          "id": "abi-q4",
+          "type": "numeric",
+          "prompt": "Ein Glücksrad hat drei gleich große rote und ein blaues Feld. Es wird zweimal gedreht. Wie groß ist die Wahrscheinlichkeit für zweimal Rot? Gib eine Dezimalzahl an.",
+          "answer": 0.5625,
+          "tolerance": 1e-09,
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "Teil B (mit Taschenrechner)",
+      "minutes": 40,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "abi-q5",
+          "type": "numeric",
+          "prompt": "Gegeben ist $f(x) = x^3 - 6x^2 + 9x$. Bestimme die $x$-Koordinate des Wendepunkts.",
+          "answer": 2,
+          "points": 1
+        },
+        {
+          "id": "abi-q6",
+          "type": "numeric",
+          "prompt": "Berechne den Inhalt der Fläche, die der Graph von $f$ im Intervall $[0; 3]$ mit der $x$-Achse einschließt. Runde auf zwei Nachkommastellen.",
+          "answer": 6.75,
+          "tolerance": 0.005,
+          "points": 1,
+          "explanation": "$\\int_0^3 f(x)\\,dx = \\frac{27}{4} = 6{,}75$."
+        },
+        {
+          "id": "abi-q7",
+          "type": "numeric",
+          "prompt": "4 % der Bauteile einer Lieferung sind defekt. Es werden 50 Bauteile zufällig entnommen. Berechne die Wahrscheinlichkeit, dass höchstens 3 defekt sind. Runde auf drei Nachkommastellen.",
+          "answer": 0.861,
+          "tolerance": 0.001,
+          "points": 1
+        },
+        {
+          "id": "abi-q8",
+          "type": "numeric",
+          "prompt": "Berechne den Abstand der Punkte $P(2 \\mid -1 \\mid 3)$ und $Q(5 \\mid 3 \\mid 3)$.",
+          "answer": 5.0,
+          "tolerance": 1e-09,
+          "points": 1
+        },
+        {
+          "id": "abi-q9",
+          "type": "long",
+          "prompt": "Die momentane Änderungsrate der Wassermenge in einem Becken wird für $0 \\le t \\le 8$ (in Stunden) durch $r(t) = -t^2 + 6t$ (in m³/h) beschrieben. Zu Beginn befinden sich 20 m³ im Becken.\n\n**a)** Bestimme den Zeitpunkt, zu dem das Wasser am stärksten zunimmt.\n\n**b)** Berechne die Wassermenge nach 6 Stunden.\n\n**c)** Gib an, ab wann die Wassermenge abnimmt, und begründe.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "a) Maximum der Rate",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Fehlt."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Ansatz richtig, Rechenfehler."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$r'(t) = -2t + 6 = 0 \\Rightarrow t = 3$; Maximum, da $r''<0$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "b) Bestand",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Fehlt."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Integral aufgestellt, Anfangsbestand vergessen."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$20 + \\int_0^6 r(t)\\,dt = 20 + 36 = 56$ m³."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "c) Abnahme",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Fehlt."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Zeitpunkt ohne Begründung."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Für $t > 6$ ist $r(t) < 0$, also nimmt die Menge ab $t = 6$ ab."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**a)** $r'(t) = -2t + 6 = 0$ ergibt $t = 3$; wegen $r''(t) = -2 < 0$ ist das ein Maximum.\n\n**b)** $W(6) = 20 + \\int_0^6 (-t^2 + 6t)\\,dt = 20 + \\left[-\\tfrac{t^3}{3} + 3t^2\\right]_0^6 = 20 + 36 = 56$ m³.\n\n**c)** $r(t) = -t(t - 6) < 0$ für $t > 6$: ab 6 Stunden nimmt die Wassermenge ab.",
+          "math": true,
+          "points": 6
+        }
+      ]
+    }
+  ]
+}
