@@ -1,0 +1,263 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ib.economics",
+  "title": "IB Economics SL and HL: mixed practice",
+  "subject": "Economics",
+  "level": "IB Diploma SL/HL",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Microeconomics, macroeconomics and the global economy, with HL quantitative items and an extended response.",
+  "curriculum": "IB Diploma",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "International Baccalaureate Organization",
+    "name": "Economics guide",
+    "version": "first assessment 2022",
+    "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/economics/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "elasticity",
+    "market failure",
+    "macroeconomics",
+    "trade",
+    "development"
+  ],
+  "sections": [
+    {
+      "id": "p2",
+      "title": "Short answer and data",
+      "minutes": 25,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "ibecon-q1",
+          "type": "numeric",
+          "prompt": "When the price of a good rises from \\$50 to \\$60, quantity demanded falls from 100 to 80 units. Find the price elasticity of demand (as a signed number).",
+          "answer": -1.0,
+          "tolerance": 0.01,
+          "points": 1,
+          "explanation": "$\\%\\Delta Q = -20\\%$, $\\%\\Delta P = +20\\%$, so PED $= -1$."
+        },
+        {
+          "id": "ibecon-q2",
+          "type": "choice",
+          "prompt": "A good with a positive income elasticity of demand less than 1 is",
+          "options": [
+            {
+              "id": "a",
+              "text": "a Giffen good"
+            },
+            {
+              "id": "b",
+              "text": "an inferior good"
+            },
+            {
+              "id": "c",
+              "text": "a normal necessity"
+            },
+            {
+              "id": "d",
+              "text": "a luxury"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibecon-q3",
+          "type": "choice",
+          "prompt": "A negative externality of production causes a free market to",
+          "options": [
+            {
+              "id": "a",
+              "text": "charge too high a price"
+            },
+            {
+              "id": "b",
+              "text": "overproduce the good relative to the social optimum"
+            },
+            {
+              "id": "c",
+              "text": "reach allocative efficiency"
+            },
+            {
+              "id": "d",
+              "text": "underproduce the good"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibecon-q4",
+          "type": "choice",
+          "prompt": "Which policy is expansionary fiscal policy?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Raising the central bank's interest rate"
+            },
+            {
+              "id": "b",
+              "text": "Reducing government spending"
+            },
+            {
+              "id": "c",
+              "text": "Selling government bonds"
+            },
+            {
+              "id": "d",
+              "text": "Cutting income tax rates"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibecon-q5",
+          "type": "numeric",
+          "prompt": "Nominal GDP is \\$1210 billion and the GDP deflator is 110 (base year = 100). Find real GDP in billions.",
+          "answer": 1100,
+          "tolerance": 0.5,
+          "points": 1
+        },
+        {
+          "id": "ibecon-q6",
+          "type": "numeric",
+          "prompt": "A price index rises from 100 to 106 in a year. What is the inflation rate, in percent?",
+          "answer": 6.0,
+          "points": 1
+        },
+        {
+          "id": "ibecon-q7",
+          "type": "numeric",
+          "prompt": "**(HL)** Demand is $Q_d = 100 - 2P$ and supply is $Q_s = -20 + 4P$. Find the equilibrium price.",
+          "answer": 20,
+          "points": 1,
+          "explanation": "$100 - 2P = -20 + 4P$ gives $P = 20$ (and $Q = 60$)."
+        },
+        {
+          "id": "ibecon-q8",
+          "type": "numeric",
+          "prompt": "**(HL)** With the same demand and supply, a \\$3 per-unit tax is placed on producers, so supply becomes $Q_s = -20 + 4(P - 3)$. Find the new price paid by consumers.",
+          "answer": 22,
+          "points": 1,
+          "explanation": "$100 - 2P = -32 + 4P$ gives $P = 22$."
+        },
+        {
+          "id": "ibecon-q9",
+          "type": "choice",
+          "prompt": "A country has a comparative advantage in a good when it",
+          "options": [
+            {
+              "id": "a",
+              "text": "has the higher wage rate"
+            },
+            {
+              "id": "b",
+              "text": "can produce more of it in absolute terms"
+            },
+            {
+              "id": "c",
+              "text": "has the lower opportunity cost of producing it"
+            },
+            {
+              "id": "d",
+              "text": "imports it"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "title": "Extended response",
+      "minutes": 20,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "ibecon-q10",
+          "type": "long",
+          "prompt": "Using an appropriate diagram, explain how a minimum wage set above the equilibrium wage may affect the labour market, and evaluate this policy.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Diagram",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or wrong."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Diagram drawn but key features unlabelled."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Labour market diagram with the minimum wage above equilibrium, showing the excess supply of labour."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Explanation",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Little understanding."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Explains unemployment but not why it arises."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "At the higher wage, quantity of labour supplied rises and demanded falls, giving unemployment."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Evaluation",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "None."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "One-sided."
+                },
+                {
+                  "points": 4,
+                  "descriptor": "Weighs gains (higher pay, less poverty, possible productivity) against costs (unemployment for low-skilled workers, firms' costs) and depends on elasticity."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "Draw a labour market with the wage on the vertical axis and quantity of labour on the horizontal. A minimum wage above equilibrium raises the quantity of labour supplied and lowers the quantity demanded; the gap is unemployment.\n\nEvaluation: workers who keep their jobs earn more, which reduces poverty and may raise productivity and morale. But if labour demand is elastic, many low-skilled jobs disappear. The effect depends on how far above equilibrium the minimum is, local labour markets and whether employers have monopsony power, in which case a minimum wage can raise employment.",
+          "wordLimit": 600,
+          "points": 8
+        }
+      ]
+    }
+  ]
+}

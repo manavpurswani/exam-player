@@ -1,0 +1,215 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ib.maths-ai-sl",
+  "title": "IB Maths: applications and interpretation SL",
+  "subject": "Mathematics",
+  "level": "IB Diploma SL",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Financial maths, modelling, statistics, probability and geometry, with a graphic display calculator throughout.",
+  "curriculum": "IB Diploma",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "International Baccalaureate Organization",
+    "name": "Mathematics: applications and interpretation guide (SL)",
+    "version": "first assessment 2021; last assessment November 2028",
+    "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/mathematics/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A graphic display calculator is allowed throughout, as in both AI papers.",
+  "tags": [
+    "financial maths",
+    "modelling",
+    "statistics",
+    "chi-squared",
+    "geometry"
+  ],
+  "stimuli": [
+    {
+      "id": "reg",
+      "body": "| Hours of practice, $x$ | 2 | 4 | 6 | 8 | 10 |\n|---|---|---|---|---|---|\n| Score, $y$ | 5.1 | 8.9 | 13.2 | 16.8 | 21.0 |"
+    },
+    {
+      "id": "chi",
+      "body": "| | Prefers tea | Prefers coffee |\n|---|---|---|\n| Under 30 | 30 | 20 |\n| 30 and over | 20 | 30 |",
+      "title": "Drink preference survey"
+    }
+  ],
+  "sections": [
+    {
+      "id": "p1",
+      "title": "Paper 1 style",
+      "minutes": 30,
+      "calculator": "graphing",
+      "questions": [
+        {
+          "id": "aisl-q1",
+          "type": "numeric",
+          "prompt": "Write $0.000\\,0472$ in the form $a \\times 10^k$, where $1 \\le a < 10$. Give $k$.",
+          "answer": -5,
+          "points": 1
+        },
+        {
+          "id": "aisl-q2",
+          "type": "numeric",
+          "prompt": "A loan of \\$12 000 is repaid monthly over 3 years at 6% annual interest, compounded monthly. Find the monthly payment, to the nearest cent.",
+          "answer": 365.06,
+          "tolerance": 0.01,
+          "points": 1,
+          "explanation": "Monthly rate $0.5\\%$, 36 payments: $\\frac{12000(0.005)}{1 - 1.005^{-36}} \\approx 365.06$."
+        },
+        {
+          "id": "aisl-q3",
+          "type": "numeric",
+          "prompt": "A car bought for \\$25 000 loses 15% of its value each year. Find its value after 4 years, to the nearest dollar.",
+          "answer": 13050,
+          "tolerance": 1,
+          "points": 1
+        },
+        {
+          "id": "aisl-q4",
+          "type": "numeric",
+          "prompt": "Using the table, find the gradient of the regression line of $y$ on $x$. Give three significant figures.",
+          "answer": 1.99,
+          "tolerance": 0.01,
+          "points": 1,
+          "stimulus": "reg",
+          "explanation": "By calculator, $y \\approx 1.985x + 1.090$."
+        },
+        {
+          "id": "aisl-q5",
+          "type": "numeric",
+          "prompt": "Find Pearson's correlation coefficient $r$ for the data. Give three decimal places.",
+          "answer": 1.0,
+          "tolerance": 0.001,
+          "points": 1,
+          "stimulus": "reg"
+        },
+        {
+          "id": "aisl-q6",
+          "type": "numeric",
+          "prompt": "A $\\chi^2$ test for independence is carried out at the 5% level on the survey. Find the $\\chi^2$ statistic.",
+          "answer": 4.0,
+          "tolerance": 0.01,
+          "points": 1,
+          "stimulus": "chi",
+          "explanation": "Every expected count is 25, so $\\chi^2 = 4 \\times \\frac{25}{25} = 4$."
+        },
+        {
+          "id": "aisl-q7",
+          "type": "choice",
+          "prompt": "The critical value for 1 degree of freedom at the 5% level is 3.841. What is the conclusion?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Reject the null hypothesis: preference and age group are not independent"
+            },
+            {
+              "id": "b",
+              "text": "The test is invalid because a count is below 5"
+            },
+            {
+              "id": "c",
+              "text": "Accept the alternative with certainty"
+            },
+            {
+              "id": "d",
+              "text": "Do not reject the null hypothesis: they are independent"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "stimulus": "chi"
+        },
+        {
+          "id": "aisl-q8",
+          "type": "numeric",
+          "prompt": "A solid hemisphere has radius 6 cm. Find its total surface area, including the flat face, to three significant figures.",
+          "answer": 339,
+          "tolerance": 1,
+          "points": 1,
+          "explanation": "Curved $2\\pi r^2$ plus base $\\pi r^2$: $3\\pi(36) \\approx 339.3$ cm²."
+        },
+        {
+          "id": "aisl-q9",
+          "type": "numeric",
+          "prompt": "From a point 40 m from the base of a tower, the angle of elevation to the top is 32°. Find the tower's height to one decimal place.",
+          "answer": 25.0,
+          "tolerance": 0.1,
+          "points": 1
+        },
+        {
+          "id": "aisl-q10",
+          "type": "long",
+          "prompt": "A café models daily coffee sales $C$ against the outside temperature $T$ (°C) with $C = -2.1T + 180$ for $5 \\le T \\le 30$.\n\n**(a)** Interpret the gradient in context.\n\n**(b)** Predict sales at 20 °C.\n\n**(c)** Explain why using the model at $T = 40$ is unreliable.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "(a) Gradient",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or no context."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Says 'decreases' without the amount."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Each extra degree is associated with about 2.1 fewer coffees a day."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "(b) Prediction",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Wrong."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Method shown, arithmetic slip."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$C = -42 + 180 = 138$ coffees."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "(c) Extrapolation",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Says 'outside data' without explaining."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "40 °C is outside the 5 to 30 °C range the model was built on (extrapolation), so the pattern may not hold."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**(a)** For each 1 °C rise, sales fall by about 2.1 coffees a day.\n\n**(b)** $C = -2.1(20) + 180 = 138$.\n\n**(c)** It is extrapolation: the model was built for 5 to 30 °C, and behaviour at 40 °C may differ (for example, people switch to cold drinks).",
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

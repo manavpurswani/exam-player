@@ -1,0 +1,253 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.alevel.maths",
+  "title": "A-level Maths: pure, statistics and mechanics",
+  "subject": "Mathematics",
+  "level": "A-level",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Pure (proof, algebra, calculus, trigonometry, exponentials), statistics (distributions, hypothesis testing) and mechanics (kinematics, forces, moments). Exam boards (AQA, Pearson Edexcel, OCR, WJEC Eduqas) set their own papers on this shared content.",
+  "curriculum": "A-level",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "Department for Education",
+    "name": "GCE AS and A level mathematics subject content",
+    "version": "first taught 2017",
+    "url": "https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed on every paper. Use $g = 9.8$ m s⁻².",
+  "tags": [
+    "pure",
+    "calculus",
+    "statistics",
+    "hypothesis testing",
+    "mechanics"
+  ],
+  "sections": [
+    {
+      "id": "pure",
+      "title": "Pure",
+      "minutes": 30,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "alm-q1",
+          "type": "math",
+          "prompt": "Differentiate $y = e^{3x}\\cos x$.",
+          "accept": [
+            "3e^{3x}\\cos x-e^{3x}\\sin x",
+            "e^{3x}(3\\cos x-\\sin x)"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alm-q2",
+          "type": "math",
+          "prompt": "Find $\\displaystyle\\int \\frac{2x}{x^2 + 1}\\,dx$. Omit the constant.",
+          "accept": [
+            "\\ln(x^2+1)"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alm-q3",
+          "type": "math",
+          "prompt": "Evaluate $\\displaystyle\\int_0^{\\pi} x\\sin x\\,dx$ exactly.",
+          "accept": [
+            "\\pi"
+          ],
+          "variables": [],
+          "points": 1
+        },
+        {
+          "id": "alm-q4",
+          "type": "numeric",
+          "prompt": "A geometric series has first term 3 and common ratio $\\frac12$. Find the sum to infinity.",
+          "answer": 6,
+          "points": 1
+        },
+        {
+          "id": "alm-q5",
+          "type": "numeric",
+          "prompt": "Solve $2^{x} = 20$, giving $x$ to 3 significant figures.",
+          "answer": 4.32,
+          "tolerance": 0.005,
+          "points": 1
+        },
+        {
+          "id": "alm-q6",
+          "type": "choice",
+          "prompt": "Express $3\\sin\\theta + 4\\cos\\theta$ in the form $R\\sin(\\theta + \\alpha)$. What is $R$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$7$"
+            },
+            {
+              "id": "b",
+              "text": "$1$"
+            },
+            {
+              "id": "c",
+              "text": "$\\sqrt7$"
+            },
+            {
+              "id": "d",
+              "text": "$5$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alm-q7",
+          "type": "math",
+          "prompt": "Express $\\dfrac{5}{(x - 1)(x + 4)}$ in partial fractions.",
+          "accept": [
+            "\\frac{1}{x-1}-\\frac{1}{x+4}"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alm-q8",
+          "type": "numeric",
+          "prompt": "Use one step of the Newton-Raphson method on $f(x) = x^3 - 2x - 5$ starting from $x_0 = 2$. Give $x_1$ to 3 decimal places.",
+          "answer": 2.1,
+          "tolerance": 0.0005,
+          "points": 1,
+          "explanation": "$f(2) = -1$, $f'(2) = 10$, so $x_1 = 2 + 0.1 = 2.1$."
+        }
+      ]
+    },
+    {
+      "id": "stats",
+      "title": "Statistics",
+      "minutes": 20,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "alm-q9",
+          "type": "numeric",
+          "prompt": "$X \\sim B(20, 0.25)$. Find $P(X \\le 2)$ to 4 decimal places.",
+          "answer": 0.0913,
+          "tolerance": 0.0001,
+          "points": 1
+        },
+        {
+          "id": "alm-q10",
+          "type": "numeric",
+          "prompt": "A spinner is claimed to land on 'win' with probability 0.25. To test at the 5% level whether it lands on 'win' less often, it is spun 20 times. Find the largest value in the critical region (one-tailed, lower tail).",
+          "answer": 1,
+          "points": 1,
+          "explanation": "$P(X \\le 1) = 0.0243 \\le 0.05$ but $P(X \\le 2) = 0.0913 > 0.05$."
+        },
+        {
+          "id": "alm-q11",
+          "type": "numeric",
+          "prompt": "$Y \\sim N(50, 4^2)$. Find $P(45 < Y < 55)$ to 4 decimal places.",
+          "answer": 0.7887,
+          "tolerance": 0.0002,
+          "points": 1
+        },
+        {
+          "id": "alm-q12",
+          "type": "choice",
+          "prompt": "Large data sets are often sampled systematically. Which describes a systematic sample?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Numbering items and picking with random numbers"
+            },
+            {
+              "id": "b",
+              "text": "Choosing items so each subgroup is represented in proportion"
+            },
+            {
+              "id": "c",
+              "text": "Choosing every $k$th item from an ordered list after a random start"
+            },
+            {
+              "id": "d",
+              "text": "Asking whoever is available"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "mech",
+      "title": "Mechanics",
+      "minutes": 20,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "alm-q13",
+          "type": "numeric",
+          "prompt": "A particle starts from rest and accelerates uniformly at 2 m s⁻² for 5 s. How far does it travel?",
+          "answer": 25.0,
+          "unit": "m",
+          "points": 1
+        },
+        {
+          "id": "alm-q14",
+          "type": "numeric",
+          "prompt": "Particles of mass 8 kg and 5 kg hang on either side of a smooth pulley, connected by a light inextensible string. Find the acceleration, to 3 significant figures.",
+          "answer": 2.26,
+          "tolerance": 0.01,
+          "unit": "m s⁻²",
+          "points": 1,
+          "explanation": "$a = \\frac{(8 - 5)g}{13} \\approx 2.26$ m s⁻²."
+        },
+        {
+          "id": "alm-q15",
+          "type": "choice",
+          "prompt": "A particle moves with displacement $s = t^3 - 6t^2 + 9t$ metres. At which times is it instantaneously at rest?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$t = 1$ only"
+            },
+            {
+              "id": "b",
+              "text": "$t = 0$ and $t = 3$"
+            },
+            {
+              "id": "c",
+              "text": "$t = 2$ only"
+            },
+            {
+              "id": "d",
+              "text": "$t = 1$ and $t = 3$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alm-q16",
+          "type": "numeric",
+          "prompt": "A uniform 4 m plank of mass 20 kg rests on supports at each end. A 30 kg child stands 1 m from the left end. Find the reaction at the left support, in newtons, to 3 significant figures.",
+          "answer": 318.5,
+          "tolerance": 0.6,
+          "points": 1,
+          "explanation": "Moments about the right end: $4R_L = 20g(2) + 30g(3)$, so $R_L = \\frac{130g}{4} \\approx 319$ N."
+        }
+      ]
+    }
+  ]
+}

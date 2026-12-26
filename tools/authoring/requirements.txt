@@ -1,2 +1,5 @@
 sympy>=1.13
 antlr4-python3-runtime==4.11
+# numpy and scipy (both BSD-3-Clause) compute statistics answers
+numpy>=2.0
+scipy>=1.13

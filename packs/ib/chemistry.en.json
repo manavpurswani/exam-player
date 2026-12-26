@@ -1,0 +1,246 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ib.chemistry",
+  "title": "IB Chemistry SL and HL: mixed practice",
+  "subject": "Chemistry",
+  "level": "IB Diploma SL/HL",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Structure (models of matter, bonding) and reactivity (energetics, kinetics, equilibrium, acids, redox, organic). HL items are marked.",
+  "curriculum": "IB Diploma",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "International Baccalaureate Organization",
+    "name": "Chemistry guide",
+    "version": "first assessment 2025",
+    "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/sciences/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator and data booklet values given in the question are allowed.",
+  "tags": [
+    "stoichiometry",
+    "bonding",
+    "energetics",
+    "equilibrium",
+    "acids",
+    "organic"
+  ],
+  "sections": [
+    {
+      "id": "p1",
+      "title": "Paper 1 style",
+      "minutes": 20,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "ibch-q1",
+          "type": "numeric",
+          "prompt": "Find the molar mass of glucose, C₆H₁₂O₆, using C = 12.01, H = 1.008, O = 16.00. Give two decimal places.",
+          "answer": 180.16,
+          "tolerance": 0.02,
+          "unit": "g mol⁻¹",
+          "points": 1
+        },
+        {
+          "id": "ibch-q2",
+          "type": "numeric",
+          "prompt": "What volume of 0.200 mol dm⁻³ NaOH exactly neutralises 25.0 cm³ of 0.150 mol dm⁻³ HCl? Give the answer in cm³.",
+          "answer": 18.75,
+          "tolerance": 0.05,
+          "unit": "cm³",
+          "points": 1
+        },
+        {
+          "id": "ibch-q3",
+          "type": "choice",
+          "prompt": "Which molecule is polar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "CO₂"
+            },
+            {
+              "id": "b",
+              "text": "CH₄"
+            },
+            {
+              "id": "c",
+              "text": "NH₃"
+            },
+            {
+              "id": "d",
+              "text": "BF₃"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "NH₃ is trigonal pyramidal, so its bond dipoles don't cancel; the others are symmetrical."
+        },
+        {
+          "id": "ibch-q4",
+          "type": "choice",
+          "prompt": "What is the hybridization of carbon in ethene, C₂H₄?",
+          "options": [
+            {
+              "id": "a",
+              "text": "sp³"
+            },
+            {
+              "id": "b",
+              "text": "sp"
+            },
+            {
+              "id": "c",
+              "text": "sp²"
+            },
+            {
+              "id": "d",
+              "text": "sp³d"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibch-q5",
+          "type": "numeric",
+          "prompt": "Using average bond enthalpies (kJ mol⁻¹) C–H 414, O=O 498, C=O 804, O–H 463, estimate $\\Delta H$ for $\\text{CH}_4 + 2\\text{O}_2 \\to \\text{CO}_2 + 2\\text{H}_2\\text{O}$ (gases).",
+          "answer": -808,
+          "tolerance": 1,
+          "unit": "kJ mol⁻¹",
+          "points": 1,
+          "explanation": "Bonds broken $- $ bonds made $= (1656 + 996) - (1608 + 1852) = -808$ kJ mol⁻¹."
+        },
+        {
+          "id": "ibch-q6",
+          "type": "choice",
+          "prompt": "Adding a catalyst to a reaction at equilibrium",
+          "options": [
+            {
+              "id": "a",
+              "text": "shifts it towards the reactants"
+            },
+            {
+              "id": "b",
+              "text": "shifts it towards the products"
+            },
+            {
+              "id": "c",
+              "text": "has no effect on the position of equilibrium"
+            },
+            {
+              "id": "d",
+              "text": "increases the equilibrium constant"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibch-q7",
+          "type": "numeric",
+          "prompt": "**(HL)** Find the pH of 0.0050 mol dm⁻³ Ba(OH)₂ at 298 K. Give two decimal places.",
+          "answer": 12.0,
+          "tolerance": 0.01,
+          "points": 1,
+          "explanation": "$[\\text{OH}^-] = 0.010$, pOH $= 2.00$, pH $= 12.00$."
+        },
+        {
+          "id": "ibch-q8",
+          "type": "choice",
+          "prompt": "What is the oxidation state of manganese in KMnO₄?",
+          "options": [
+            {
+              "id": "a",
+              "text": "+2"
+            },
+            {
+              "id": "b",
+              "text": "+6"
+            },
+            {
+              "id": "c",
+              "text": "+7"
+            },
+            {
+              "id": "d",
+              "text": "+4"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibch-q9",
+          "type": "choice",
+          "prompt": "Which is the IUPAC name of CH₃CH₂CH(CH₃)CH₂OH?",
+          "options": [
+            {
+              "id": "a",
+              "text": "2-methylbutan-2-ol"
+            },
+            {
+              "id": "b",
+              "text": "3-methylbutan-1-ol"
+            },
+            {
+              "id": "c",
+              "text": "2-methylbutan-1-ol"
+            },
+            {
+              "id": "d",
+              "text": "pentan-1-ol"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "The longest chain holding the OH has four carbons, the OH on C1 and a methyl on C2."
+        },
+        {
+          "id": "ibch-q10",
+          "type": "choice",
+          "prompt": "**(HL)** A reaction is first order in A and second order in B. The units of the rate constant are",
+          "options": [
+            {
+              "id": "a",
+              "text": "mol⁻¹ dm³ s⁻¹"
+            },
+            {
+              "id": "b",
+              "text": "mol⁻² dm⁶ s⁻¹"
+            },
+            {
+              "id": "c",
+              "text": "mol dm⁻³ s⁻¹"
+            },
+            {
+              "id": "d",
+              "text": "s⁻¹"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Overall third order: rate/[conc]³."
+        }
+      ]
+    }
+  ]
+}

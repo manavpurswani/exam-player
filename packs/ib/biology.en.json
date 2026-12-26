@@ -1,0 +1,285 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ib.biology",
+  "title": "IB Biology SL and HL: mixed practice",
+  "subject": "Biology",
+  "level": "IB Diploma SL/HL",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Unity and diversity, form and function, interaction and interdependence, continuity and change. HL items are marked.",
+  "curriculum": "IB Diploma",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "International Baccalaureate Organization",
+    "name": "Biology guide",
+    "version": "first assessment 2025",
+    "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/sciences/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "cells",
+    "genetics",
+    "ecology",
+    "evolution",
+    "physiology"
+  ],
+  "sections": [
+    {
+      "id": "p1",
+      "title": "Paper 1 style",
+      "minutes": 20,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "ibbio-q1",
+          "type": "choice",
+          "prompt": "Which feature is found in prokaryotic cells but not in eukaryotic cells?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mitochondria"
+            },
+            {
+              "id": "b",
+              "text": "A nuclear membrane"
+            },
+            {
+              "id": "c",
+              "text": "80S ribosomes"
+            },
+            {
+              "id": "d",
+              "text": "A nucleoid region with circular DNA"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibbio-q2",
+          "type": "choice",
+          "prompt": "What does the semi-conservative model of DNA replication state?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Replication only occurs in the nucleus"
+            },
+            {
+              "id": "b",
+              "text": "Each new double helix contains one original strand and one new strand"
+            },
+            {
+              "id": "c",
+              "text": "Each strand is a mix of old and new pieces"
+            },
+            {
+              "id": "d",
+              "text": "Both original strands stay together"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibbio-q3",
+          "type": "numeric",
+          "prompt": "A cell is 50 µm long. In a drawing it is 40 mm long. Find the magnification.",
+          "answer": 800.0,
+          "points": 1,
+          "explanation": "$40\\,\\text{mm} = 40\\,000\\,\\mu\\text{m}$; $40\\,000 / 50 = 800$."
+        },
+        {
+          "id": "ibbio-q4",
+          "type": "choice",
+          "prompt": "Which process produces the most ATP per glucose in aerobic respiration?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The Krebs cycle"
+            },
+            {
+              "id": "b",
+              "text": "Glycolysis"
+            },
+            {
+              "id": "c",
+              "text": "The link reaction"
+            },
+            {
+              "id": "d",
+              "text": "Oxidative phosphorylation"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibbio-q5",
+          "type": "numeric",
+          "prompt": "In a population of 400 snails, 36 are homozygous recessive. Assuming Hardy-Weinberg equilibrium, how many are expected to be heterozygous?",
+          "answer": 168.0,
+          "tolerance": 0.5,
+          "points": 1,
+          "explanation": "$q^2 = 36/400 = 0.09$, $q = 0.3$, $p = 0.7$; $2pq \\times 400 = 168$."
+        },
+        {
+          "id": "ibbio-q6",
+          "type": "choice",
+          "prompt": "Which hormone lowers blood glucose concentration?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Adrenaline"
+            },
+            {
+              "id": "b",
+              "text": "Thyroxin"
+            },
+            {
+              "id": "c",
+              "text": "Insulin"
+            },
+            {
+              "id": "d",
+              "text": "Glucagon"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibbio-q7",
+          "type": "choice",
+          "prompt": "**(HL)** Which describes the action of a non-competitive inhibitor?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It binds away from the active site and changes the enzyme's shape"
+            },
+            {
+              "id": "b",
+              "text": "It increases the rate at high substrate concentration"
+            },
+            {
+              "id": "c",
+              "text": "It binds to the active site and blocks the substrate"
+            },
+            {
+              "id": "d",
+              "text": "It is broken down by the enzyme"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibbio-q8",
+          "type": "choice",
+          "prompt": "In a food web, an organism that eats both producers and primary consumers occupies",
+          "options": [
+            {
+              "id": "a",
+              "text": "only the third trophic level"
+            },
+            {
+              "id": "b",
+              "text": "only the second trophic level"
+            },
+            {
+              "id": "c",
+              "text": "the producer level"
+            },
+            {
+              "id": "d",
+              "text": "more than one trophic level"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibbio-q9",
+          "type": "long",
+          "prompt": "Explain how natural selection can lead to antibiotic resistance in a population of bacteria.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Variation",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Mentions variation without its source."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Random mutations give some bacteria resistance genes."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Selection",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Says resistant bacteria survive, without the role of the antibiotic."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "The antibiotic kills susceptible bacteria; resistant ones survive and reproduce."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Inheritance and change",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Says resistance spreads, no mechanism."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Resistance alleles pass to offspring (and by plasmid transfer), so their frequency rises over generations."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "Mutation produces variation: some bacteria carry an allele (often on a plasmid) for resistance. When the antibiotic is used, susceptible bacteria die while resistant ones survive and divide. Their offspring inherit the resistance allele, and plasmids can also pass it to other bacteria. Over many generations the proportion of resistant bacteria rises.",
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

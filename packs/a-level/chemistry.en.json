@@ -1,0 +1,221 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.alevel.chemistry",
+  "title": "A-level Chemistry: mixed practice",
+  "subject": "Chemistry",
+  "level": "A-level",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Physical, inorganic and organic chemistry: amount of substance, energetics, kinetics, equilibria, acids, redox, transition metals and reaction mechanisms. Exam boards (AQA, Pearson Edexcel, OCR, WJEC Eduqas) set their own papers on this shared content.",
+  "curriculum": "A-level",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "Department for Education",
+    "name": "GCE AS and A level subject content for biology, chemistry, physics and psychology",
+    "version": "first taught 2015",
+    "url": "https://www.gov.uk/government/publications/gce-as-and-a-level-for-science",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed. Use $R = 8.31$ J mol⁻¹ K⁻¹ and $K_w = 1.00\\times10^{-14}$ mol² dm⁻⁶.",
+  "tags": [
+    "moles",
+    "equilibria",
+    "acids",
+    "kinetics",
+    "organic mechanisms"
+  ],
+  "sections": [
+    {
+      "id": "mix",
+      "title": "Mixed",
+      "minutes": 30,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "alch-q1",
+          "type": "numeric",
+          "prompt": "Find the amount of gas in 2.40 dm³ at 101 kPa and 298 K. Give 3 significant figures.",
+          "answer": 0.0979,
+          "tolerance": 0.0005,
+          "unit": "mol",
+          "points": 1
+        },
+        {
+          "id": "alch-q2",
+          "type": "numeric",
+          "prompt": "Find the pH of 0.025 mol dm⁻³ NaOH at 298 K. Give 2 decimal places.",
+          "answer": 12.4,
+          "tolerance": 0.01,
+          "points": 1
+        },
+        {
+          "id": "alch-q3",
+          "type": "numeric",
+          "prompt": "Ethanoic acid has $pK_a = 4.76$. Find the pH of 0.20 mol dm⁻³ ethanoic acid. Give 2 decimal places.",
+          "answer": 2.73,
+          "tolerance": 0.02,
+          "points": 1
+        },
+        {
+          "id": "alch-q4",
+          "type": "numeric",
+          "prompt": "For $\\text{H}_2 + \\text{I}_2 \\rightleftharpoons 2\\text{HI}$ at equilibrium, $[\\text{H}_2] = 0.20$, $[\\text{I}_2] = 0.40$ and $[\\text{HI}] = 0.80$ mol dm⁻³. Find $K_c$.",
+          "answer": 8.0,
+          "tolerance": 0.01,
+          "points": 1
+        },
+        {
+          "id": "alch-q5",
+          "type": "numeric",
+          "prompt": "For $\\text{CaCO}_3 \\to \\text{CaO} + \\text{CO}_2$, $\\Delta H = +178$ kJ mol⁻¹ and $\\Delta S = +161$ J K⁻¹ mol⁻¹. Find the minimum temperature for feasibility, in K to 3 significant figures.",
+          "answer": 1110.0,
+          "tolerance": 5,
+          "unit": "K",
+          "points": 1,
+          "explanation": "Feasible when $\\Delta G \\le 0$: $T \\ge \\Delta H / \\Delta S = 178\\,000 / 161 \\approx 1106$ K. (At 298 K $\\Delta G \\approx 130.0$ kJ mol⁻¹, not feasible.)"
+        },
+        {
+          "id": "alch-q6",
+          "type": "choice",
+          "prompt": "What is the mechanism for the reaction of bromoethane with aqueous hydroxide ions?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Free-radical substitution"
+            },
+            {
+              "id": "b",
+              "text": "Nucleophilic substitution"
+            },
+            {
+              "id": "c",
+              "text": "Electrophilic substitution"
+            },
+            {
+              "id": "d",
+              "text": "Electrophilic addition"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alch-q7",
+          "type": "choice",
+          "prompt": "What is the mechanism for the reaction of ethene with bromine?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Electrophilic addition"
+            },
+            {
+              "id": "b",
+              "text": "Elimination"
+            },
+            {
+              "id": "c",
+              "text": "Nucleophilic addition"
+            },
+            {
+              "id": "d",
+              "text": "Nucleophilic substitution"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alch-q8",
+          "type": "choice",
+          "prompt": "Which reagent distinguishes an aldehyde from a ketone?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tollens' reagent"
+            },
+            {
+              "id": "b",
+              "text": "Sodium hydrogencarbonate"
+            },
+            {
+              "id": "c",
+              "text": "Bromine water"
+            },
+            {
+              "id": "d",
+              "text": "Universal indicator"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alch-q9",
+          "type": "choice",
+          "prompt": "What is the shape of the $[\\text{CuCl}_4]^{2-}$ complex ion?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Linear"
+            },
+            {
+              "id": "b",
+              "text": "Square pyramidal"
+            },
+            {
+              "id": "c",
+              "text": "Tetrahedral"
+            },
+            {
+              "id": "d",
+              "text": "Octahedral"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alch-q10",
+          "type": "choice",
+          "prompt": "A reaction's rate triples when [A] triples, with everything else constant. The order with respect to A is",
+          "options": [
+            {
+              "id": "a",
+              "text": "1"
+            },
+            {
+              "id": "b",
+              "text": "2"
+            },
+            {
+              "id": "c",
+              "text": "0"
+            },
+            {
+              "id": "d",
+              "text": "3"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

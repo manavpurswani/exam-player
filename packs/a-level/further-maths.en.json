@@ -1,0 +1,201 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.alevel.further-maths",
+  "title": "A-level Further Maths: core pure",
+  "subject": "Mathematics",
+  "level": "A-level Further Mathematics",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Complex numbers, matrices, proof by induction, series, polar coordinates, hyperbolic functions and differential equations. Exam boards (AQA, Pearson Edexcel, OCR, WJEC Eduqas) set their own papers on this shared content.",
+  "curriculum": "A-level",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "Department for Education",
+    "name": "GCE AS and A level further mathematics subject content",
+    "version": "first taught 2017",
+    "url": "https://www.gov.uk/government/publications/gce-as-and-a-level-further-mathematics",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed, but give exact answers where you can.",
+  "tags": [
+    "complex numbers",
+    "matrices",
+    "induction",
+    "polar",
+    "hyperbolic",
+    "differential equations"
+  ],
+  "sections": [
+    {
+      "id": "cp",
+      "title": "Core pure",
+      "minutes": 35,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "alfm-q1",
+          "type": "numeric",
+          "prompt": "Find the determinant of $\\begin{pmatrix}2 & 1\\\\5 & 3\\end{pmatrix}$.",
+          "answer": 1,
+          "points": 1
+        },
+        {
+          "id": "alfm-q2",
+          "type": "choice",
+          "prompt": "Find the inverse of $\\begin{pmatrix}2 & 1\\\\5 & 3\\end{pmatrix}$.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\begin{pmatrix}3 & -1\\\\-5 & 2\\end{pmatrix}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\begin{pmatrix}2 & -1\\\\-5 & 3\\end{pmatrix}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\begin{pmatrix}-3 & 1\\\\5 & -2\\end{pmatrix}$"
+            },
+            {
+              "id": "d",
+              "text": "$\\begin{pmatrix}3 & 5\\\\1 & 2\\end{pmatrix}$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alfm-q3",
+          "type": "choice",
+          "prompt": "Which is $(1 + i)^8$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$256$"
+            },
+            {
+              "id": "b",
+              "text": "$16i$"
+            },
+            {
+              "id": "c",
+              "text": "$-16$"
+            },
+            {
+              "id": "d",
+              "text": "$16$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alfm-q4",
+          "type": "choice",
+          "prompt": "The roots of $z^3 = 8$ are",
+          "options": [
+            {
+              "id": "a",
+              "text": "$2, -2, 2i$"
+            },
+            {
+              "id": "b",
+              "text": "$2$ only"
+            },
+            {
+              "id": "c",
+              "text": "$2,\\ 2e^{\\pi i/3},\\ 2e^{-\\pi i/3}$"
+            },
+            {
+              "id": "d",
+              "text": "$2,\\ 2e^{2\\pi i/3},\\ 2e^{-2\\pi i/3}$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alfm-q5",
+          "type": "math",
+          "prompt": "Find $\\displaystyle\\sum_{r=1}^{n} r(r+2)$ in terms of $n$, fully factorised.",
+          "accept": [
+            "\\frac{n(n+1)(2n+7)}{6}"
+          ],
+          "variables": [
+            "n"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alfm-q6",
+          "type": "math",
+          "prompt": "Find $\\dfrac{d}{dx}\\left(\\sinh 2x\\right)$.",
+          "accept": [
+            "2\\cosh(2x)",
+            "2\\cosh 2x"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alfm-q7",
+          "type": "math",
+          "prompt": "Find the area enclosed by the polar curve $r = 2(1 + \\cos\\theta)$, $0 \\le \\theta < 2\\pi$, exactly.",
+          "accept": [
+            "6\\pi"
+          ],
+          "variables": [],
+          "points": 1
+        },
+        {
+          "id": "alfm-q8",
+          "type": "choice",
+          "prompt": "What is the general solution of $y'' + 4y = 0$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$y = Ae^{2x} + Be^{-2x}$"
+            },
+            {
+              "id": "b",
+              "text": "$y = A\\cos 2x + B\\sin 2x$"
+            },
+            {
+              "id": "c",
+              "text": "$y = (A + Bx)e^{2x}$"
+            },
+            {
+              "id": "d",
+              "text": "$y = A\\cos 4x + B\\sin 4x$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alfm-q9",
+          "type": "math",
+          "prompt": "Find $\\displaystyle\\int_0^{1} \\frac{1}{\\sqrt{4 - x^2}}\\,dx$ exactly.",
+          "accept": [
+            "\\frac{\\pi}{6}"
+          ],
+          "variables": [],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

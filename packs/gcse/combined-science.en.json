@@ -1,0 +1,325 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.gcse.combined-science",
+  "title": "GCSE Combined Science: mixed practice",
+  "subject": "Science",
+  "level": "GCSE Higher tier",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Biology, chemistry and physics content shared by the combined science (double award) courses. Exam boards (AQA, Pearson Edexcel, OCR, WJEC Eduqas) set their own papers on this shared content.",
+  "curriculum": "GCSE",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "Department for Education",
+    "name": "GCSE combined science subject content",
+    "version": "reformed GCSE, first taught 2016",
+    "url": "https://www.gov.uk/government/publications/gcse-combined-science",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed. Equations you need to recall are not given, as on the real papers.",
+  "tags": [
+    "biology",
+    "chemistry",
+    "physics",
+    "required practicals"
+  ],
+  "sections": [
+    {
+      "id": "mix",
+      "title": "Biology, chemistry and physics",
+      "minutes": 25,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "gcsci-q1",
+          "type": "choice",
+          "prompt": "Which part of a plant cell is the site of photosynthesis?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Chloroplast"
+            },
+            {
+              "id": "b",
+              "text": "Ribosome"
+            },
+            {
+              "id": "c",
+              "text": "Vacuole"
+            },
+            {
+              "id": "d",
+              "text": "Mitochondrion"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gcsci-q2",
+          "type": "choice",
+          "prompt": "Which blood vessels carry blood away from the heart?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Arteries"
+            },
+            {
+              "id": "b",
+              "text": "Lymph vessels"
+            },
+            {
+              "id": "c",
+              "text": "Veins"
+            },
+            {
+              "id": "d",
+              "text": "Capillaries"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gcsci-q3",
+          "type": "choice",
+          "prompt": "What type of cell division produces gametes?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mitosis"
+            },
+            {
+              "id": "b",
+              "text": "Meiosis"
+            },
+            {
+              "id": "c",
+              "text": "Budding"
+            },
+            {
+              "id": "d",
+              "text": "Binary fission"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gcsci-q4",
+          "type": "choice",
+          "prompt": "An atom has 11 protons and 12 neutrons. What is its mass number?",
+          "options": [
+            {
+              "id": "a",
+              "text": "23"
+            },
+            {
+              "id": "b",
+              "text": "1"
+            },
+            {
+              "id": "c",
+              "text": "11"
+            },
+            {
+              "id": "d",
+              "text": "12"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gcsci-q5",
+          "type": "numeric",
+          "prompt": "Find the relative formula mass of CaCO₃ (Ca = 40, C = 12, O = 16).",
+          "answer": 100,
+          "points": 1
+        },
+        {
+          "id": "gcsci-q6",
+          "type": "choice",
+          "prompt": "Which ion makes a solution acidic?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cl⁻"
+            },
+            {
+              "id": "b",
+              "text": "OH⁻"
+            },
+            {
+              "id": "c",
+              "text": "H⁺"
+            },
+            {
+              "id": "d",
+              "text": "Na⁺"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gcsci-q7",
+          "type": "choice",
+          "prompt": "Group 1 metals become more reactive down the group because the outer electron is",
+          "options": [
+            {
+              "id": "a",
+              "text": "closer to the nucleus"
+            },
+            {
+              "id": "b",
+              "text": "in a full shell"
+            },
+            {
+              "id": "c",
+              "text": "further from the nucleus and more easily lost"
+            },
+            {
+              "id": "d",
+              "text": "more strongly attracted"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gcsci-q8",
+          "type": "numeric",
+          "prompt": "A car of mass 900 kg travels at 20 m/s. Find its kinetic energy in kJ.",
+          "answer": 180.0,
+          "unit": "kJ",
+          "points": 1
+        },
+        {
+          "id": "gcsci-q9",
+          "type": "numeric",
+          "prompt": "A 12 V supply drives a current of 0.5 A through a resistor. Find the resistance.",
+          "answer": 24,
+          "unit": "Ω",
+          "points": 1
+        },
+        {
+          "id": "gcsci-q10",
+          "type": "numeric",
+          "prompt": "A kettle of power 2.2 kW is on for 3 minutes. How much energy does it transfer, in kJ?",
+          "answer": 396.00000000000006,
+          "unit": "kJ",
+          "points": 1
+        },
+        {
+          "id": "gcsci-q11",
+          "type": "choice",
+          "prompt": "Which type of radiation is stopped by a sheet of paper?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Gamma"
+            },
+            {
+              "id": "b",
+              "text": "Alpha"
+            },
+            {
+              "id": "c",
+              "text": "Beta"
+            },
+            {
+              "id": "d",
+              "text": "X-rays"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gcsci-q12",
+          "type": "long",
+          "prompt": "Describe how you would investigate the effect of temperature on the rate of reaction between sodium thiosulfate and hydrochloric acid.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Method",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Unworkable."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Some steps, missing timing or temperatures."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Warm the thiosulfate to set temperatures, add acid, time how long until a cross under the flask disappears."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Control variables",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "None."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "One."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Same volumes and concentrations of both solutions, same cross and flask."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Results",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Records time only."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Rate taken as $1/\\text{time}$; repeat each temperature and take a mean."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "Put a measured volume of sodium thiosulfate solution in a conical flask over a cross drawn on paper. Warm it in a water bath to a set temperature (for example 20, 30, 40, 50 °C). Add a fixed volume of hydrochloric acid, start a stopwatch and time how long until the cross can no longer be seen. Keep volumes, concentrations, the cross and the flask the same. Repeat each temperature three times, take a mean and calculate rate as 1/time.",
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

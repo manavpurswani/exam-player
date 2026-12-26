@@ -1,0 +1,285 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ib.maths-aa-hl",
+  "title": "IB Maths: analysis and approaches HL",
+  "subject": "Mathematics",
+  "level": "IB Diploma HL",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "HL topics: complex numbers, proof by induction, counting, Maclaurin series, further calculus and vectors, plus a Paper 3 style investigation.",
+  "curriculum": "IB Diploma",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "International Baccalaureate Organization",
+    "name": "Mathematics: analysis and approaches guide (HL)",
+    "version": "first assessment 2021; last assessment November 2028",
+    "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/mathematics/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Paper 1 has no calculator; Paper 2 and Paper 3 allow a graphic display calculator.",
+  "tags": [
+    "complex numbers",
+    "induction",
+    "series",
+    "vectors",
+    "differential equations"
+  ],
+  "sections": [
+    {
+      "id": "p1",
+      "title": "Paper 1 (no technology)",
+      "minutes": 30,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "aahl-q1",
+          "type": "choice",
+          "prompt": "Simplify $(3 + 4i)(1 - 2i)$.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$11 - 2i$"
+            },
+            {
+              "id": "b",
+              "text": "$-5 - 2i$"
+            },
+            {
+              "id": "c",
+              "text": "$3 - 8i$"
+            },
+            {
+              "id": "d",
+              "text": "$11 + 2i$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "aahl-q2",
+          "type": "numeric",
+          "prompt": "Find the modulus of $z = 5 - 12i$.",
+          "answer": 13,
+          "points": 1
+        },
+        {
+          "id": "aahl-q3",
+          "type": "numeric",
+          "prompt": "How many ways can the letters of the word LEVEL be arranged?",
+          "answer": 30,
+          "points": 1,
+          "explanation": "$\\frac{5!}{2!\\,2!} = 30$ (two Ls and two Es)."
+        },
+        {
+          "id": "aahl-q4",
+          "type": "numeric",
+          "prompt": "Find the coefficient of $x^4$ in the expansion of $(2x - 1)^6$.",
+          "answer": 240,
+          "points": 1,
+          "explanation": "$\\binom64(2)^4(-1)^2 = 15 \\times 16 = 240$."
+        },
+        {
+          "id": "aahl-q5",
+          "type": "math",
+          "prompt": "Find the Maclaurin series for $e^x\\sin x$ up to and including the $x^3$ term.",
+          "accept": [
+            "x+x^2+\\frac{x^3}{3}"
+          ],
+          "points": 1,
+          "explanation": "$(1 + x + \\frac{x^2}{2})(x - \\frac{x^3}{6}) = x + x^2 + \\frac{x^3}{2} - \\frac{x^3}{6} + \\dots$"
+        },
+        {
+          "id": "aahl-q6",
+          "type": "math",
+          "prompt": "Use integration by parts to find $\\displaystyle\\int x e^{x}\\,dx$. Omit the constant.",
+          "accept": [
+            "xe^x-e^x",
+            "(x-1)e^x"
+          ],
+          "points": 1
+        },
+        {
+          "id": "aahl-q7",
+          "type": "long",
+          "prompt": "Prove by mathematical induction that $\\displaystyle\\sum_{r=1}^{n} r(r+1) = \\frac{n(n+1)(n+2)}{3}$ for all $n \\in \\mathbb{Z}^+$.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Base case",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "States it without showing both sides."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Shows $n = 1$: LHS $= 2$, RHS $= \\frac{1\\cdot2\\cdot3}{3} = 2$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Inductive step",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or assumes the result for $k+1$."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Assumes for $n = k$ and adds the next term but the algebra is incomplete."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Adds $(k+1)(k+2)$ and factorises to $\\frac{(k+1)(k+2)(k+3)}{3}$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Conclusion",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Vague."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "States that true for $n=1$ and true for $k$ implies true for $k+1$, so true for all $n \\in \\mathbb{Z}^+$."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**Base case.** For $n = 1$: LHS $= 1 \\cdot 2 = 2$; RHS $= \\frac{1 \\cdot 2 \\cdot 3}{3} = 2$.\n\n**Step.** Assume $\\sum_{r=1}^{k} r(r+1) = \\frac{k(k+1)(k+2)}{3}$. Then\n$$\\sum_{r=1}^{k+1} r(r+1) = \\frac{k(k+1)(k+2)}{3} + (k+1)(k+2) = \\frac{(k+1)(k+2)(k+3)}{3}.$$\n\n**Conclusion.** The result holds for $n = 1$, and if it holds for $n = k$ it holds for $n = k+1$, so it holds for all positive integers $n$.",
+          "math": true,
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Paper 2 (calculator)",
+      "minutes": 20,
+      "calculator": "graphing",
+      "questions": [
+        {
+          "id": "aahl-q8",
+          "type": "numeric",
+          "prompt": "Find the angle between the vectors $\\begin{pmatrix}1\\\\2\\\\2\\end{pmatrix}$ and $\\begin{pmatrix}2\\\\-1\\\\2\\end{pmatrix}$, in degrees to one decimal place.",
+          "answer": 63.6,
+          "tolerance": 0.1,
+          "points": 1,
+          "explanation": "$\\cos\\theta = \\frac{4}{3 \\times 3}$, so $\\theta \\approx 63.6°$."
+        },
+        {
+          "id": "aahl-q9",
+          "type": "numeric",
+          "prompt": "Solve $\\dfrac{dy}{dx} = xy$ with $y(0) = 3$, and give $y(1)$ to three significant figures.",
+          "answer": 4.95,
+          "tolerance": 0.01,
+          "points": 1,
+          "explanation": "Separating gives $y = 3e^{x^2/2}$, so $y(1) = 3\\sqrt e \\approx 4.95$."
+        },
+        {
+          "id": "aahl-q10",
+          "type": "numeric",
+          "prompt": "The region under $y = \\sqrt{x}$ from $x = 0$ to $x = 4$ is rotated $2\\pi$ about the $x$-axis. Find the volume, to three significant figures.",
+          "answer": 25.1,
+          "tolerance": 0.1,
+          "points": 1,
+          "explanation": "$V = \\pi\\int_0^4 x\\,dx = 8\\pi \\approx 25.1$."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Paper 3 (investigation)",
+      "minutes": 20,
+      "calculator": "graphing",
+      "instructions": "One extended problem. Show your reasoning; a calculator is allowed.",
+      "questions": [
+        {
+          "id": "aahl-q11",
+          "type": "long",
+          "prompt": "Let $S_n = 1^3 + 2^3 + \\dots + n^3$ and $T_n = 1 + 2 + \\dots + n$.\n\n**(a)** Compute $S_n$ and $T_n$ for $n = 1, 2, 3, 4$.\n\n**(b)** Make a conjecture relating $S_n$ and $T_n$.\n\n**(c)** Using $T_n = \\frac{n(n+1)}{2}$, write your conjecture as a formula for $S_n$ and prove it by induction.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "(a) Values",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Mostly wrong."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Some values wrong."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$S_n$: 1, 9, 36, 100. $T_n$: 1, 3, 6, 10."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "(b) Conjecture",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "None or unsupported."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Partly correct pattern."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$S_n = T_n^2$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "(c) Proof",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No valid proof."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Correct formula, incomplete induction."
+                },
+                {
+                  "points": 4,
+                  "descriptor": "$S_n = \\frac{n^2(n+1)^2}{4}$, with base case, step (adding $(k+1)^3$) and conclusion."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**(a)** $S_n = 1, 9, 36, 100$; $T_n = 1, 3, 6, 10$.\n\n**(b)** Each $S_n$ is the square of $T_n$: $S_n = T_n^2$.\n\n**(c)** $S_n = \\frac{n^2(n+1)^2}{4}$. For $n=1$ both sides are $1$. If true for $k$, then $S_{k+1} = \\frac{k^2(k+1)^2}{4} + (k+1)^3 = \\frac{(k+1)^2(k^2 + 4k + 4)}{4} = \\frac{(k+1)^2(k+2)^2}{4}$. So it holds for all $n \\in \\mathbb{Z}^+$.",
+          "math": true,
+          "points": 8
+        }
+      ]
+    }
+  ]
+}

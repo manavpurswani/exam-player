@@ -1,0 +1,269 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ib.maths-aa-sl",
+  "title": "IB Maths: analysis and approaches SL",
+  "subject": "Mathematics",
+  "level": "IB Diploma SL",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Number and algebra, functions, trigonometry, statistics and probability, and calculus, in a no-technology paper and a calculator paper.",
+  "curriculum": "IB Diploma",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "International Baccalaureate Organization",
+    "name": "Mathematics: analysis and approaches guide (SL)",
+    "version": "first assessment 2021; last assessment November 2028",
+    "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/mathematics/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Paper 1 has no calculator. Paper 2 allows a graphic display calculator. Give exact answers in Paper 1.",
+  "tags": [
+    "sequences",
+    "logarithms",
+    "functions",
+    "trigonometry",
+    "probability",
+    "calculus"
+  ],
+  "sections": [
+    {
+      "id": "p1",
+      "title": "Paper 1 (no technology)",
+      "minutes": 30,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "aasl-q1",
+          "type": "numeric",
+          "prompt": "An arithmetic sequence has first term $7$ and common difference $4$. Find the sum of the first $20$ terms.",
+          "answer": 900,
+          "points": 1,
+          "explanation": "$S_{20} = \\frac{20}{2}(2\\cdot7 + 19\\cdot4) = 10(14 + 76) = 900$."
+        },
+        {
+          "id": "aasl-q2",
+          "type": "numeric",
+          "prompt": "Solve $\\log_3(x + 5) = 2$.",
+          "answer": 4,
+          "points": 1,
+          "explanation": "$x + 5 = 3^2 = 9$."
+        },
+        {
+          "id": "aasl-q3",
+          "type": "math",
+          "prompt": "Let $f(x) = 2x + 3$. Find $f^{-1}(x)$.",
+          "accept": [
+            "\\frac{x-3}{2}"
+          ],
+          "points": 1,
+          "explanation": "Swap and solve: $x = 2y + 3$ gives $y = \\frac{x-3}{2}$."
+        },
+        {
+          "id": "aasl-q4",
+          "type": "choice",
+          "prompt": "Which is the exact value of $\\cos\\left(\\frac{2\\pi}{3}\\right)$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\frac{\\sqrt3}{2}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\frac12$"
+            },
+            {
+              "id": "c",
+              "text": "$-\\frac{\\sqrt3}{2}$"
+            },
+            {
+              "id": "d",
+              "text": "$-\\frac{1}{2}$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "aasl-q5",
+          "type": "math",
+          "prompt": "Find $\\displaystyle\\int (6x^2 - 4x + 1)\\,dx$. Omit the constant of integration.",
+          "accept": [
+            "2x^3-2x^2+x"
+          ],
+          "points": 1
+        },
+        {
+          "id": "aasl-q6",
+          "type": "math",
+          "prompt": "Differentiate $y = x^2\\sin x$.",
+          "accept": [
+            "2x\\sin x+x^2\\cos x",
+            "2x\\sin(x)+x^2\\cos(x)"
+          ],
+          "points": 1
+        },
+        {
+          "id": "aasl-q7",
+          "type": "numeric",
+          "prompt": "Events $A$ and $B$ are independent with $P(A) = 0.6$ and $P(B) = 0.5$. Find $P(A \\cup B)$.",
+          "answer": 0.8,
+          "tolerance": 1e-09,
+          "points": 1,
+          "explanation": "$P(A\\cup B) = 0.6 + 0.5 - 0.6 \\times 0.5 = 0.8$."
+        },
+        {
+          "id": "aasl-q8",
+          "type": "choice",
+          "prompt": "Solve $2x^2 - 5x - 3 = 0$.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$x = -1$ or $x = \\frac32$"
+            },
+            {
+              "id": "b",
+              "text": "$x = \\frac12$ or $x = -3$"
+            },
+            {
+              "id": "c",
+              "text": "$x = -\\frac12$ or $x = 3$"
+            },
+            {
+              "id": "d",
+              "text": "$x = 1$ or $x = -\\frac32$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "aasl-q9",
+          "type": "long",
+          "prompt": "The function $f(x) = x^3 - 3x^2 - 9x + 5$.\n\n**(a)** Find $f'(x)$.\n\n**(b)** Find the $x$-coordinates of the stationary points.\n\n**(c)** Determine the nature of each stationary point, justifying your answer.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "(a) Derivative",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Incorrect."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "One term wrong."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$f'(x) = 3x^2 - 6x - 9$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "(b) Stationary points",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Not attempted."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Sets $f'(x) = 0$ but solves incorrectly."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$3(x-3)(x+1) = 0$, so $x = -1$ and $x = 3$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "(c) Nature",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No justification."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Correct nature for one point, or no reason given."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$f''(x) = 6x - 6$: $f''(-1) = -12 < 0$, maximum; $f''(3) = 12 > 0$, minimum."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**(a)** $f'(x) = 3x^2 - 6x - 9$.\n\n**(b)** $3(x^2 - 2x - 3) = 3(x - 3)(x + 1) = 0$, so $x = -1$ or $x = 3$.\n\n**(c)** $f''(x) = 6x - 6$. $f''(-1) = -12 < 0$ so $x = -1$ is a local maximum; $f''(3) = 12 > 0$ so $x = 3$ is a local minimum.",
+          "math": true,
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Paper 2 (calculator)",
+      "minutes": 25,
+      "calculator": "graphing",
+      "questions": [
+        {
+          "id": "aasl-q10",
+          "type": "numeric",
+          "prompt": "\\$5000 is invested at 3.5% per year, compounded annually. Find its value after 8 years, to the nearest dollar.",
+          "answer": 6584,
+          "tolerance": 1,
+          "points": 1,
+          "explanation": "$5000(1.035)^8 \\approx 6584.05$."
+        },
+        {
+          "id": "aasl-q11",
+          "type": "numeric",
+          "prompt": "Heights of adults in a town are normally distributed with mean 170 cm and standard deviation 8 cm. Find the probability that a randomly chosen adult is taller than 185 cm. Give three decimal places.",
+          "answer": 0.03,
+          "tolerance": 0.001,
+          "points": 1,
+          "explanation": "$P(H > 185) = P(Z > 1.875) \\approx 0.030$."
+        },
+        {
+          "id": "aasl-q12",
+          "type": "numeric",
+          "prompt": "A fair spinner lands on red with probability 0.2. It is spun 10 times. Find the probability of exactly 3 reds. Give three decimal places.",
+          "answer": 0.201,
+          "tolerance": 0.001,
+          "points": 1,
+          "explanation": "$\\binom{10}{3}(0.2)^3(0.8)^7 \\approx 0.201$."
+        },
+        {
+          "id": "aasl-q13",
+          "type": "numeric",
+          "prompt": "Find the area of the region enclosed by $y = e^x$, $y = x^2$, $x = 0$ and $x = 1$. Give three significant figures.",
+          "answer": 1.385,
+          "tolerance": 0.002,
+          "points": 1,
+          "explanation": "$\\int_0^1 (e^x - x^2)\\,dx = e - 1 - \\tfrac13 \\approx 1.385$."
+        },
+        {
+          "id": "aasl-q14",
+          "type": "numeric",
+          "prompt": "A triangle has sides 7 cm, 9 cm and 12 cm. Find its largest angle in degrees, to one decimal place.",
+          "answer": 96.4,
+          "tolerance": 0.1,
+          "points": 1,
+          "explanation": "The largest angle is opposite 12 cm: $\\cos C = \\frac{49 + 81 - 144}{126}$, so $C \\approx 96.4°$."
+        }
+      ]
+    }
+  ]
+}

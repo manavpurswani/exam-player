@@ -1,0 +1,176 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.gcse.maths-foundation",
+  "title": "GCSE Maths Foundation: mixed practice",
+  "subject": "Mathematics",
+  "level": "GCSE Foundation tier",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Number, algebra, ratio, geometry and statistics at Foundation tier (grades 1 to 5). Exam boards (AQA, Pearson Edexcel, OCR, WJEC Eduqas) set their own papers on this shared content.",
+  "curriculum": "GCSE",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "Department for Education",
+    "name": "GCSE (9 to 1) mathematics subject content and assessment objectives",
+    "version": "reformed GCSE, first taught 2015",
+    "url": "https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Paper 1 is non-calculator; Paper 2 allows a calculator, as on the real papers.",
+  "tags": [
+    "number",
+    "fractions",
+    "percentages",
+    "ratio",
+    "area",
+    "probability"
+  ],
+  "sections": [
+    {
+      "id": "p1",
+      "title": "Paper 1 (non-calculator)",
+      "minutes": 20,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "gcf-q1",
+          "type": "numeric",
+          "prompt": "Work out $\\frac{2}{3} + \\frac{1}{4}$. Give your answer as a decimal to 3 decimal places.",
+          "answer": 0.917,
+          "tolerance": 0.0005,
+          "points": 1,
+          "explanation": "$\\frac{8}{12} + \\frac{3}{12} = \\frac{11}{12} \\approx 0.917$."
+        },
+        {
+          "id": "gcf-q2",
+          "type": "numeric",
+          "prompt": "Work out $15\\%$ of 240.",
+          "answer": 36.0,
+          "points": 1
+        },
+        {
+          "id": "gcf-q3",
+          "type": "numeric",
+          "prompt": "Share £45 in the ratio $2 : 7$. How much is the larger share, in pounds?",
+          "answer": 35.0,
+          "points": 1,
+          "explanation": "9 parts, each £5; the larger share is $7 \\times 5 = £35$."
+        },
+        {
+          "id": "gcf-q4",
+          "type": "numeric",
+          "prompt": "Solve $4x - 7 = 21$.",
+          "answer": 7,
+          "points": 1
+        },
+        {
+          "id": "gcf-q5",
+          "type": "numeric",
+          "prompt": "Write 3.6 hours in minutes.",
+          "answer": 216.0,
+          "points": 1
+        },
+        {
+          "id": "gcf-q6",
+          "type": "choice",
+          "prompt": "Which is the next term of the sequence 5, 9, 13, 17, …?",
+          "options": [
+            {
+              "id": "a",
+              "text": "25"
+            },
+            {
+              "id": "b",
+              "text": "20"
+            },
+            {
+              "id": "c",
+              "text": "21"
+            },
+            {
+              "id": "d",
+              "text": "22"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gcf-q7",
+          "type": "numeric",
+          "prompt": "A bag holds 3 red, 5 blue and 2 green counters. One is taken at random. Find the probability it is blue, as a decimal.",
+          "answer": 0.5,
+          "points": 1
+        },
+        {
+          "id": "gcf-q8",
+          "type": "numeric",
+          "prompt": "Find the size of each interior angle of a regular hexagon, in degrees.",
+          "answer": 120.0,
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Paper 2 (calculator)",
+      "minutes": 20,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "gcf-q9",
+          "type": "numeric",
+          "prompt": "A laptop costs £480 plus VAT at 20%. Find the total cost in pounds.",
+          "answer": 576.0,
+          "points": 1
+        },
+        {
+          "id": "gcf-q10",
+          "type": "numeric",
+          "prompt": "Find the area of a circle with radius 4.5 cm. Give your answer to 1 decimal place.",
+          "answer": 63.6,
+          "tolerance": 0.05,
+          "unit": "cm²",
+          "points": 1
+        },
+        {
+          "id": "gcf-q11",
+          "type": "numeric",
+          "prompt": "A car travels 156 miles in 2 hours 24 minutes. Find its average speed in miles per hour.",
+          "answer": 65.0,
+          "points": 1
+        },
+        {
+          "id": "gcf-q12",
+          "type": "numeric",
+          "prompt": "A right-angled triangle has shorter sides 6 cm and 8 cm. Find the length of the longest side.",
+          "answer": 10.0,
+          "unit": "cm",
+          "points": 1
+        },
+        {
+          "id": "gcf-q13",
+          "type": "numeric",
+          "prompt": "Find the mean of 4, 7, 7, 9, 12, 15.",
+          "answer": 9.0,
+          "points": 1
+        },
+        {
+          "id": "gcf-q14",
+          "type": "numeric",
+          "prompt": "Find the median of 4, 7, 7, 9, 12, 15.",
+          "answer": 8.0,
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

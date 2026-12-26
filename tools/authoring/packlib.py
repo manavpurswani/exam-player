@@ -18,6 +18,7 @@ import hashlib
 import json
 import math
 import random
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -41,6 +42,9 @@ def _sympy():
 def latex_value(tex: str, variables=("x",)):
     """Parse LaTeX with SymPy, reading e as Euler's number and i only if asked."""
     sympy, parse_latex = _sympy()
+    # Like the app's checker, read a single letter before a bracket as a
+    # product: n(n+1) is n times (n+1), not a function called n.
+    tex = re.sub(r"(?<![a-zA-Z\\])([a-zA-Z])\s*\(", r"\1\\cdot(", tex)
     expr = parse_latex(tex)
     expr = expr.subs(sympy.Symbol("e"), sympy.E).subs(sympy.Symbol("pi"), sympy.pi)
     return expr

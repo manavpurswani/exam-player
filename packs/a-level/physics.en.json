@@ -1,0 +1,148 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.alevel.physics",
+  "title": "A-level Physics: mixed practice",
+  "subject": "Physics",
+  "level": "A-level",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Mechanics, materials, electricity, waves, fields, thermal and nuclear physics. Exam boards (AQA, Pearson Edexcel, OCR, WJEC Eduqas) set their own papers on this shared content.",
+  "curriculum": "A-level",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "Department for Education",
+    "name": "GCE AS and A level subject content for biology, chemistry, physics and psychology",
+    "version": "first taught 2015",
+    "url": "https://www.gov.uk/government/publications/gce-as-and-a-level-for-science",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator and the data given in the Reference panel are allowed.",
+  "tags": [
+    "mechanics",
+    "electricity",
+    "waves",
+    "fields",
+    "thermal",
+    "nuclear"
+  ],
+  "sections": [
+    {
+      "id": "mix",
+      "title": "Mixed",
+      "minutes": 30,
+      "calculator": "scientific",
+      "reference": "$g = 9.81$ N kg⁻¹, $\\ e = 1.60\\times10^{-19}$ C, $\\ h = 6.63\\times10^{-34}$ J s, $\\ c = 3.00\\times10^8$ m s⁻¹, $\\ \\varepsilon_0 = 8.85\\times10^{-12}$ F m⁻¹, $\\ R = 8.31$ J mol⁻¹ K⁻¹",
+      "questions": [
+        {
+          "id": "alph-q1",
+          "type": "numeric",
+          "prompt": "A wire of length 2.0 m and cross-sectional area $1.0\\times10^{-6}$ m² has resistance 0.034 Ω. Find its resistivity in units of $10^{-8}$ Ω m.",
+          "answer": 1.7,
+          "tolerance": 0.01,
+          "points": 1
+        },
+        {
+          "id": "alph-q2",
+          "type": "numeric",
+          "prompt": "Two 6.0 Ω resistors in parallel are connected in series with a 3.0 Ω resistor. Find the total resistance.",
+          "answer": 6,
+          "unit": "Ω",
+          "points": 1
+        },
+        {
+          "id": "alph-q3",
+          "type": "numeric",
+          "prompt": "A capacitor of 470 µF is charged to 12 V. Find the energy stored, in mJ, to 3 significant figures.",
+          "answer": 33.8,
+          "tolerance": 0.1,
+          "unit": "mJ",
+          "points": 1
+        },
+        {
+          "id": "alph-q4",
+          "type": "numeric",
+          "prompt": "The same capacitor discharges through a 10 kΩ resistor. Find the time constant.",
+          "answer": 4.7,
+          "tolerance": 0.01,
+          "unit": "s",
+          "points": 1
+        },
+        {
+          "id": "alph-q5",
+          "type": "numeric",
+          "prompt": "A stationary wave on a string of length 1.2 m has three loops. Find the wavelength.",
+          "answer": 0.8,
+          "unit": "m",
+          "points": 1
+        },
+        {
+          "id": "alph-q6",
+          "type": "numeric",
+          "prompt": "Light of wavelength 589 nm falls on a grating with 300 lines per mm. Find the angle of the second-order maximum, in degrees to 1 decimal place.",
+          "answer": 20.7,
+          "tolerance": 0.1,
+          "points": 1,
+          "explanation": "$d = 1/300\\,000$ m; $\\sin\\theta = 2\\lambda/d$, so $\\theta \\approx 20.7°$."
+        },
+        {
+          "id": "alph-q7",
+          "type": "numeric",
+          "prompt": "An electron ($m = 9.11\\times10^{-31}$ kg) is accelerated from rest through 1000 V. Find its speed in units of $10^7$ m s⁻¹, to 3 significant figures.",
+          "answer": 1.87,
+          "tolerance": 0.01,
+          "points": 1
+        },
+        {
+          "id": "alph-q8",
+          "type": "numeric",
+          "prompt": "Find the internal energy change when 2.0 mol of ideal monatomic gas is heated by 50 K ($U = \\frac32 nRT$), in joules to 3 significant figures.",
+          "answer": 1246,
+          "tolerance": 2,
+          "unit": "J",
+          "points": 1
+        },
+        {
+          "id": "alph-q9",
+          "type": "choice",
+          "prompt": "The gravitational field strength at a distance $2R$ from the centre of a planet of radius $R$ is",
+          "options": [
+            {
+              "id": "a",
+              "text": "one eighth of the surface value"
+            },
+            {
+              "id": "b",
+              "text": "the same as at the surface"
+            },
+            {
+              "id": "c",
+              "text": "one quarter of the surface value"
+            },
+            {
+              "id": "d",
+              "text": "half the surface value"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "alph-q10",
+          "type": "numeric",
+          "prompt": "Carbon-14 has a half-life of 5730 years. Find its decay constant in units of $10^{-12}$ s⁻¹, to 3 significant figures.",
+          "answer": 3.83,
+          "tolerance": 0.01,
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

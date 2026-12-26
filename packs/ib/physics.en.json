@@ -1,0 +1,271 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ib.physics",
+  "title": "IB Physics SL and HL: mixed practice",
+  "subject": "Physics",
+  "level": "IB Diploma SL/HL",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Space, time and motion; the particulate nature of matter; wave behaviour; fields; nuclear and quantum physics. HL-only items are marked.",
+  "curriculum": "IB Diploma",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "International Baccalaureate Organization",
+    "name": "Physics guide",
+    "version": "first assessment 2025",
+    "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/sciences/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Paper 1A style multiple choice, then Paper 2 style questions. A calculator and a short data sheet are allowed.",
+  "tags": [
+    "mechanics",
+    "thermal",
+    "waves",
+    "fields",
+    "nuclear"
+  ],
+  "sections": [
+    {
+      "id": "p1a",
+      "title": "Paper 1A style",
+      "minutes": 20,
+      "calculator": "scientific",
+      "reference": "$g = 9.81$ m s⁻², $\\ c = 3.00\\times10^8$ m s⁻¹, $\\ h = 6.63\\times10^{-34}$ J s, $\\ e = 1.60\\times10^{-19}$ C, $\\ k_B = 1.38\\times10^{-23}$ J K⁻¹\n\n$E = mc\\Delta T$, $\\ pV = nRT$, $\\ v = f\\lambda$, $\\ F = \\frac{kq_1q_2}{r^2}$, $\\ E = hf$, $\\ N = N_0e^{-\\lambda t}$",
+      "questions": [
+        {
+          "id": "ibph-q1",
+          "type": "choice",
+          "prompt": "A ball is dropped from rest. Ignoring air resistance, which quantity stays constant during its fall?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Velocity"
+            },
+            {
+              "id": "b",
+              "text": "Acceleration"
+            },
+            {
+              "id": "c",
+              "text": "Kinetic energy"
+            },
+            {
+              "id": "d",
+              "text": "Momentum"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibph-q2",
+          "type": "numeric",
+          "prompt": "How much energy is needed to heat 0.50 kg of water from 20 °C to 80 °C? ($c = 4200$ J kg⁻¹ K⁻¹). Give your answer in kJ.",
+          "answer": 126.0,
+          "tolerance": 0.5,
+          "unit": "kJ",
+          "points": 1
+        },
+        {
+          "id": "ibph-q3",
+          "type": "numeric",
+          "prompt": "A wave has frequency 250 Hz and wavelength 1.36 m. Find its speed.",
+          "answer": 340.0,
+          "tolerance": 0.5,
+          "unit": "m s⁻¹",
+          "points": 1
+        },
+        {
+          "id": "ibph-q4",
+          "type": "choice",
+          "prompt": "Two point charges are moved so that the distance between them doubles. The electric force between them becomes",
+          "options": [
+            {
+              "id": "a",
+              "text": "half as large"
+            },
+            {
+              "id": "b",
+              "text": "one quarter as large"
+            },
+            {
+              "id": "c",
+              "text": "twice as large"
+            },
+            {
+              "id": "d",
+              "text": "four times as large"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibph-q5",
+          "type": "choice",
+          "prompt": "A radioactive sample has a half-life of 6 hours. What fraction remains after 24 hours?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\frac14$"
+            },
+            {
+              "id": "b",
+              "text": "$\\frac{1}{16}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\frac18$"
+            },
+            {
+              "id": "d",
+              "text": "$\\frac{1}{24}$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ibph-q6",
+          "type": "numeric",
+          "prompt": "Find the energy of a photon of wavelength 500 nm, in electronvolts. Give two decimal places.",
+          "answer": 2.49,
+          "tolerance": 0.02,
+          "unit": "eV",
+          "points": 1,
+          "explanation": "$E = hc/\\lambda \\approx 2.49$ eV."
+        },
+        {
+          "id": "ibph-q7",
+          "type": "choice",
+          "prompt": "**(HL)** In the photoelectric effect, increasing the intensity of light above the threshold frequency increases",
+          "options": [
+            {
+              "id": "a",
+              "text": "the work function"
+            },
+            {
+              "id": "b",
+              "text": "the number of electrons emitted per second"
+            },
+            {
+              "id": "c",
+              "text": "the maximum kinetic energy of the electrons"
+            },
+            {
+              "id": "d",
+              "text": "the threshold frequency"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Paper 2 style",
+      "minutes": 20,
+      "calculator": "scientific",
+      "reference": "$g = 9.81$ m s⁻², $\\ c = 3.00\\times10^8$ m s⁻¹, $\\ h = 6.63\\times10^{-34}$ J s, $\\ e = 1.60\\times10^{-19}$ C, $\\ k_B = 1.38\\times10^{-23}$ J K⁻¹\n\n$E = mc\\Delta T$, $\\ pV = nRT$, $\\ v = f\\lambda$, $\\ F = \\frac{kq_1q_2}{r^2}$, $\\ E = hf$, $\\ N = N_0e^{-\\lambda t}$",
+      "questions": [
+        {
+          "id": "ibph-q8",
+          "type": "numeric",
+          "prompt": "An ideal gas at 300 K is compressed to half its volume while its pressure triples. Find its new temperature.",
+          "answer": 450.0,
+          "tolerance": 0.5,
+          "unit": "K",
+          "points": 1,
+          "explanation": "$\\frac{p_1V_1}{T_1} = \\frac{p_2V_2}{T_2}$: $T_2 = 300 \\times 3 \\times \\frac12 = 450$ K."
+        },
+        {
+          "id": "ibph-q9",
+          "type": "numeric",
+          "prompt": "**(HL)** Find the orbital speed of a satellite 400 km above Earth's surface. Use $G = 6.67\\times10^{-11}$, $M_E = 5.97\\times10^{24}$ kg, $R_E = 6.37\\times10^6$ m. Give the answer in km s⁻¹ to two decimal places.",
+          "answer": 7.67,
+          "tolerance": 0.02,
+          "unit": "km s⁻¹",
+          "points": 1
+        },
+        {
+          "id": "ibph-q10",
+          "type": "long",
+          "prompt": "A student measures the period of a simple pendulum for several lengths.\n\n**(a)** Explain why plotting $T^2$ against $L$ is useful.\n\n**(b)** State how $g$ can be found from the graph.\n\n**(c)** Suggest one way to reduce the uncertainty in $T$.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "(a) Linearisation",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Says it gives a straight line, no reason."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$T^2 = \\frac{4\\pi^2}{g}L$, so the graph is a straight line through the origin."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "(b) Finding g",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Wrong."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Mentions the gradient only."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Gradient $= \\frac{4\\pi^2}{g}$, so $g = \\frac{4\\pi^2}{\\text{gradient}}$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "(c) Uncertainty",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Vague ('be careful')."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Time 10 or more oscillations and divide, reducing the effect of reaction time."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**(a)** From $T = 2\\pi\\sqrt{L/g}$, $T^2 = \\frac{4\\pi^2}{g}L$: a straight line through the origin, easy to check and fit.\n\n**(b)** $g = 4\\pi^2 / \\text{gradient}$.\n\n**(c)** Time many oscillations (say 20) and divide by the number, so reaction time is a smaller fraction of the measurement.",
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

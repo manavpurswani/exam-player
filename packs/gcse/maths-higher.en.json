@@ -1,0 +1,281 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.gcse.maths-higher",
+  "title": "GCSE Maths Higher: mixed practice",
+  "subject": "Mathematics",
+  "level": "GCSE Higher tier",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Higher tier (grades 4 to 9): surds, indices, quadratics, simultaneous equations, trigonometry, vectors, proof and statistics. Exam boards (AQA, Pearson Edexcel, OCR, WJEC Eduqas) set their own papers on this shared content.",
+  "curriculum": "GCSE",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "Department for Education",
+    "name": "GCSE (9 to 1) mathematics subject content and assessment objectives",
+    "version": "reformed GCSE, first taught 2015",
+    "url": "https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Paper 1 is non-calculator; Paper 2 allows a calculator.",
+  "tags": [
+    "surds",
+    "quadratics",
+    "trigonometry",
+    "vectors",
+    "proof",
+    "histograms"
+  ],
+  "stimuli": [
+    {
+      "id": "hist",
+      "body": "| Time, $t$ (minutes) | Frequency |\n|---|---|\n| $0 < t \\le 10$ | 8 |\n| $10 < t \\le 15$ | 12 |\n| $15 < t \\le 30$ | 18 |\n| $30 < t \\le 60$ | 9 |",
+      "title": "Commute times"
+    }
+  ],
+  "sections": [
+    {
+      "id": "p1",
+      "title": "Paper 1 (non-calculator)",
+      "minutes": 25,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "gch-q1",
+          "type": "choice",
+          "prompt": "Simplify $\\sqrt{50} + \\sqrt{18}$.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$8\\sqrt2$"
+            },
+            {
+              "id": "b",
+              "text": "$\\sqrt{68}$"
+            },
+            {
+              "id": "c",
+              "text": "$15\\sqrt2$"
+            },
+            {
+              "id": "d",
+              "text": "$2\\sqrt{17}$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gch-q2",
+          "type": "numeric",
+          "prompt": "Evaluate $27^{-\\frac{2}{3}}$ as a decimal to 3 decimal places.",
+          "answer": 0.111,
+          "tolerance": 0.0005,
+          "points": 1,
+          "explanation": "$27^{\\frac13} = 3$, so $27^{-\\frac23} = \\frac{1}{9} \\approx 0.111$."
+        },
+        {
+          "id": "gch-q3",
+          "type": "choice",
+          "prompt": "Rationalise $\\dfrac{6}{\\sqrt3}$.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$3\\sqrt2$"
+            },
+            {
+              "id": "b",
+              "text": "$2\\sqrt3$"
+            },
+            {
+              "id": "c",
+              "text": "$6\\sqrt3$"
+            },
+            {
+              "id": "d",
+              "text": "$\\sqrt3$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gch-q4",
+          "type": "numeric",
+          "prompt": "Solve $3x + y = 11$ and $x - 2y = -1$. Give the value of $x$.",
+          "answer": 3,
+          "points": 1
+        },
+        {
+          "id": "gch-q5",
+          "type": "choice",
+          "prompt": "Which is the solution of $x^2 - 2x - 15 < 0$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$x < -5$ or $x > 3$"
+            },
+            {
+              "id": "b",
+              "text": "$-3 < x < 5$"
+            },
+            {
+              "id": "c",
+              "text": "$x < -3$ or $x > 5$"
+            },
+            {
+              "id": "d",
+              "text": "$-5 < x < 3$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gch-q6",
+          "type": "choice",
+          "prompt": "$f(x) = 2x + 1$ and $g(x) = x^2$. Which is $fg(x)$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$2x^2 + 1$"
+            },
+            {
+              "id": "b",
+              "text": "$4x^2 + 1$"
+            },
+            {
+              "id": "c",
+              "text": "$2x^2 + 2x$"
+            },
+            {
+              "id": "d",
+              "text": "$(2x + 1)^2$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "gch-q7",
+          "type": "long",
+          "prompt": "Prove that the sum of any three consecutive integers is a multiple of 3.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Algebra",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No algebra."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Uses numerical examples only, or one expression."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Writes the integers as $n$, $n+1$, $n+2$ and adds to $3n + 3$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Conclusion",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "States 'multiple of 3' without the factor."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$3n + 3 = 3(n + 1)$, which is a multiple of 3 for any integer $n$."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "Let the integers be $n$, $n+1$ and $n+2$. Their sum is $3n + 3 = 3(n+1)$. Since $n+1$ is an integer, the sum is a multiple of 3.",
+          "math": true,
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Paper 2 (calculator)",
+      "minutes": 25,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "gch-q8",
+          "type": "numeric",
+          "prompt": "Solve $2x^2 + 3x - 7 = 0$. Give the positive solution to 2 decimal places.",
+          "answer": 1.27,
+          "tolerance": 0.005,
+          "points": 1,
+          "explanation": "Quadratic formula: $x = \\frac{-3 \\pm \\sqrt{65}}{4}$, so $x \\approx 1.27$ or $x \\approx -2.77$."
+        },
+        {
+          "id": "gch-q9",
+          "type": "numeric",
+          "prompt": "In triangle ABC, $a = 11$ cm, $b = 8$ cm and angle $A = 40°$. Find angle $B$ to 1 decimal place.",
+          "answer": 27.9,
+          "tolerance": 0.05,
+          "points": 1,
+          "explanation": "Sine rule: $\\sin B = \\frac{8 \\sin 40°}{11}$, so $B \\approx 27.9°$."
+        },
+        {
+          "id": "gch-q10",
+          "type": "numeric",
+          "prompt": "£1200 is invested at 2.5% compound interest per year. Find its value after 5 years, to the nearest penny.",
+          "answer": 1357.69,
+          "tolerance": 0.005,
+          "points": 1
+        },
+        {
+          "id": "gch-q11",
+          "type": "numeric",
+          "prompt": "A cone has radius 5 cm and height 12 cm. Find its volume to 1 decimal place.",
+          "answer": 314.2,
+          "tolerance": 0.05,
+          "unit": "cm³",
+          "points": 1
+        },
+        {
+          "id": "gch-q12",
+          "type": "numeric",
+          "prompt": "$y$ is inversely proportional to $x^2$. When $x = 2$, $y = 9$. Find $y$ when $x = 3$.",
+          "answer": 4,
+          "points": 1,
+          "explanation": "$y = k/x^2$ with $k = 36$, so $y = 36/9 = 4$."
+        },
+        {
+          "id": "gch-q13",
+          "type": "numeric",
+          "prompt": "A histogram is drawn for the commute times. Find the frequency density of the $15 < t \\le 30$ class.",
+          "answer": 1.2,
+          "points": 1,
+          "stimulus": "hist",
+          "explanation": "Frequency density $=$ frequency $\\div$ class width $= 18 / 15 = 1.2$."
+        }
+      ]
+    }
+  ]
+}
