@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { currentSection, isPractice, reduceAttempt, sectionMs, settingsOf } from '../pack/attempt';
+import { currentSection, isPractice, lowTimeAt, reduceAttempt, sectionMs, settingsOf, warningTimes } from '../pack/attempt';
 import { isAnswered } from '../pack/marking';
 import type { CodeQuestion } from '../pack/types';
 import { renderMarkdown } from '../lib/md';
@@ -17,9 +17,9 @@ import { runPython } from './python';
 import { QuestionView } from './QuestionView';
 import { useAttempt, useOnline } from './useAttempt';
 
-function Timer({ ms, hidden, onToggle, practice, elapsed, onPause }: { ms: number; hidden: boolean; onToggle: () => void; practice: boolean; elapsed: number; onPause?: () => void }) {
-  const low = !practice && ms <= 5 * 60_000;
-  // As in most on-screen exams, the clock can't be hidden in the last five minutes.
+function Timer({ ms, lowAt, hidden, onToggle, practice, elapsed, onPause }: { ms: number; lowAt: number; hidden: boolean; onToggle: () => void; practice: boolean; elapsed: number; onPause?: () => void }) {
+  const low = !practice && ms <= lowAt;
+  // As in most on-screen exams, the clock can't be hidden in the last few minutes.
   const isHidden = hidden && !low;
   const small = 'min-h-6 rounded-full border border-line px-2.5 text-[11px] font-medium text-muted hover:bg-sunk hover:text-ink';
   return (
@@ -39,7 +39,6 @@ function Timer({ ms, hidden, onToggle, practice, elapsed, onPause }: { ms: numbe
   );
 }
 
-const WARN_AT = [5 * 60_000, 60_000];
 
 export function ExamRunner({ id }: { id: string }) {
   const { attempt, dispatch, save } = useAttempt(id);
@@ -79,7 +78,8 @@ export function ExamRunner({ id }: { id: string }) {
 
   // Five-minute and one-minute warnings, shown even with the timer hidden.
   useEffect(() => {
-    for (const w of WARN_AT) {
+    if (!attempt || attempt.between) return;
+    for (const w of warningTimes(sectionMs(attempt, attempt.sectionIndex))) {
       const key = attempt ? attempt.sectionIndex * 1e9 + w : w;
       if (attempt && isPractice(attempt)) break;
       if (remaining > 0 && remaining <= w && remaining > w - 5000 && !warned.current.has(key)) {
@@ -199,7 +199,7 @@ export function ExamRunner({ id }: { id: string }) {
             Directions<span className="max-sm:hidden">{attempt.pack.sections.length > 1 ? ` · Section ${attempt.sectionIndex + 1} of ${attempt.pack.sections.length}` : ''}</span>
           </button>
         </div>
-        <Timer ms={remaining} hidden={timerHidden} onToggle={() => setTimerHidden(!timerHidden)} practice={practice} elapsed={attempt.clockMs} onPause={sitting.breaks ? () => dispatch({ type: 'break-start' }) : undefined} />
+        <Timer ms={remaining} lowAt={lowTimeAt(sectionMs(attempt, attempt.sectionIndex))} hidden={timerHidden} onToggle={() => setTimerHidden(!timerHidden)} practice={practice} elapsed={attempt.clockMs} onPause={sitting.breaks ? () => dispatch({ type: 'break-start' }) : undefined} />
         <div className="flex items-center justify-end gap-0.5">
           {section.calculator !== 'none' && (
             <button type="button" className={tool} onClick={() => setCalc(!calc)} aria-pressed={calc}>

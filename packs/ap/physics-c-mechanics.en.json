@@ -40,7 +40,7 @@
         {
           "id": "pcm-q1",
           "type": "numeric",
-          "prompt": "A particle's position is $x(t) = 4t^3 - 2t$ (metres, seconds). Find its acceleration at $t = 3$ s.",
+          "prompt": "A particle's position is $x(t) = 4t^3 - 2t$ (meters, seconds). Find its acceleration at $t = 3$ s.",
           "answer": 72,
           "unit": "m/s²",
           "points": 1,
@@ -200,7 +200,7 @@
         {
           "id": "pcm-q10",
           "type": "math",
-          "prompt": "A rod of length $L$ lies along the $x$-axis from $0$ to $L$. Its linear density is $\\lambda = kx$. Find the position of its centre of mass in terms of $L$.",
+          "prompt": "A rod of length $L$ lies along the $x$-axis from $0$ to $L$. Its linear density is $\\lambda = kx$. Find the position of its center of mass in terms of $L$.",
           "accept": [
             "\\frac{2L}{3}",
             "\\frac{2}{3}L"

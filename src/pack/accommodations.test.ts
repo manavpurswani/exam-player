@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { createAttempt, reduceAttempt, sectionMs, sittingSummary } from './attempt';
+import { createAttempt, lowTimeAt, reduceAttempt, sectionMs, sittingSummary, warningTimes } from './attempt';
 import { findHabits } from './insights';
 import type { Pack } from './types';
 
@@ -98,5 +98,18 @@ describe('notes', () => {
   it('are saved with the attempt', () => {
     const a = reduceAttempt(createAttempt(pack, 'S', undefined, 0), { type: 'notes', value: 'x = 3' });
     expect(a.notes).toBe('x = 3');
+  });
+});
+
+describe('time warnings scale with the section', () => {
+  it('skips a 5-minute warning in a 5-minute section', () => {
+    expect(warningTimes(5 * 60_000)).toEqual([60_000]);
+    expect(warningTimes(35 * 60_000)).toEqual([5 * 60_000, 60_000]);
+    expect(warningTimes(60_000)).toEqual([]);
+  });
+  it('turns the clock red late enough to matter', () => {
+    expect(lowTimeAt(35 * 60_000)).toBe(5 * 60_000);
+    expect(lowTimeAt(5 * 60_000)).toBe(60_000);
+    expect(lowTimeAt(60_000)).toBe(30_000);
   });
 });

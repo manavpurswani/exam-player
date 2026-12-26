@@ -13,6 +13,17 @@ export function sectionMs(a: Pick<Attempt, 'settings' | 'pack'>, index: number):
   return Math.round(a.pack.sections[index].minutes * 60_000 * settingsOf(a).timeMultiplier);
 }
 
+/** Time warnings that make sense for a section of this length: a 5-minute
+ * warning in a 5-minute section would fire the moment it starts. */
+export function warningTimes(totalMs: number): number[] {
+  return [5 * 60_000, 60_000].filter((w) => totalMs >= 2 * w);
+}
+
+/** When the clock turns red and can no longer be hidden. */
+export function lowTimeAt(totalMs: number): number {
+  return totalMs >= 10 * 60_000 ? 5 * 60_000 : Math.min(60_000, totalMs / 2);
+}
+
 export function isPractice(a: Pick<Attempt, 'settings'>): boolean {
   return settingsOf(a).mode === 'practice';
 }

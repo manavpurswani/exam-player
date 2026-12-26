@@ -1,0 +1,543 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.act.practice",
+  "title": "ACT: English, Math, Reading and Science",
+  "subject": "Mixed",
+  "level": "ACT",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "A short set for each part of the enhanced ACT, timed at the real test's pace per question. Science is optional on the real test.",
+  "curriculum": "ACT",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "ACT",
+    "name": "Enhanced ACT test blueprint and FAQs",
+    "version": "enhanced ACT (from 2025)",
+    "url": "https://www.act.org/content/act/en/products-and-services/the-act-educator/the-act-test/enhancements-k12/faqs.html",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Four timed sections. A calculator is allowed in Math only. Math questions have four answer choices, as on the enhanced ACT.",
+  "tags": [
+    "english",
+    "math",
+    "reading",
+    "science"
+  ],
+  "stimuli": [
+    {
+      "id": "eng",
+      "body": "**The Lighthouse Keeper's Log**\n\nFor ninety years, the keepers of Pell Point wrote in the same leather-bound **[1] logbook, each** entry noting the weather, passing ships and the state of the lamp. Most entries are short. A few, however, are surprisingly **[2] personal, one** keeper describes teaching his daughter to read by lamplight.\n\nThe logbook **[3] have stayed** in the town library since the lighthouse was automated. Volunteers are now copying it into a searchable archive. **[4]** They hope historians will use it to study how storms along the coast have changed.",
+      "title": "Passage for English"
+    },
+    {
+      "id": "read",
+      "body": "Most people picture a seed bank as a vault of frozen seeds kept safe for the distant future. That picture is accurate but incomplete. Seeds kept too long, even in cold storage, slowly lose the ability to sprout, so curators must regularly test samples and grow fresh plants to renew the stock.\n\nThis work is slow. A single variety of bean may need a full season in a field, protected from cross-pollination, before it yields seed worth storing again. Curators also keep records of where each sample was collected and what the farmers who grew it said about it: which varieties resisted drought, which tasted best, which were used for festivals.\n\nThose records can matter as much as the seeds. A drought-tolerant wheat is only useful if someone knows it is drought-tolerant. For that reason, some curators describe their job less as storing objects than as keeping a conversation going between past growers and future ones.",
+      "title": "Passage for Reading"
+    },
+    {
+      "id": "sci",
+      "body": "A student measured how much oxygen gas (mL per 5 min) an enzyme released from hydrogen peroxide at five temperatures.\n\n| Temperature (°C) | Oxygen released (mL) |\n|---|---|\n| 20 | 12 |\n| 30 | 21 |\n| 40 | 30 |\n| 50 | 24 |\n| 60 | 8 |",
+      "title": "Experiment for Science"
+    }
+  ],
+  "sections": [
+    {
+      "id": "english",
+      "title": "English",
+      "minutes": 5,
+      "calculator": "none",
+      "instructions": "Choose the best version of each numbered part, or NO CHANGE.",
+      "questions": [
+        {
+          "id": "act-q1",
+          "type": "choice",
+          "prompt": "At **[1]**, which choice is best?",
+          "options": [
+            {
+              "id": "a",
+              "text": "NO CHANGE"
+            },
+            {
+              "id": "b",
+              "text": "logbook each"
+            },
+            {
+              "id": "c",
+              "text": "logbook; each"
+            },
+            {
+              "id": "d",
+              "text": "logbook. Each"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "stimulus": "eng",
+          "explanation": "The comma joins the phrase 'each entry noting...' to the sentence. A semicolon or period would leave that phrase as a fragment."
+        },
+        {
+          "id": "act-q2",
+          "type": "choice",
+          "prompt": "At **[2]**, which choice is best?",
+          "options": [
+            {
+              "id": "a",
+              "text": "NO CHANGE"
+            },
+            {
+              "id": "b",
+              "text": "personal; one"
+            },
+            {
+              "id": "c",
+              "text": "personal one"
+            },
+            {
+              "id": "d",
+              "text": "personal, and, one"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "stimulus": "eng",
+          "explanation": "Both sides are complete sentences. A comma alone makes a comma splice; a semicolon joins them correctly."
+        },
+        {
+          "id": "act-q3",
+          "type": "choice",
+          "prompt": "At **[3]**, which choice is best?",
+          "options": [
+            {
+              "id": "a",
+              "text": "NO CHANGE"
+            },
+            {
+              "id": "b",
+              "text": "has stayed"
+            },
+            {
+              "id": "c",
+              "text": "were staying"
+            },
+            {
+              "id": "d",
+              "text": "stay"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "stimulus": "eng",
+          "explanation": "The subject is the singular 'logbook', and 'since' calls for the present perfect: 'has stayed'."
+        },
+        {
+          "id": "act-q4",
+          "type": "choice",
+          "prompt": "The writer wants to add a sentence at **[4]** explaining why the copying matters. Which choice does that best?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The original pages are fading, and some are already hard to read."
+            },
+            {
+              "id": "b",
+              "text": "The library opens at nine every morning."
+            },
+            {
+              "id": "c",
+              "text": "Lighthouses were once common along the coast."
+            },
+            {
+              "id": "d",
+              "text": "Leather was a popular binding material."
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "stimulus": "eng",
+          "explanation": "Fading pages give a reason to make a copy now."
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "Math",
+      "minutes": 9,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "act-q5",
+          "type": "numeric",
+          "prompt": "What is the value of $2x^2 - 3x$ when $x = -2$?",
+          "answer": 14,
+          "points": 1
+        },
+        {
+          "id": "act-q6",
+          "type": "choice",
+          "prompt": "A shirt is on sale for 30% off its original price of \\$40. What is the sale price?",
+          "options": [
+            {
+              "id": "a",
+              "text": "\\$30"
+            },
+            {
+              "id": "b",
+              "text": "\\$37"
+            },
+            {
+              "id": "c",
+              "text": "\\$28"
+            },
+            {
+              "id": "d",
+              "text": "\\$12"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "act-q7",
+          "type": "numeric",
+          "prompt": "What is the slope of the line through $(2, 1)$ and $(5, 7)$?",
+          "answer": 2,
+          "points": 1
+        },
+        {
+          "id": "act-q8",
+          "type": "choice",
+          "prompt": "Which values of $x$ satisfy $|x - 3| = 5$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$x = 2$ or $x = 8$"
+            },
+            {
+              "id": "b",
+              "text": "$x = -8$ or $x = 2$"
+            },
+            {
+              "id": "c",
+              "text": "$x = 8$ only"
+            },
+            {
+              "id": "d",
+              "text": "$x = -2$ or $x = 8$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "act-q9",
+          "type": "numeric",
+          "prompt": "A rectangle has perimeter 30 and length 9. What is its area?",
+          "answer": 54,
+          "points": 1
+        },
+        {
+          "id": "act-q10",
+          "type": "choice",
+          "prompt": "What is $\\log_2 32$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$16$"
+            },
+            {
+              "id": "b",
+              "text": "$6$"
+            },
+            {
+              "id": "c",
+              "text": "$5$"
+            },
+            {
+              "id": "d",
+              "text": "$4$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "act-q11",
+          "type": "numeric",
+          "prompt": "For $0° \\le \\theta \\le 90°$, $\\cos\\theta = 0.5$. What is $\\theta$ in degrees?",
+          "answer": 60,
+          "points": 1,
+          "explanation": "$\\cos 60° = \\tfrac12$."
+        },
+        {
+          "id": "act-q12",
+          "type": "choice",
+          "prompt": "The number of possible 3-letter codes using the letters A to E, if no letter may repeat, is",
+          "options": [
+            {
+              "id": "a",
+              "text": "60"
+            },
+            {
+              "id": "b",
+              "text": "125"
+            },
+            {
+              "id": "c",
+              "text": "10"
+            },
+            {
+              "id": "d",
+              "text": "15"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "$5 \\times 4 \\times 3 = 60$."
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "minutes": 5,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "act-q13",
+          "type": "choice",
+          "prompt": "The main purpose of the passage is to",
+          "options": [
+            {
+              "id": "a",
+              "text": "explain how seeds are frozen"
+            },
+            {
+              "id": "b",
+              "text": "describe a festival that uses beans"
+            },
+            {
+              "id": "c",
+              "text": "show that seed banks require ongoing work and record keeping"
+            },
+            {
+              "id": "d",
+              "text": "argue that seed banks are a waste of money"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "stimulus": "read"
+        },
+        {
+          "id": "act-q14",
+          "type": "choice",
+          "prompt": "According to the passage, why must curators grow fresh plants?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Farmers demand new varieties every year"
+            },
+            {
+              "id": "b",
+              "text": "Stored seeds gradually lose the ability to sprout"
+            },
+            {
+              "id": "c",
+              "text": "Records are lost unless plants are grown"
+            },
+            {
+              "id": "d",
+              "text": "Frozen seeds become poisonous"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "stimulus": "read"
+        },
+        {
+          "id": "act-q15",
+          "type": "choice",
+          "prompt": "The example of drought-tolerant wheat mainly supports the idea that",
+          "options": [
+            {
+              "id": "a",
+              "text": "curators prefer wheat to beans"
+            },
+            {
+              "id": "b",
+              "text": "wheat is the most important crop"
+            },
+            {
+              "id": "c",
+              "text": "information about a sample adds to its value"
+            },
+            {
+              "id": "d",
+              "text": "droughts are becoming more common"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "stimulus": "read"
+        },
+        {
+          "id": "act-q16",
+          "type": "choice",
+          "prompt": "As used in the last paragraph, 'keeping a conversation going' most nearly means",
+          "options": [
+            {
+              "id": "a",
+              "text": "recording interviews for broadcast"
+            },
+            {
+              "id": "b",
+              "text": "arguing about which seeds to store"
+            },
+            {
+              "id": "c",
+              "text": "passing knowledge between generations of growers"
+            },
+            {
+              "id": "d",
+              "text": "talking with visitors to the seed bank"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "stimulus": "read"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Science",
+      "minutes": 4,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "act-q17",
+          "type": "numeric",
+          "prompt": "At which temperature, in °C, did the enzyme release the most oxygen?",
+          "answer": 40,
+          "points": 1,
+          "stimulus": "sci"
+        },
+        {
+          "id": "act-q18",
+          "type": "choice",
+          "prompt": "Based on the data, as temperature rose from 40 °C to 60 °C, the amount of oxygen released",
+          "options": [
+            {
+              "id": "a",
+              "text": "increased"
+            },
+            {
+              "id": "b",
+              "text": "stayed the same"
+            },
+            {
+              "id": "c",
+              "text": "first decreased, then increased"
+            },
+            {
+              "id": "d",
+              "text": "decreased"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "stimulus": "sci"
+        },
+        {
+          "id": "act-q19",
+          "type": "choice",
+          "prompt": "If the student had tested 35 °C, the oxygen released would most likely have been",
+          "options": [
+            {
+              "id": "a",
+              "text": "between 21 and 30 mL"
+            },
+            {
+              "id": "b",
+              "text": "less than 12 mL"
+            },
+            {
+              "id": "c",
+              "text": "between 12 and 21 mL"
+            },
+            {
+              "id": "d",
+              "text": "more than 30 mL"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "stimulus": "sci",
+          "explanation": "35 °C lies between 30 °C (21 mL) and 40 °C (30 mL), where the trend is rising."
+        },
+        {
+          "id": "act-q20",
+          "type": "choice",
+          "prompt": "Which variable did the student change on purpose?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Type of enzyme"
+            },
+            {
+              "id": "b",
+              "text": "Time of each trial"
+            },
+            {
+              "id": "c",
+              "text": "Oxygen released"
+            },
+            {
+              "id": "d",
+              "text": "Temperature"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "stimulus": "sci"
+        }
+      ]
+    }
+  ]
+}

@@ -129,19 +129,19 @@
         {
           "id": "ch-q8",
           "type": "choice",
-          "prompt": "For the same reaction ($\\Delta H < 0$, $\\Delta S < 0$), when is it thermodynamically favourable?",
+          "prompt": "For the same reaction ($\\Delta H < 0$, $\\Delta S < 0$), when is it thermodynamically favorable?",
           "options": [
             {
               "id": "a",
-              "text": "Above about 462 K"
+              "text": "At all temperatures"
             },
             {
               "id": "b",
-              "text": "At no temperature"
+              "text": "Above about 462 K"
             },
             {
               "id": "c",
-              "text": "At all temperatures"
+              "text": "At no temperature"
             },
             {
               "id": "d",
@@ -312,7 +312,7 @@
             "b"
           ],
           "points": 1,
-          "explanation": "For an exothermic reaction, heat acts like a product; raising $T$ favours the reverse reaction and lowers $K$."
+          "explanation": "For an exothermic reaction, heat acts like a product; raising $T$ favors the reverse reaction and lowers $K$."
         }
       ]
     }

@@ -1,0 +1,395 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.sat.reading-writing",
+  "title": "SAT Reading and Writing: two-module practice",
+  "subject": "English",
+  "level": "SAT",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Short passages with one question each: words in context, structure and purpose, evidence, inference, punctuation, grammar, transitions and notes.",
+  "curriculum": "SAT",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "College Board",
+    "name": "Digital SAT Suite of Assessments specifications",
+    "version": "digital SAT, current format",
+    "url": "https://satsuite.collegeboard.org/media/pdf/digital-sat-test-spec-overview.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Each question has its own short passage. All passages were written for this pack.",
+  "tags": [
+    "reading",
+    "grammar",
+    "punctuation",
+    "vocabulary",
+    "evidence"
+  ],
+  "stimuli": [
+    {
+      "id": "trains",
+      "body": "| Line | Average delay (minutes) | Trains per day |\n|---|---|---|\n| North | 4.2 | 120 |\n| Harbor | 1.8 | 64 |\n| Valley | 6.5 | 96 |",
+      "title": "City rail delays, one week"
+    }
+  ],
+  "sections": [
+    {
+      "id": "m1",
+      "title": "Module 1",
+      "minutes": 12,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "satrw-q1",
+          "type": "choice",
+          "prompt": "Although the new footbridge looked fragile in the architect's drawings, testing showed the design was remarkably ______: it withstood gusts twice as strong as any recorded in the valley.\n\nWhich choice completes the text with the most logical and precise word?",
+          "options": [
+            {
+              "id": "a",
+              "text": "resilient"
+            },
+            {
+              "id": "b",
+              "text": "temporary"
+            },
+            {
+              "id": "c",
+              "text": "ornate"
+            },
+            {
+              "id": "d",
+              "text": "costly"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "The bridge survived extreme wind, which shows strength under stress: resilient."
+        },
+        {
+          "id": "satrw-q2",
+          "type": "choice",
+          "prompt": "Bee researcher Tomás Rivera noticed that hives near wildflower strips produced more honey than hives near single-crop fields. He did not assume the flowers caused the difference. Instead, he moved twenty hives from crop fields to wildflower strips and tracked them for two seasons; their output rose to match the others.\n\nWhich choice best states the main purpose of the text?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To argue that single-crop farming should be banned"
+            },
+            {
+              "id": "b",
+              "text": "To describe how a researcher tested an explanation for a pattern he observed"
+            },
+            {
+              "id": "c",
+              "text": "To compare two methods of measuring honey production"
+            },
+            {
+              "id": "d",
+              "text": "To explain why bees prefer some flowers over others"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "The text moves from an observation to a test of its cause."
+        },
+        {
+          "id": "satrw-q3",
+          "type": "choice",
+          "prompt": "A student is writing about a city's rail service and claims that the busiest line is not the one with the longest delays.\n\nWhich choice most effectively uses data from the table to support the claim?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The North line's average delay is 4.2 minutes."
+            },
+            {
+              "id": "b",
+              "text": "The Valley line runs 96 trains each day."
+            },
+            {
+              "id": "c",
+              "text": "The Harbor line has the shortest average delay of the three lines."
+            },
+            {
+              "id": "d",
+              "text": "The North line runs the most trains each day, but the Valley line has the longest average delay."
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "stimulus": "trains",
+          "explanation": "Only this choice compares the busiest line (North, 120 trains) with the most delayed line (Valley, 6.5 minutes)."
+        },
+        {
+          "id": "satrw-q4",
+          "type": "choice",
+          "prompt": "Some early printed maps show islands that do not exist. Historians once blamed careless copying. But letters from the period show that mapmakers sometimes added a fake island on purpose, so that if a rival's map showed the same island, the rival had clearly ______\n\nWhich choice most logically completes the text?",
+          "options": [
+            {
+              "id": "a",
+              "text": "corrected an earlier error"
+            },
+            {
+              "id": "b",
+              "text": "used better instruments"
+            },
+            {
+              "id": "c",
+              "text": "copied the original map"
+            },
+            {
+              "id": "d",
+              "text": "explored the area personally"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "A fake island can only appear on a second map if it was copied from the first."
+        },
+        {
+          "id": "satrw-q5",
+          "type": "choice",
+          "prompt": "The museum's newest exhibit features work by three ______ a weaver from Oaxaca, a potter from Kyoto and a glassblower from Murano.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            {
+              "id": "a",
+              "text": "artists"
+            },
+            {
+              "id": "b",
+              "text": "artists,"
+            },
+            {
+              "id": "c",
+              "text": "artists:"
+            },
+            {
+              "id": "d",
+              "text": "artists;"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "A colon introduces the list that explains 'three artists'. A semicolon would need a full clause after it."
+        },
+        {
+          "id": "satrw-q6",
+          "type": "choice",
+          "prompt": "The collection of letters, which spans four decades, ______ new light on the poet's early years.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            {
+              "id": "a",
+              "text": "sheds"
+            },
+            {
+              "id": "b",
+              "text": "are shedding"
+            },
+            {
+              "id": "c",
+              "text": "shed"
+            },
+            {
+              "id": "d",
+              "text": "have shed"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "The subject is the singular 'collection', not 'letters'."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Module 2",
+      "minutes": 12,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "satrw-q7",
+          "type": "choice",
+          "prompt": "Octopuses can change color in a fraction of a second. ______ their skin contains no color-sensing cells like those in eyes, some species still seem to match their surroundings closely.\n\nWhich choice completes the text with the most logical transition?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Although"
+            },
+            {
+              "id": "b",
+              "text": "Since"
+            },
+            {
+              "id": "c",
+              "text": "Because"
+            },
+            {
+              "id": "d",
+              "text": "Therefore"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "The second idea is surprising given the first fact: 'Although' signals that contrast."
+        },
+        {
+          "id": "satrw-q8",
+          "type": "choice",
+          "prompt": "While researching a topic, a student has taken these notes:\n\n- Cork comes from the bark of the cork oak.\n- The bark can be stripped without cutting the tree down.\n- A tree can be harvested about every nine years.\n- Plastic stoppers are made from petroleum.\n\nThe student wants to emphasize a difference between cork and plastic stoppers. Which choice best uses the notes to do this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Plastic stoppers and cork stoppers are both used to seal bottles."
+            },
+            {
+              "id": "b",
+              "text": "Cork is stripped from living cork oaks every nine years or so, while plastic stoppers are made from petroleum."
+            },
+            {
+              "id": "c",
+              "text": "A cork oak can be harvested about every nine years without being cut down."
+            },
+            {
+              "id": "d",
+              "text": "Cork comes from the bark of the cork oak."
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Only this choice states where each material comes from, which makes the contrast."
+        },
+        {
+          "id": "satrw-q9",
+          "type": "choice",
+          "prompt": "When the river finally froze, the villagers ______ across it to the market on the far bank, saving a two-hour walk around the lake.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            {
+              "id": "a",
+              "text": "have walked"
+            },
+            {
+              "id": "b",
+              "text": "walk"
+            },
+            {
+              "id": "c",
+              "text": "will walk"
+            },
+            {
+              "id": "d",
+              "text": "walked"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "The passage is in the past ('froze'), so the verb is simple past."
+        },
+        {
+          "id": "satrw-q10",
+          "type": "choice",
+          "prompt": "In her essay, the critic praises the novel's dialogue but finds its plot thin. She concludes that the book is worth reading for its characters' voices even though little happens to them.\n\nBased on the text, how would the critic most likely respond to a reader who disliked the novel because of its plot?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She would agree the plot is weak but say the dialogue makes up for it."
+            },
+            {
+              "id": "b",
+              "text": "She would say the novel is not worth reading."
+            },
+            {
+              "id": "c",
+              "text": "She would argue the plot is the novel's main strength."
+            },
+            {
+              "id": "d",
+              "text": "She would claim the dialogue and the plot are equally weak."
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "She calls the plot thin yet recommends the book for its voices."
+        },
+        {
+          "id": "satrw-q11",
+          "type": "choice",
+          "prompt": "Glaciologist Ana Lindqvist measures how fast a glacier flows by planting stakes in the ice and recording their positions each month. Stakes near the center move farther than stakes near the edges, which she attributes to ______\n\nWhich choice most logically completes the text?",
+          "options": [
+            {
+              "id": "a",
+              "text": "the center of the glacier being colder"
+            },
+            {
+              "id": "b",
+              "text": "the monthly measurements being taken at different times"
+            },
+            {
+              "id": "c",
+              "text": "the stakes near the edges being heavier"
+            },
+            {
+              "id": "d",
+              "text": "friction with the valley walls slowing the ice at the edges"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "The edges touch rock, which drags on the ice; the center does not."
+        },
+        {
+          "id": "satrw-q12",
+          "type": "choice",
+          "prompt": "The term 'citizen science' describes research in which ______ not trained scientists collect data that professionals then analyze.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+          "options": [
+            {
+              "id": "a",
+              "text": "people, who are"
+            },
+            {
+              "id": "b",
+              "text": "people who are"
+            },
+            {
+              "id": "c",
+              "text": "people; who are"
+            },
+            {
+              "id": "d",
+              "text": "people who, are"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "The clause 'who are not trained scientists' says which people are meant, so it is essential and takes no commas."
+        }
+      ]
+    }
+  ]
+}

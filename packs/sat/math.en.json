@@ -1,0 +1,343 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.sat.math",
+  "title": "SAT Math: two-module practice",
+  "subject": "Mathematics",
+  "level": "SAT",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Algebra, advanced maths, problem solving and data, and geometry and trigonometry, in two modules like the digital test.",
+  "curriculum": "SAT",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "College Board",
+    "name": "Digital SAT Suite of Assessments specifications",
+    "version": "digital SAT, current format",
+    "url": "https://satsuite.collegeboard.org/media/pdf/digital-sat-test-spec-overview.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Two modules of ten questions. A graphing calculator is available throughout, as on the digital test. For typed answers, enter a number; fractions and decimals both work.",
+  "tags": [
+    "algebra",
+    "linear equations",
+    "quadratics",
+    "percentages",
+    "statistics",
+    "geometry"
+  ],
+  "stimuli": [
+    {
+      "id": "survey",
+      "body": "| | Plays an instrument | Doesn't play | Total |\n|---|---|---|---|\n| Grade 10 | 34 | 66 | 100 |\n| Grade 11 | 27 | 73 | 100 |\n| **Total** | 61 | 139 | 200 |",
+      "title": "Survey of 200 students"
+    }
+  ],
+  "sections": [
+    {
+      "id": "m1",
+      "title": "Module 1",
+      "minutes": 16,
+      "calculator": "graphing",
+      "reference": "Circle: $A = \\pi r^2$, $C = 2\\pi r$\n\nSphere: $V = \\tfrac43\\pi r^3$, $\\ S = 4\\pi r^2$\n\nRight triangle: $a^2 + b^2 = c^2$\n\nSpecial triangles: $30$-$60$-$90$ sides $x, x\\sqrt3, 2x$; $45$-$45$-$90$ sides $s, s, s\\sqrt2$\n\nA circle has $360°$, or $2\\pi$ radians.",
+      "questions": [
+        {
+          "id": "satm-q1",
+          "type": "numeric",
+          "prompt": "If $3x + 7 = 22$, what is the value of $6x - 1$?",
+          "answer": 29,
+          "points": 1,
+          "explanation": "$x = 5$, so $6x - 1 = 29$."
+        },
+        {
+          "id": "satm-q2",
+          "type": "choice",
+          "prompt": "A line passes through $(0, 4)$ and $(2, 10)$. Which equation describes it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$y = 4x + 3$"
+            },
+            {
+              "id": "b",
+              "text": "$y = 3x + 4$"
+            },
+            {
+              "id": "c",
+              "text": "$y = 6x + 4$"
+            },
+            {
+              "id": "d",
+              "text": "$y = 3x + 10$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Slope $= (10-4)/(2-0) = 3$; the $y$-intercept is $4$."
+        },
+        {
+          "id": "satm-q3",
+          "type": "numeric",
+          "prompt": "A plumber charges a \\$65 call-out fee plus \\$40 per hour. A job cost \\$225 in total. How many hours did it take?",
+          "answer": 4.0,
+          "points": 1,
+          "explanation": "$65 + 40h = 225$, so $h = 4$."
+        },
+        {
+          "id": "satm-q4",
+          "type": "numeric",
+          "prompt": "If $x + y = 12$ and $x - y = 4$, what is $xy$?",
+          "answer": 32,
+          "points": 1,
+          "explanation": "Adding gives $x = 8$, so $y = 4$ and $xy = 32$."
+        },
+        {
+          "id": "satm-q5",
+          "type": "numeric",
+          "prompt": "A jacket costs \\$80. Its price rises by 15%, then the new price falls by 15%. What is the final price in dollars?",
+          "answer": 78.2,
+          "tolerance": 0.005,
+          "points": 1,
+          "explanation": "$80 \\times 1.15 \\times 0.85 = 78.20$. The two changes don't cancel because the second applies to a larger amount."
+        },
+        {
+          "id": "satm-q6",
+          "type": "numeric",
+          "prompt": "The mean of $12$, $15$, $x$ and $20$ is $16$. What is $x$?",
+          "answer": 17,
+          "points": 1
+        },
+        {
+          "id": "satm-q7",
+          "type": "choice",
+          "prompt": "A circle in the $xy$-plane has equation $(x-2)^2 + (y+3)^2 = 49$. What is its radius?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$7$"
+            },
+            {
+              "id": "b",
+              "text": "$14$"
+            },
+            {
+              "id": "c",
+              "text": "$49$"
+            },
+            {
+              "id": "d",
+              "text": "$\\sqrt{7}$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "satm-q8",
+          "type": "numeric",
+          "prompt": "What is the sum of the solutions of $x^2 - 5x + 6 = 0$?",
+          "answer": 5,
+          "points": 1,
+          "explanation": "The solutions are $2$ and $3$."
+        },
+        {
+          "id": "satm-q9",
+          "type": "choice",
+          "prompt": "A town has 2,000 residents and its population grows by 3% each year. Which expression gives the population after $t$ years?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$2000(1.03)^t$"
+            },
+            {
+              "id": "b",
+              "text": "$2000 + 0.03t$"
+            },
+            {
+              "id": "c",
+              "text": "$2000(0.03)^t$"
+            },
+            {
+              "id": "d",
+              "text": "$2000(1.3)^t$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "Growing by 3% means multiplying by $1.03$ each year."
+        },
+        {
+          "id": "satm-q10",
+          "type": "numeric",
+          "prompt": "A right triangle has legs of length $9$ and $12$. How long is the hypotenuse?",
+          "answer": 15.0,
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Module 2",
+      "minutes": 16,
+      "calculator": "graphing",
+      "instructions": "The second module is harder, as it would be after a strong first module.",
+      "reference": "Circle: $A = \\pi r^2$, $C = 2\\pi r$\n\nSphere: $V = \\tfrac43\\pi r^3$, $\\ S = 4\\pi r^2$\n\nRight triangle: $a^2 + b^2 = c^2$\n\nSpecial triangles: $30$-$60$-$90$ sides $x, x\\sqrt3, 2x$; $45$-$45$-$90$ sides $s, s, s\\sqrt2$\n\nA circle has $360°$, or $2\\pi$ radians.",
+      "questions": [
+        {
+          "id": "satm-q11",
+          "type": "numeric",
+          "prompt": "For what value of $k$ does the system $2x + 3y = 5$ and $4x + ky = 11$ have no solution?",
+          "answer": 6,
+          "points": 1,
+          "explanation": "No solution means parallel lines: $\\frac{4}{2} = \\frac{k}{3}$, so $k = 6$. Then the left sides are proportional but $11 \\neq 2 \\times 5$."
+        },
+        {
+          "id": "satm-q12",
+          "type": "numeric",
+          "prompt": "The graph of $f(x) = x^2 - 4x + c$ has its vertex at $(2, -1)$. What is $c$?",
+          "answer": 3,
+          "points": 1,
+          "explanation": "$f(2) = 4 - 8 + c = -1$, so $c = 3$."
+        },
+        {
+          "id": "satm-q13",
+          "type": "numeric",
+          "prompt": "In a right triangle, $\\sin x° = \\cos 40°$ and $0 < x < 90$. What is $x$?",
+          "answer": 50,
+          "points": 1,
+          "explanation": "$\\sin x° = \\cos(90 - x)°$, so $90 - x = 40$."
+        },
+        {
+          "id": "satm-q14",
+          "type": "numeric",
+          "prompt": "The equation $2x^2 + bx + 8 = 0$ has exactly one real solution, and $b > 0$. What is $b$?",
+          "answer": 8,
+          "points": 1,
+          "explanation": "One solution means the discriminant is zero: $b^2 - 64 = 0$."
+        },
+        {
+          "id": "satm-q15",
+          "type": "choice",
+          "prompt": "A sphere has volume $36\\pi$ cubic centimeters. What is its surface area?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$9\\pi$ cm²"
+            },
+            {
+              "id": "b",
+              "text": "$108\\pi$ cm²"
+            },
+            {
+              "id": "c",
+              "text": "$36\\pi$ cm²"
+            },
+            {
+              "id": "d",
+              "text": "$12\\pi$ cm²"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "$\\tfrac43\\pi r^3 = 36\\pi$ gives $r = 3$, and $4\\pi r^2 = 36\\pi$."
+        },
+        {
+          "id": "satm-q16",
+          "type": "numeric",
+          "prompt": "Using the survey table, a student who plays an instrument is picked at random. What is the probability that the student is in grade 11? Round to two decimal places.",
+          "answer": 0.44,
+          "tolerance": 0.005,
+          "points": 1,
+          "stimulus": "survey",
+          "explanation": "27 of the 61 instrument players are in grade 11: $27/61 \\approx 0.44$."
+        },
+        {
+          "id": "satm-q17",
+          "type": "numeric",
+          "prompt": "If $\\dfrac{x+2}{x-1} = 3$, what is $x$?",
+          "answer": 2.5,
+          "tolerance": 0.001,
+          "points": 1,
+          "explanation": "$x + 2 = 3x - 3$, so $x = 5/2$."
+        },
+        {
+          "id": "satm-q18",
+          "type": "numeric",
+          "prompt": "For $f(x) = a \\cdot b^x$ with $b > 0$, $f(0) = 5$ and $f(2) = 45$. What is $f(3)$?",
+          "answer": 135,
+          "points": 1,
+          "explanation": "$a = 5$ and $b^2 = 9$, so $b = 3$ and $f(3) = 5 \\cdot 27 = 135$."
+        },
+        {
+          "id": "satm-q19",
+          "type": "choice",
+          "prompt": "Each data set has a mean of 10. Which has the largest standard deviation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\{8, 9, 11, 12\\}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\{9, 10, 10, 11\\}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\{10, 10, 10, 10\\}$"
+            },
+            {
+              "id": "d",
+              "text": "$\\{2, 10, 10, 18\\}$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "Its values sit furthest from the mean on average."
+        },
+        {
+          "id": "satm-q20",
+          "type": "choice",
+          "prompt": "For $x \\neq -3$, which expression is equivalent to $\\dfrac{x^2 - 9}{x + 3}$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$x^2 - 3$"
+            },
+            {
+              "id": "b",
+              "text": "$x - 3$"
+            },
+            {
+              "id": "c",
+              "text": "$x + 3$"
+            },
+            {
+              "id": "d",
+              "text": "$x - 9$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Difference of squares: $x^2 - 9 = (x+3)(x-3)$."
+        }
+      ]
+    }
+  ]
+}

@@ -153,7 +153,7 @@ export function Library() {
         </select>
       </div>
 
-      <nav aria-label="Stage" className="-mx-4 mt-5 flex gap-2 overflow-x-auto px-4 pb-1">
+      <nav aria-label="Stage" className="mt-5 flex flex-wrap gap-2">
         {STAGES.map(([v, l]) => (
           <button key={v} type="button" aria-pressed={stage === v} onClick={() => { setStage(v); setCur(''); }} className={pill(stage === v)}>
             {l} <span className={`num text-xs ${stage === v ? 'opacity-80' : 'text-muted'}`}>{entries ? stageCount(v) : ''}</span>

@@ -75,7 +75,7 @@ def physics_c_mech():
     s = p.section("mcq", "Multiple choice and numeric", 35, "graphing")
     pos = 4 * tt**3 - 2 * tt
     acc = sp.diff(pos, tt, 2).subs(tt, 3)
-    s.num("A particle's position is $x(t) = 4t^3 - 2t$ (metres, seconds). Find its acceleration at $t = 3$ s.", int(acc), unit="m/s²", explanation="$a = x''(t) = 24t = 72$ m/s².")
+    s.num("A particle's position is $x(t) = 4t^3 - 2t$ (meters, seconds). Find its acceleration at $t = 3$ s.", int(acc), unit="m/s²", explanation="$a = x''(t) = 24t = 72$ m/s².")
     s.num("A force $F(x) = 3x^2$ N acts along the $x$-axis. How much work does it do moving an object from $x = 0$ to $x = 2$ m?", int(sp.integrate(3 * xx**2, (xx, 0, 2))), unit="J",
           explanation="$W = \\int_0^2 3x^2\\,dx = 8$ J.")
     s.mc("An object falls from rest with air resistance $F = -bv$. What is its terminal speed?", "$\\dfrac{mg}{b}$", ["$\\dfrac{b}{mg}$", "$\\sqrt{\\dfrac{mg}{b}}$", "$\\dfrac{mg}{2b}$"],
@@ -97,7 +97,7 @@ def physics_c_mech():
           explanation=f"$T = 2\\pi\\sqrt{{m/k}} = 2\\pi(0.1) \\approx {T:.3f}$ s.")
     k = sp.symbols("k", positive=True)
     xcm = sp.integrate(k * xx**2, (xx, 0, L)) / sp.integrate(k * xx, (xx, 0, L))
-    s.math("A rod of length $L$ lies along the $x$-axis from $0$ to $L$. Its linear density is $\\lambda = kx$. Find the position of its centre of mass in terms of $L$.",
+    s.math("A rod of length $L$ lies along the $x$-axis from $0$ to $L$. Its linear density is $\\lambda = kx$. Find the position of its center of mass in terms of $L$.",
            ["\\frac{2L}{3}", "\\frac{2}{3}L"], xcm, variables=("L",), explanation="$x_{cm} = \\frac{\\int_0^L kx^2\\,dx}{\\int_0^L kx\\,dx} = \\frac{L^3/3}{L^2/2} = \\frac{2L}{3}$.")
     s.num("A force $F(t) = 6t$ N acts on an object from $t = 0$ to $t = 2$ s. What impulse does it deliver?", int(sp.integrate(6 * tt, (tt, 0, 2))), unit="N·s",
           explanation="$J = \\int_0^2 6t\\,dt = 12$ N·s.")
@@ -148,7 +148,7 @@ def chemistry():
     dG = -92.0 - 298 * (-0.199)
     s.num("For a reaction, $\\Delta H = -92.0$ kJ/mol and $\\Delta S = -199$ J/(mol·K). Find $\\Delta G$ at 298 K. Give one decimal place.", round(dG, 1), tolerance=0.3, unit="kJ/mol",
           explanation=f"$\\Delta G = -92.0 - 298(-0.199) = {dG:.1f}$ kJ/mol.")
-    s.mc("For the same reaction ($\\Delta H < 0$, $\\Delta S < 0$), when is it thermodynamically favourable?", "Below about 462 K", ["Above about 462 K", "At all temperatures", "At no temperature"],
+    s.mc("For the same reaction ($\\Delta H < 0$, $\\Delta S < 0$), when is it thermodynamically favorable?", "Below about 462 K", ["Above about 462 K", "At all temperatures", "At no temperature"],
          "$\\Delta G < 0$ while $T < \\Delta H/\\Delta S = 92000/199 \\approx 462$ K.")
     s.mc("A reaction has rate law rate $= k[\\text{A}]^2$. If $[\\text{A}]$ is doubled, the rate", "increases by a factor of 4", ["doubles", "stays the same", "increases by a factor of 8"],
          "Second order in A: $2^2 = 4$.")
@@ -161,7 +161,7 @@ def chemistry():
     s.mc("What is the molecular shape of NH₃?", "Trigonal pyramidal", ["Trigonal planar", "Tetrahedral", "Bent"], "Three bonding pairs and one lone pair on N.")
     s.mc("For $\\text{N}_2 + 3\\text{H}_2 \\rightleftharpoons 2\\text{NH}_3$ (exothermic), what does raising the temperature do?",
          "Shifts the equilibrium left and decreases $K$", ["Shifts it right and increases $K$", "Shifts it left with no change in $K$", "Has no effect"],
-         "For an exothermic reaction, heat acts like a product; raising $T$ favours the reverse reaction and lowers $K$.")
+         "For an exothermic reaction, heat acts like a product; raising $T$ favors the reverse reaction and lowers $K$.")
     return p
 
 
