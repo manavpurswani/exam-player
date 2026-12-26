@@ -50,6 +50,10 @@ def assert_equivalent(tex: str, expected, variables=("x",)):
     """Fail the build unless the LaTeX answer equals the expected SymPy expression."""
     sympy, _ = _sympy()
     got = latex_value(tex, variables)
+    # Compare by name: an expected expression built with positive=True symbols
+    # must still match the plain symbols the LaTeX parser makes.
+    expected = sympy.sympify(expected)
+    expected = expected.xreplace({s: sympy.Symbol(s.name) for s in expected.free_symbols})
     if isinstance(got, sympy.Equality) or isinstance(expected, sympy.Equality):
         if not (isinstance(got, sympy.Equality) and isinstance(expected, sympy.Equality)):
             raise AssertionError(f"one side is an equation, the other isn't: {tex!r} vs {expected}")

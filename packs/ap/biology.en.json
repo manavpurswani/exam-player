@@ -1,0 +1,363 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.biology",
+  "title": "AP Biology: mixed practice",
+  "subject": "Biology",
+  "level": "AP Biology",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Chemistry of life, cells, energetics, signalling and the cell cycle, heredity, gene expression, evolution and ecology.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Biology Course and Exam Description",
+    "version": "effective fall 2025",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed. A few questions use the formulas in the Reference panel.",
+  "tags": [
+    "cells",
+    "genetics",
+    "evolution",
+    "ecology",
+    "hardy-weinberg",
+    "enzymes"
+  ],
+  "sections": [
+    {
+      "id": "mcq",
+      "title": "Multiple choice and numeric",
+      "minutes": 40,
+      "calculator": "scientific",
+      "reference": "**Hardy-Weinberg:** $p + q = 1$, $\\ p^2 + 2pq + q^2 = 1$\n\n**Chi-square:** $\\chi^2 = \\sum\\frac{(o-e)^2}{e}$, degrees of freedom = classes − 1\n\n**Water potential:** $\\Psi = \\Psi_P + \\Psi_S$, $\\ \\Psi_S = -iCRT$, $R = 0.0831$ L·bar/(mol·K)",
+      "questions": [
+        {
+          "id": "bio-q1",
+          "type": "choice",
+          "prompt": "A competitive inhibitor is added to an enzyme reaction. What happens to the maximum rate and to the substrate concentration needed for half that rate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Maximum rate rises; less substrate needed"
+            },
+            {
+              "id": "b",
+              "text": "Maximum rate falls; same substrate needed"
+            },
+            {
+              "id": "c",
+              "text": "Maximum rate unchanged; more substrate needed"
+            },
+            {
+              "id": "d",
+              "text": "Both fall"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "A competitive inhibitor competes for the active site; enough substrate outcompetes it, so $V_{max}$ is reachable but $K_m$ rises."
+        },
+        {
+          "id": "bio-q2",
+          "type": "choice",
+          "prompt": "What directly powers ATP synthase in mitochondria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A proton gradient across the inner membrane"
+            },
+            {
+              "id": "b",
+              "text": "Oxygen diffusing into the matrix"
+            },
+            {
+              "id": "c",
+              "text": "Electrons binding to ATP synthase"
+            },
+            {
+              "id": "d",
+              "text": "Glucose splitting in the matrix"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "Electron transport pumps H⁺ into the intermembrane space; H⁺ flowing back through ATP synthase drives ATP formation."
+        },
+        {
+          "id": "bio-q3",
+          "type": "choice",
+          "prompt": "In photosynthesis, where do the oxygen atoms in released O₂ come from?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Both water and carbon dioxide equally"
+            },
+            {
+              "id": "b",
+              "text": "Glucose"
+            },
+            {
+              "id": "c",
+              "text": "Carbon dioxide"
+            },
+            {
+              "id": "d",
+              "text": "Water"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "O₂ is released when water is split at photosystem II."
+        },
+        {
+          "id": "bio-q4",
+          "type": "numeric",
+          "prompt": "Two heterozygous parents ($Aa \\times Aa$) have offspring. What fraction is expected to be $aa$? Give a decimal.",
+          "answer": 0.25,
+          "tolerance": 0.001,
+          "points": 1
+        },
+        {
+          "id": "bio-q5",
+          "type": "numeric",
+          "prompt": "For $AaBb \\times AaBb$ with independent assortment and complete dominance, what fraction of offspring is expected to show both dominant traits? Give a decimal.",
+          "answer": 0.5625,
+          "tolerance": 0.001,
+          "points": 1,
+          "explanation": "$\\frac34 \\times \\frac34 = \\frac{9}{16} = 0.5625$."
+        },
+        {
+          "id": "bio-q6",
+          "type": "numeric",
+          "prompt": "In a population in Hardy-Weinberg equilibrium, 9% of individuals show the recessive phenotype. What fraction are heterozygous? Give a decimal.",
+          "answer": 0.42,
+          "tolerance": 0.002,
+          "points": 1,
+          "explanation": "$q^2 = 0.09$, so $q = 0.3$, $p = 0.7$ and $2pq = 0.42$."
+        },
+        {
+          "id": "bio-q7",
+          "type": "numeric",
+          "prompt": "A cross produces four phenotype classes. How many degrees of freedom does the chi-square test have?",
+          "answer": 3,
+          "points": 1
+        },
+        {
+          "id": "bio-q8",
+          "type": "choice",
+          "prompt": "When does crossing over occur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Anaphase II of meiosis"
+            },
+            {
+              "id": "b",
+              "text": "Interphase"
+            },
+            {
+              "id": "c",
+              "text": "Prophase I of meiosis"
+            },
+            {
+              "id": "d",
+              "text": "Prophase of mitosis"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Homologous chromosomes pair and exchange segments in prophase I."
+        },
+        {
+          "id": "bio-q9",
+          "type": "choice",
+          "prompt": "In *E. coli*, lactose is present and glucose is absent. What is the state of the *lac* operon?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Transcribed only if tryptophan is present"
+            },
+            {
+              "id": "b",
+              "text": "Transcribed at a high rate"
+            },
+            {
+              "id": "c",
+              "text": "Transcribed at a low rate"
+            },
+            {
+              "id": "d",
+              "text": "Not transcribed"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Lactose (as allolactose) removes the repressor, and low glucose raises cAMP so CAP boosts transcription."
+        },
+        {
+          "id": "bio-q10",
+          "type": "numeric",
+          "prompt": "Find the solute potential of a 0.10 M sucrose solution at 295 K. Give two decimal places.",
+          "answer": -2.45,
+          "tolerance": 0.02,
+          "unit": "bar",
+          "points": 1,
+          "explanation": "$\\Psi_S = -iCRT = -(1)(0.10)(0.0831)(295) \\approx -2.45$ bar (sucrose doesn't ionize, so $i = 1$)."
+        },
+        {
+          "id": "bio-q11",
+          "type": "numeric",
+          "prompt": "Producers in a food chain store 10 000 kcal. Assuming 10% is passed on at each step, how much reaches the tertiary consumers?",
+          "answer": 10,
+          "unit": "kcal",
+          "points": 1,
+          "explanation": "Primary 1000, secondary 100, tertiary 10 kcal."
+        },
+        {
+          "id": "bio-q12",
+          "type": "choice",
+          "prompt": "The forelimbs of a bat, a whale and a human share the same bone layout. These are",
+          "options": [
+            {
+              "id": "a",
+              "text": "vestigial structures with no function"
+            },
+            {
+              "id": "b",
+              "text": "the result of acquired characteristics"
+            },
+            {
+              "id": "c",
+              "text": "analogous structures, evidence of convergent evolution"
+            },
+            {
+              "id": "d",
+              "text": "homologous structures, evidence of common ancestry"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "Same underlying structure with different functions points to inheritance from a common ancestor."
+        },
+        {
+          "id": "bio-q13",
+          "type": "choice",
+          "prompt": "Which molecule often acts as a second messenger in signal transduction?",
+          "options": [
+            {
+              "id": "a",
+              "text": "tRNA"
+            },
+            {
+              "id": "b",
+              "text": "cAMP"
+            },
+            {
+              "id": "c",
+              "text": "Glycogen"
+            },
+            {
+              "id": "d",
+              "text": "DNA polymerase"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "frq",
+      "title": "Free response",
+      "minutes": 15,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "bio-q14",
+          "type": "long",
+          "prompt": "A student thinks a plant fertilizer increases the growth of bean seedlings.\n\n**(a)** State a null hypothesis for an experiment testing this.\n\n**(b)** Identify the independent and dependent variables, and two variables that should be held constant.\n\n**(c)** Describe the control group.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "(a) Null hypothesis",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or a prediction of an effect."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Vague (e.g. 'fertilizer does nothing')."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "The fertilizer has no effect on seedling growth (for example, mean height after 3 weeks is the same with and without it)."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "(b) Variables",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Wrong or missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "IV and DV right but constants weak or only one."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "IV: fertilizer (presence or amount). DV: growth (height or dry mass). Two constants, e.g. light, water, soil, temperature, seed variety."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "(c) Control",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Mentions a control without detail."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Seedlings treated identically but given no fertilizer (or plain water instead)."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**(a)** Fertilizer has no effect on the growth of bean seedlings.\n\n**(b)** Independent: whether fertilizer is added (or its concentration). Dependent: growth, measured as height or dry mass after a fixed time. Held constant: light, volume of water, soil type, temperature, seed variety, pot size.\n\n**(c)** A group of seedlings grown in the same conditions but watered without fertilizer.",
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.physics-c-mechanics",
+  "title": "AP Physics C: Mechanics",
+  "subject": "Physics",
+  "level": "AP Physics C: Mechanics (calculus-based)",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Calculus-based kinematics, work and energy, momentum and impulse, rotation, oscillations and gravitation.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Physics C: Mechanics Course and Exam Description",
+    "version": "2024-25 redesign, with May 2027 exam updates",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-physics-c-mechanics-course-and-exam-description.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Use $g = 9.8$ m/s². A calculator is allowed. Equation answers use the variables named in the question.",
+  "tags": [
+    "calculus",
+    "mechanics",
+    "rotation",
+    "gravitation",
+    "oscillations"
+  ],
+  "sections": [
+    {
+      "id": "mcq",
+      "title": "Multiple choice and numeric",
+      "minutes": 35,
+      "calculator": "graphing",
+      "questions": [
+        {
+          "id": "pcm-q1",
+          "type": "numeric",
+          "prompt": "A particle's position is $x(t) = 4t^3 - 2t$ (metres, seconds). Find its acceleration at $t = 3$ s.",
+          "answer": 72,
+          "unit": "m/s²",
+          "points": 1,
+          "explanation": "$a = x''(t) = 24t = 72$ m/s²."
+        },
+        {
+          "id": "pcm-q2",
+          "type": "numeric",
+          "prompt": "A force $F(x) = 3x^2$ N acts along the $x$-axis. How much work does it do moving an object from $x = 0$ to $x = 2$ m?",
+          "answer": 8,
+          "unit": "J",
+          "points": 1,
+          "explanation": "$W = \\int_0^2 3x^2\\,dx = 8$ J."
+        },
+        {
+          "id": "pcm-q3",
+          "type": "choice",
+          "prompt": "An object falls from rest with air resistance $F = -bv$. What is its terminal speed?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\dfrac{mg}{b}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\dfrac{b}{mg}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\dfrac{mg}{2b}$"
+            },
+            {
+              "id": "d",
+              "text": "$\\sqrt{\\dfrac{mg}{b}}$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "At terminal speed the net force is zero: $mg = bv$."
+        },
+        {
+          "id": "pcm-q4",
+          "type": "choice",
+          "prompt": "What is the moment of inertia of a thin uniform rod of mass $M$ and length $L$ about an axis through one end, perpendicular to the rod?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\tfrac1{12}ML^2$"
+            },
+            {
+              "id": "b",
+              "text": "$ML^2$"
+            },
+            {
+              "id": "c",
+              "text": "$\\tfrac12ML^2$"
+            },
+            {
+              "id": "d",
+              "text": "$\\tfrac13ML^2$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "$\\int_0^L \\frac{M}{L}x^2\\,dx = \\frac13ML^2$."
+        },
+        {
+          "id": "pcm-q5",
+          "type": "numeric",
+          "prompt": "A uniform 2.0 kg rod, 1.2 m long, is pivoted at one end and released from rest in a horizontal position. Find its angular acceleration at the moment of release.",
+          "answer": 12.25,
+          "tolerance": 0.05,
+          "unit": "rad/s²",
+          "points": 1,
+          "explanation": "$\\tau = mg\\frac{L}{2}$, $I = \\frac13mL^2$, so $\\alpha = \\frac{3g}{2L} \\approx 12.25$ rad/s²."
+        },
+        {
+          "id": "pcm-q6",
+          "type": "numeric",
+          "prompt": "A spinning skater pulls in her arms, reducing her moment of inertia from 4.0 to 1.6 kg·m². She was spinning at 2.0 rad/s. Find her new angular speed.",
+          "answer": 5.0,
+          "tolerance": 0.02,
+          "unit": "rad/s",
+          "points": 1,
+          "explanation": "Angular momentum is conserved: $4.0 \\times 2.0 = 1.6\\,\\omega$, so $\\omega = 5.0$ rad/s."
+        },
+        {
+          "id": "pcm-q7",
+          "type": "choice",
+          "prompt": "A satellite's circular orbit radius is made 4 times larger. By what factor does its period change?",
+          "options": [
+            {
+              "id": "a",
+              "text": "4"
+            },
+            {
+              "id": "b",
+              "text": "8"
+            },
+            {
+              "id": "c",
+              "text": "2"
+            },
+            {
+              "id": "d",
+              "text": "16"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Kepler's third law: $T^2 \\propto r^3$, so $T \\propto r^{3/2} = 4^{3/2} = 8$."
+        },
+        {
+          "id": "pcm-q8",
+          "type": "choice",
+          "prompt": "Which is the escape speed from the surface of a planet of mass $M$ and radius $R$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\dfrac{2GM}{R}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\sqrt{\\dfrac{GM}{R}}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\sqrt{\\dfrac{GM}{2R}}$"
+            },
+            {
+              "id": "d",
+              "text": "$\\sqrt{\\dfrac{2GM}{R}}$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "Set $\\tfrac12mv^2 - \\frac{GMm}{R} = 0$."
+        },
+        {
+          "id": "pcm-q9",
+          "type": "numeric",
+          "prompt": "A 0.50 kg mass on a spring with $k = 50$ N/m oscillates. Find the period. Round to three decimal places.",
+          "answer": 0.628,
+          "tolerance": 0.002,
+          "unit": "s",
+          "points": 1,
+          "explanation": "$T = 2\\pi\\sqrt{m/k} = 2\\pi(0.1) \\approx 0.628$ s."
+        },
+        {
+          "id": "pcm-q10",
+          "type": "math",
+          "prompt": "A rod of length $L$ lies along the $x$-axis from $0$ to $L$. Its linear density is $\\lambda = kx$. Find the position of its centre of mass in terms of $L$.",
+          "accept": [
+            "\\frac{2L}{3}",
+            "\\frac{2}{3}L"
+          ],
+          "variables": [
+            "L"
+          ],
+          "points": 1,
+          "explanation": "$x_{cm} = \\frac{\\int_0^L kx^2\\,dx}{\\int_0^L kx\\,dx} = \\frac{L^3/3}{L^2/2} = \\frac{2L}{3}$."
+        },
+        {
+          "id": "pcm-q11",
+          "type": "numeric",
+          "prompt": "A force $F(t) = 6t$ N acts on an object from $t = 0$ to $t = 2$ s. What impulse does it deliver?",
+          "answer": 12,
+          "unit": "N·s",
+          "points": 1,
+          "explanation": "$J = \\int_0^2 6t\\,dt = 12$ N·s."
+        }
+      ]
+    },
+    {
+      "id": "frq",
+      "title": "Free response",
+      "minutes": 15,
+      "calculator": "graphing",
+      "questions": [
+        {
+          "id": "pcm-q12",
+          "type": "long",
+          "prompt": "A boat of mass $m$ coasts with its engine off. Water exerts a resistive force $F = -bv$. At $t = 0$ its speed is $v_0$.\n\n**(a)** Write the differential equation for $v(t)$.\n\n**(b)** Solve it to find $v(t)$.\n\n**(c)** Find the total distance the boat travels before it stops.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "(a) Equation",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or wrong sign."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Correct idea, missing mass or sign slip."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$m\\frac{dv}{dt} = -bv$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "(b) Solution",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No valid method."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Separates variables but errors in integrating or the constant."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$v(t) = v_0e^{-bt/m}$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "(c) Distance",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Sets up $\\int_0^\\infty v\\,dt$ but doesn't finish."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$\\int_0^\\infty v_0e^{-bt/m}dt = \\frac{mv_0}{b}$."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**(a)** Newton's second law: $m\\dfrac{dv}{dt} = -bv$.\n\n**(b)** $\\dfrac{dv}{v} = -\\dfrac{b}{m}dt$, so $\\ln v = -\\dfrac{b}{m}t + C$; with $v(0) = v_0$, $v(t) = v_0e^{-bt/m}$.\n\n**(c)** $x = \\int_0^\\infty v_0e^{-bt/m}\\,dt = \\dfrac{mv_0}{b}$. The speed never quite reaches zero, but the distance is finite.",
+          "math": true,
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

@@ -8,3 +8,4 @@ dev-dist/
 public/library/
 .playwright-mcp/
 public/mathlive-fonts/
+__pycache__/

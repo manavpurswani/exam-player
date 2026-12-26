@@ -1,0 +1,290 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.physics-1",
+  "title": "AP Physics 1: mechanics and fluids",
+  "subject": "Physics",
+  "level": "AP Physics 1 (algebra-based)",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Kinematics, forces, energy, momentum, rotation, oscillations and fluids (fluids joined the course in the 2024-25 redesign).",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Physics 1: Algebra-Based Course and Exam Description",
+    "version": "2024-25 redesign, with May 2027 exam updates",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-physics-1-course-and-exam-description.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Use $g = 9.8$ m/s². A calculator is allowed throughout, as on the exam. Round to three significant figures unless asked otherwise.",
+  "tags": [
+    "kinematics",
+    "forces",
+    "energy",
+    "momentum",
+    "rotation",
+    "fluids"
+  ],
+  "sections": [
+    {
+      "id": "mcq",
+      "title": "Multiple choice and numeric",
+      "minutes": 40,
+      "calculator": "scientific",
+      "reference": "$g = 9.8$ m/s²\n\n$v = v_0 + at$, $\\quad x = x_0 + v_0t + \\tfrac12at^2$\n\n$F_{net} = ma$, $\\quad f_k = \\mu_k N$, $\\quad a_c = v^2/r$\n\n$K = \\tfrac12mv^2$, $\\quad U_s = \\tfrac12kx^2$, $\\quad p = mv$\n\n$\\tau = rF\\sin\\theta$, $\\quad T_p = 2\\pi\\sqrt{L/g}$\n\n$\\rho = m/V$, $\\quad F_b = \\rho V g$, $\\quad A_1v_1 = A_2v_2$",
+      "questions": [
+        {
+          "id": "p1-q1",
+          "type": "numeric",
+          "prompt": "A car speeds up uniformly from rest to 24 m/s in 6.0 s. How far does it travel in that time?",
+          "answer": 72,
+          "tolerance": 0.5,
+          "unit": "m",
+          "points": 1,
+          "explanation": "Average velocity is 12 m/s for 6.0 s: $12 \\times 6 = 72$ m."
+        },
+        {
+          "id": "p1-q2",
+          "type": "numeric",
+          "prompt": "A ball is thrown horizontally at 12 m/s from the top of a 20 m cliff. How far from the base does it land?",
+          "answer": 24.2,
+          "tolerance": 0.2,
+          "unit": "m",
+          "points": 1,
+          "explanation": "Fall time $t = \\sqrt{2h/g} = 2.020$ s, so the horizontal distance is $12t \\approx 24.2$ m."
+        },
+        {
+          "id": "p1-q3",
+          "type": "numeric",
+          "prompt": "A 5.0 kg block is pulled across a level floor by a 30 N horizontal force. The coefficient of kinetic friction is 0.20. Find its acceleration.",
+          "answer": 4.04,
+          "tolerance": 0.03,
+          "unit": "m/s²",
+          "points": 1,
+          "explanation": "Friction $= 0.20 \\times 5.0 \\times 9.8 = 9.8$ N, so $a = (30 - 9.8)/5.0 \\approx 4.04$ m/s²."
+        },
+        {
+          "id": "p1-q4",
+          "type": "choice",
+          "prompt": "A person stands on a scale in an elevator that is moving **upward at constant speed**. How does the scale reading compare with their weight?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Less than their weight"
+            },
+            {
+              "id": "b",
+              "text": "Zero"
+            },
+            {
+              "id": "c",
+              "text": "Equal to their weight"
+            },
+            {
+              "id": "d",
+              "text": "Greater than their weight"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Constant velocity means zero acceleration, so the net force is zero and the normal force equals the weight."
+        },
+        {
+          "id": "p1-q5",
+          "type": "numeric",
+          "prompt": "A 2.0 kg cart moving at 3.0 m/s hits a 1.0 kg cart at rest and they stick together. How much kinetic energy is lost?",
+          "answer": 3.0,
+          "tolerance": 0.05,
+          "unit": "J",
+          "points": 1,
+          "explanation": "Momentum: $6 = 3v$, so $v = 2.0$ m/s. $K$ goes from $9.0$ J to $6.0$ J: $3.0$ J is lost."
+        },
+        {
+          "id": "p1-q6",
+          "type": "numeric",
+          "prompt": "A spring with $k = 200$ N/m is compressed 0.10 m and launches a 0.050 kg ball on a frictionless level surface. Find the ball's speed.",
+          "answer": 6.32,
+          "tolerance": 0.03,
+          "unit": "m/s",
+          "points": 1,
+          "explanation": "$\\tfrac12kx^2 = \\tfrac12mv^2$ gives $v = \\sqrt{kx^2/m} = \\sqrt{40} \\approx 6.32$ m/s."
+        },
+        {
+          "id": "p1-q7",
+          "type": "numeric",
+          "prompt": "A 1200 kg car rounds a flat curve of radius 50 m at 15 m/s. What friction force must the road provide?",
+          "answer": 5400.0,
+          "tolerance": 10,
+          "unit": "N",
+          "points": 1,
+          "explanation": "$F = mv^2/r = 1200 \\times 225 / 50 = 5400$ N."
+        },
+        {
+          "id": "p1-q8",
+          "type": "numeric",
+          "prompt": "A light rod balances on a pivot. A 2.0 kg mass hangs 0.30 m to the left of the pivot. How far to the right must a 3.0 kg mass hang to balance it?",
+          "answer": 0.2,
+          "tolerance": 0.005,
+          "unit": "m",
+          "points": 1,
+          "explanation": "Torques balance: $2.0 \\times 0.30 = 3.0 \\times d$, so $d = 0.20$ m."
+        },
+        {
+          "id": "p1-q9",
+          "type": "choice",
+          "prompt": "A solid disk and a hoop of equal mass and radius are released together from rest at the top of the same ramp and roll without slipping. Which reaches the bottom first?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The hoop"
+            },
+            {
+              "id": "b",
+              "text": "The disk"
+            },
+            {
+              "id": "c",
+              "text": "It depends on their mass"
+            },
+            {
+              "id": "d",
+              "text": "They arrive together"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "The disk has the smaller rotational inertia ($\\tfrac12MR^2$ against $MR^2$), so less of its energy goes into spinning and it moves faster."
+        },
+        {
+          "id": "p1-q10",
+          "type": "choice",
+          "prompt": "A simple pendulum's length is made four times longer. What happens to its period?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It doubles"
+            },
+            {
+              "id": "b",
+              "text": "It stays the same"
+            },
+            {
+              "id": "c",
+              "text": "It halves"
+            },
+            {
+              "id": "d",
+              "text": "It quadruples"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "$T = 2\\pi\\sqrt{L/g}$, so $T$ scales with $\\sqrt{L}$: $\\sqrt4 = 2$."
+        },
+        {
+          "id": "p1-q11",
+          "type": "numeric",
+          "prompt": "A wooden block floats in fresh water ($\\rho = 1000$ kg/m³) with 60% of its volume under the surface. What is the block's density?",
+          "answer": 600,
+          "tolerance": 1,
+          "unit": "kg/m³",
+          "points": 1,
+          "explanation": "Floating: weight = buoyant force, so $\\rho_{block}V = \\rho_{water}(0.60V)$."
+        },
+        {
+          "id": "p1-q12",
+          "type": "numeric",
+          "prompt": "Water flows at 2.0 m/s through a pipe with cross-section 4.0 cm². The pipe narrows to 1.0 cm². What is the speed in the narrow part?",
+          "answer": 8.0,
+          "tolerance": 0.05,
+          "unit": "m/s",
+          "points": 1,
+          "explanation": "Continuity: $A_1v_1 = A_2v_2$, so $v_2 = 4.0 \\times 2.0 / 1.0 = 8.0$ m/s."
+        }
+      ]
+    },
+    {
+      "id": "frq",
+      "title": "Free response: experimental design",
+      "minutes": 15,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "p1-q13",
+          "type": "long",
+          "prompt": "You have a wooden block, a long board that can be set level, a spring scale, a set of masses that can be stacked on the block, and a balance.\n\n**(a)** Describe an experiment to find the coefficient of kinetic friction between the block and the board. Say what you measure and how.\n\n**(b)** Explain how you would use a graph of your data to find the coefficient.\n\n**(c)** Name one source of error and its effect on your result.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "(a) Procedure",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No usable method."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Measures a force but doesn't keep the speed constant or vary the normal force."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Pulls the block at constant speed with the spring scale, reads the force, repeats with added masses, and measures each total mass on the balance."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "(b) Analysis",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No graph or wrong axes."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Plots force against mass without explaining the slope."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Plots friction force against normal force $mg$; the slope of the best-fit line is $\\mu_k$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "(c) Error",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or irrelevant."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Names a source but not its effect."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Names a real source and its direction, e.g. speeding up during the pull makes the reading exceed friction, so $\\mu_k$ comes out too high."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**(a)** Set the board level. Weigh the block with the balance. Pull it with the spring scale held horizontal so it slides at a steady speed, and read the force. Add masses in steps, weighing each time, and repeat several pulls per load.\n\n**(b)** At constant speed the pull equals kinetic friction. Plot friction force (y) against normal force $N = mg$ (x). The points should lie on a line through the origin; its slope is $\\mu_k$.\n\n**(c)** If the block speeds up during a pull, the scale reads more than the friction force, so the calculated $\\mu_k$ comes out too high. Any well-argued source and its effect earns the marks.",
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

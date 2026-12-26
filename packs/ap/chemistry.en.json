@@ -1,0 +1,320 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.chemistry",
+  "title": "AP Chemistry: mixed practice",
+  "subject": "Chemistry",
+  "level": "AP Chemistry",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Stoichiometry, gases, bonding and intermolecular forces, kinetics, equilibrium, acids and bases, thermodynamics and electrochemistry.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Chemistry Course and Exam Description",
+    "version": "effective fall 2024",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-chemistry-course-and-exam-description.pdf",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A scientific calculator and a short data sheet are available. Use molar masses H = 1.008, C = 12.01, O = 16.00 g/mol.",
+  "tags": [
+    "stoichiometry",
+    "gases",
+    "equilibrium",
+    "acids and bases",
+    "kinetics",
+    "thermodynamics",
+    "electrochemistry"
+  ],
+  "sections": [
+    {
+      "id": "mcq",
+      "title": "Multiple choice and numeric",
+      "minutes": 40,
+      "calculator": "scientific",
+      "reference": "$R = 0.08206$ L·atm/(mol·K) $= 8.314$ J/(mol·K)\n\n$PV = nRT$, $\\quad \\Delta G = \\Delta H - T\\Delta S$\n\n$\\text{pH} = -\\log[\\text{H}^+]$, $\\quad t_{1/2} = \\dfrac{0.693}{k}$ (first order)\n\n$E^\\circ_{cell} = E^\\circ_{cathode} - E^\\circ_{anode}$\n\n| Half-reaction | $E^\\circ$ (V) |\n|---|---|\n| $\\text{Cu}^{2+} + 2e^- \\to \\text{Cu}$ | $+0.34$ |\n| $\\text{Zn}^{2+} + 2e^- \\to \\text{Zn}$ | $-0.76$ |",
+      "questions": [
+        {
+          "id": "ch-q1",
+          "type": "numeric",
+          "prompt": "How many moles of water are in 9.00 g of water? Give three significant figures.",
+          "answer": 0.5,
+          "tolerance": 0.002,
+          "unit": "mol",
+          "points": 1,
+          "explanation": "$M = 18.02$ g/mol, so $9.00 / 18.02 = 0.500$ mol."
+        },
+        {
+          "id": "ch-q2",
+          "type": "numeric",
+          "prompt": "4.0 g of H₂ reacts with 16.0 g of O₂: $2\\text{H}_2 + \\text{O}_2 \\to 2\\text{H}_2\\text{O}$. What mass of water can form?",
+          "answer": 18.0,
+          "tolerance": 0.2,
+          "unit": "g",
+          "points": 1,
+          "explanation": "H₂: 1.98 mol; O₂: 0.500 mol, which needs only 1.00 mol H₂. O₂ limits, giving 1.00 mol water $= 18.0$ g."
+        },
+        {
+          "id": "ch-q3",
+          "type": "numeric",
+          "prompt": "2.00 mol of an ideal gas is held at 300 K in a 10.0 L container. Find its pressure.",
+          "answer": 4.92,
+          "tolerance": 0.02,
+          "unit": "atm",
+          "points": 1,
+          "explanation": "$P = nRT/V = 4.92$ atm."
+        },
+        {
+          "id": "ch-q4",
+          "type": "numeric",
+          "prompt": "What is the pH of 0.010 M HCl?",
+          "answer": 2.0,
+          "tolerance": 0.01,
+          "points": 1,
+          "explanation": "A strong acid ionizes completely: $[\\text{H}^+] = 10^{-2}$."
+        },
+        {
+          "id": "ch-q5",
+          "type": "numeric",
+          "prompt": "Find the pH of 0.10 M acetic acid ($K_a = 1.8\\times10^{-5}$). Give two decimal places.",
+          "answer": 2.87,
+          "tolerance": 0.02,
+          "points": 1,
+          "explanation": "$[\\text{H}^+] \\approx \\sqrt{K_a C} = 1.34e-03$ M, pH $\\approx 2.87$."
+        },
+        {
+          "id": "ch-q6",
+          "type": "choice",
+          "prompt": "A buffer contains equal concentrations of acetic acid and sodium acetate ($pK_a = 4.74$). What is its pH?",
+          "options": [
+            {
+              "id": "a",
+              "text": "4.74"
+            },
+            {
+              "id": "b",
+              "text": "9.26"
+            },
+            {
+              "id": "c",
+              "text": "2.37"
+            },
+            {
+              "id": "d",
+              "text": "7.00"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "Henderson-Hasselbalch: $\\text{pH} = pK_a + \\log\\frac{[A^-]}{[HA]} = pK_a + \\log 1$."
+        },
+        {
+          "id": "ch-q7",
+          "type": "numeric",
+          "prompt": "For a reaction, $\\Delta H = -92.0$ kJ/mol and $\\Delta S = -199$ J/(mol·K). Find $\\Delta G$ at 298 K. Give one decimal place.",
+          "answer": -32.7,
+          "tolerance": 0.3,
+          "unit": "kJ/mol",
+          "points": 1,
+          "explanation": "$\\Delta G = -92.0 - 298(-0.199) = -32.7$ kJ/mol."
+        },
+        {
+          "id": "ch-q8",
+          "type": "choice",
+          "prompt": "For the same reaction ($\\Delta H < 0$, $\\Delta S < 0$), when is it thermodynamically favourable?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Above about 462 K"
+            },
+            {
+              "id": "b",
+              "text": "At no temperature"
+            },
+            {
+              "id": "c",
+              "text": "At all temperatures"
+            },
+            {
+              "id": "d",
+              "text": "Below about 462 K"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "$\\Delta G < 0$ while $T < \\Delta H/\\Delta S = 92000/199 \\approx 462$ K."
+        },
+        {
+          "id": "ch-q9",
+          "type": "choice",
+          "prompt": "A reaction has rate law rate $= k[\\text{A}]^2$. If $[\\text{A}]$ is doubled, the rate",
+          "options": [
+            {
+              "id": "a",
+              "text": "increases by a factor of 8"
+            },
+            {
+              "id": "b",
+              "text": "increases by a factor of 4"
+            },
+            {
+              "id": "c",
+              "text": "stays the same"
+            },
+            {
+              "id": "d",
+              "text": "doubles"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Second order in A: $2^2 = 4$."
+        },
+        {
+          "id": "ch-q10",
+          "type": "numeric",
+          "prompt": "A first-order reaction has $k = 0.0231$ min⁻¹. What is its half-life?",
+          "answer": 30.0,
+          "tolerance": 0.2,
+          "unit": "min",
+          "points": 1,
+          "explanation": "$t_{1/2} = \\ln 2 / k \\approx 30.0$ min."
+        },
+        {
+          "id": "ch-q11",
+          "type": "numeric",
+          "prompt": "Using the table, find $E^\\circ_{cell}$ for a galvanic cell built from zinc and copper.",
+          "answer": 1.1,
+          "tolerance": 0.005,
+          "unit": "V",
+          "points": 1,
+          "explanation": "Copper is reduced (cathode), zinc oxidized (anode): $0.34 - (-0.76) = 1.10$ V."
+        },
+        {
+          "id": "ch-q12",
+          "type": "choice",
+          "prompt": "Which atom has the largest first ionization energy?",
+          "options": [
+            {
+              "id": "a",
+              "text": "N"
+            },
+            {
+              "id": "b",
+              "text": "O"
+            },
+            {
+              "id": "c",
+              "text": "F"
+            },
+            {
+              "id": "d",
+              "text": "C"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Ionization energy rises across period 2; fluorine has the greatest effective nuclear charge of these."
+        },
+        {
+          "id": "ch-q13",
+          "type": "choice",
+          "prompt": "Which substance has the highest boiling point?",
+          "options": [
+            {
+              "id": "a",
+              "text": "CH₄"
+            },
+            {
+              "id": "b",
+              "text": "H₂O"
+            },
+            {
+              "id": "c",
+              "text": "HF"
+            },
+            {
+              "id": "d",
+              "text": "NH₃"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Water forms two hydrogen bonds per molecule on average, more than HF or NH₃; CH₄ has only dispersion forces."
+        },
+        {
+          "id": "ch-q14",
+          "type": "choice",
+          "prompt": "What is the molecular shape of NH₃?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bent"
+            },
+            {
+              "id": "b",
+              "text": "Trigonal pyramidal"
+            },
+            {
+              "id": "c",
+              "text": "Trigonal planar"
+            },
+            {
+              "id": "d",
+              "text": "Tetrahedral"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Three bonding pairs and one lone pair on N."
+        },
+        {
+          "id": "ch-q15",
+          "type": "choice",
+          "prompt": "For $\\text{N}_2 + 3\\text{H}_2 \\rightleftharpoons 2\\text{NH}_3$ (exothermic), what does raising the temperature do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Has no effect"
+            },
+            {
+              "id": "b",
+              "text": "Shifts the equilibrium left and decreases $K$"
+            },
+            {
+              "id": "c",
+              "text": "Shifts it right and increases $K$"
+            },
+            {
+              "id": "d",
+              "text": "Shifts it left with no change in $K$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "For an exothermic reaction, heat acts like a product; raising $T$ favours the reverse reaction and lowers $K$."
+        }
+      ]
+    }
+  ]
+}
