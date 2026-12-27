@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { downloadJson } from '../lib/files';
 import { eraseEverything, exportEverything } from '../store/db';
+import { eraseLocal, exportLocal } from '../store/local';
+import { resetPrefs } from '../lib/prefs';
 import { Button, Card, Page } from '../ui/kit';
 
 const prose = 'space-y-4 text-[15px] leading-relaxed [&_h2]:mt-8 [&_h2]:font-display [&_h2]:text-xl [&_h2]:font-semibold [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1';
@@ -15,7 +17,7 @@ export function Privacy() {
         <h2>What is stored, and where</h2>
         <ul>
           <li>Your exams, answers, timings, highlights and flags are stored in this browser's IndexedDB, on this device only.</li>
-          <li>Your name (as typed on the start screen), a teacher's name on the Teach page, and your display settings (text size, colours, typeface, spacing, line focus, read aloud, motion) are kept in this browser's local storage.</li>
+          <li>Your name (as typed on the start screen), a teacher's name on the Teach page, your last sitting choices (timed or practice, extra time, breaks) and your display settings (text size, colours, typeface, spacing, line focus, read aloud, motion) are kept in this browser's local storage.</li>
           <li>Packs you import or write, and results a teacher imports, are stored the same way.</li>
         </ul>
         <h2>What leaves your device</h2>
@@ -73,23 +75,20 @@ export function YourData() {
       <div className="mt-8 grid gap-4 md:grid-cols-2">
         <Card className="p-6">
           <p className="font-semibold">Download everything</p>
-          <p className="mt-1 text-sm text-muted">Exams, answers, timings, packs, assignments and imported results, as one JSON file.</p>
-          <Button className="mt-4" onClick={async () => downloadJson(`exam-player-data-${new Date().toISOString().slice(0, 10)}.json`, await exportEverything())}>Download</Button>
+          <p className="mt-1 text-sm text-muted">Exams, answers, timings, packs, assignments, imported results and your saved names and settings, as one JSON file.</p>
+          <Button className="mt-4" onClick={async () => downloadJson(`exam-player-data-${new Date().toISOString().slice(0, 10)}.json`, { ...(await exportEverything()), onThisDevice: exportLocal() })}>Download</Button>
         </Card>
         <Card className="p-6">
           <p className="font-semibold">Erase everything</p>
-          <p className="mt-1 text-sm text-muted">Removes every exam, pack, assignment and result from this browser. This can't be undone.</p>
+          <p className="mt-1 text-sm text-muted">Removes every exam, pack, assignment and result from this browser, plus saved names and settings. This can't be undone.</p>
           <Button
             variant="danger"
             className="mt-4"
             onClick={async () => {
               if (!confirm('Erase all Exam Player data in this browser? This cannot be undone.')) return;
               await eraseEverything();
-              try {
-                localStorage.removeItem('ep-name');
-              } catch {
-                /* ignore */
-              }
+              resetPrefs();
+              eraseLocal();
               setDone(true);
             }}
           >
