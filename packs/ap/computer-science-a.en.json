@@ -1,0 +1,450 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.csa",
+  "title": "AP Computer Science A: Java",
+  "subject": "Computer science",
+  "level": "AP Computer Science A",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Objects and methods, selection and iteration, class creation and data collections (arrays, ArrayList, 2D arrays), with a free-response method to write.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Computer Science A Course and Exam Description",
+    "version": "revised course effective fall 2025 (four units)",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-course-and-exam-description.pdf",
+    "checked": "2026-12-27"
+  },
+  "instructions": "Java code. Assume needed imports are present. The real exam has 42 multiple-choice questions in 90 minutes and 4 free-response questions in 90 minutes; this set is shorter.",
+  "tags": [
+    "java",
+    "loops",
+    "arrays",
+    "ArrayList",
+    "2D arrays",
+    "classes"
+  ],
+  "sections": [
+    {
+      "id": "mc",
+      "title": "Multiple choice",
+      "minutes": 25,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "csa-q1",
+          "type": "choice",
+          "prompt": "What is printed when this code runs?\n\n```java\nint x = 7;\nint y = 2;\nSystem.out.println(x / y + x % y);\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "4"
+            },
+            {
+              "id": "b",
+              "text": "4.5"
+            },
+            {
+              "id": "c",
+              "text": "5"
+            },
+            {
+              "id": "d",
+              "text": "3"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "Integer division gives 3 and the remainder is 1."
+        },
+        {
+          "id": "csa-q2",
+          "type": "choice",
+          "prompt": "What is printed when this code runs?\n\n```java\nString s = \"computer\";\nSystem.out.println(s.substring(3, 6));\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "pute"
+            },
+            {
+              "id": "b",
+              "text": "mpu"
+            },
+            {
+              "id": "c",
+              "text": "put"
+            },
+            {
+              "id": "d",
+              "text": "omp"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Characters at indices 3, 4 and 5."
+        },
+        {
+          "id": "csa-q3",
+          "type": "choice",
+          "prompt": "What is printed when this code runs?\n\n```java\nint total = 0;\nfor (int i = 1; i <= 10; i += 3) {\n    total += i;\n}\nSystem.out.println(total);\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "22"
+            },
+            {
+              "id": "b",
+              "text": "35"
+            },
+            {
+              "id": "c",
+              "text": "12"
+            },
+            {
+              "id": "d",
+              "text": "15"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "$i$ takes 1, 4, 7, 10."
+        },
+        {
+          "id": "csa-q4",
+          "type": "choice",
+          "prompt": "`countEven` returns how many values in its array argument are even. What is printed?\n\n```java\nint[] a = {4, 7, 2, 9, 6};\nSystem.out.println(countEven(a));\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "5"
+            },
+            {
+              "id": "b",
+              "text": "3"
+            },
+            {
+              "id": "c",
+              "text": "2"
+            },
+            {
+              "id": "d",
+              "text": "4"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "4, 2 and 6 are even."
+        },
+        {
+          "id": "csa-q5",
+          "type": "choice",
+          "prompt": "Consider\n\n```java\npublic static int mystery(int n) {\n    if (n <= 1) return 1;\n    return n + mystery(n - 2);\n}\n```\n\nWhat does `mystery(7)` return?\n\n```java\nSystem.out.println(mystery(7));\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "7"
+            },
+            {
+              "id": "b",
+              "text": "16"
+            },
+            {
+              "id": "c",
+              "text": "13"
+            },
+            {
+              "id": "d",
+              "text": "28"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$7 + 5 + 3 + 1 = 16$."
+        },
+        {
+          "id": "csa-q6",
+          "type": "choice",
+          "prompt": "What is printed when this code runs?\n\n```java\nArrayList<Integer> list = new ArrayList<>(List.of(5, 3, 8, 1));\nlist.remove(1);\nlist.add(1, 4);\nSystem.out.println(list);\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "[4, 5, 8, 1]"
+            },
+            {
+              "id": "b",
+              "text": "[5, 3, 4, 1]"
+            },
+            {
+              "id": "c",
+              "text": "[5, 4, 3, 8, 1]"
+            },
+            {
+              "id": "d",
+              "text": "[5, 4, 8, 1]"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "`remove(1)` removes the element at index 1 (the 3); `add(1, 4)` inserts 4 there."
+        },
+        {
+          "id": "csa-q7",
+          "type": "choice",
+          "prompt": "What is printed when this code runs?\n\n```java\nint[][] g = {{1, 2, 3}, {4, 5, 6}};\nint sum = 0;\nfor (int c = 0; c < g[0].length; c++) {\n    sum += g[1][c];\n}\nSystem.out.println(sum);\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "6"
+            },
+            {
+              "id": "b",
+              "text": "12"
+            },
+            {
+              "id": "c",
+              "text": "15"
+            },
+            {
+              "id": "d",
+              "text": "21"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Row 1 holds 4, 5 and 6."
+        },
+        {
+          "id": "csa-q8",
+          "type": "choice",
+          "prompt": "What is printed when this code runs?\n\n```java\nint n = 0;\nint k = 1;\nwhile (k < 50) {\n    k *= 2;\n    n++;\n}\nSystem.out.println(n);\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "5"
+            },
+            {
+              "id": "b",
+              "text": "6"
+            },
+            {
+              "id": "c",
+              "text": "50"
+            },
+            {
+              "id": "d",
+              "text": "7"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$k$ goes 2, 4, 8, 16, 32, 64."
+        },
+        {
+          "id": "csa-q9",
+          "type": "choice",
+          "prompt": "What is printed when this code runs?\n\n```java\nboolean a = true, b = false;\nSystem.out.println(!(a && b) || b);\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "true"
+            },
+            {
+              "id": "b",
+              "text": "false"
+            },
+            {
+              "id": "c",
+              "text": "null"
+            },
+            {
+              "id": "d",
+              "text": "a compile error"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "$a \\land b$ is false, so $\\lnot(a \\land b)$ is true."
+        },
+        {
+          "id": "csa-q10",
+          "type": "choice",
+          "prompt": "What is printed when this code runs?\n\n```java\nString w = \"level\";\nboolean same = true;\nfor (int i = 0; i < w.length() / 2; i++) {\n    if (w.charAt(i) != w.charAt(w.length() - 1 - i)) same = false;\n}\nSystem.out.println(same);\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "false"
+            },
+            {
+              "id": "b",
+              "text": "true"
+            },
+            {
+              "id": "c",
+              "text": "level"
+            },
+            {
+              "id": "d",
+              "text": "an index error"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "The loop checks whether the word reads the same backward."
+        },
+        {
+          "id": "csa-q11",
+          "type": "choice",
+          "prompt": "A class `Point` has private fields `x` and `y`. Which is the best way for other classes to read `x`?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Provide a public accessor method `getX()`"
+            },
+            {
+              "id": "b",
+              "text": "Make `x` public"
+            },
+            {
+              "id": "c",
+              "text": "Make `x` static"
+            },
+            {
+              "id": "d",
+              "text": "Read it with `Point.x`"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "csa-q12",
+          "type": "choice",
+          "prompt": "Which loop header visits every element of `int[] arr` in reverse order?",
+          "options": [
+            {
+              "id": "a",
+              "text": "`for (int i = arr.length; i > 0; i--)`"
+            },
+            {
+              "id": "b",
+              "text": "`for (int i = arr.length - 1; i > 0; i--)`"
+            },
+            {
+              "id": "c",
+              "text": "`for (int i = 0; i < arr.length; i--)`"
+            },
+            {
+              "id": "d",
+              "text": "`for (int i = arr.length - 1; i >= 0; i--)`"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "The other headers go out of bounds, skip index 0, or never end."
+        }
+      ]
+    },
+    {
+      "id": "frq",
+      "title": "Free response",
+      "minutes": 20,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "csa-q13",
+          "type": "long",
+          "prompt": "Write the static method `longestRun`, which returns the length of the longest run of consecutive equal values in the nonempty array `nums`.\n\nFor `{2, 2, 5, 5, 5, 1, 5}` it returns 3; for `{4}` it returns 1.\n\n```java\npublic static int longestRun(int[] nums)\n```",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Traversal",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No loop over the array."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Loop has an off-by-one error or index out of bounds."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Compares each element with its neighbour, staying in bounds."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Run tracking",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No run counter."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Counter not reset when the value changes."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Increments on equal neighbours and resets to 1 otherwise."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Result",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Doesn't return a length."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Misses a run at the end or returns 0 for one element."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Tracks the maximum and returns it, including a run that ends the array."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "```java\npublic static int longestRun(int[] nums) {\n    int best = 1, run = 1;\n    for (int i = 1; i < nums.length; i++) {\n        if (nums[i] == nums[i - 1]) run++;\n        else run = 1;\n        best = Math.max(best, run);\n    }\n    return best;\n}\n```",
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.psychology",
+  "title": "AP Psychology",
+  "subject": "Psychology",
+  "level": "AP Psychology",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Biological bases of behavior, cognition, development and learning, social psychology and personality, and mental and physical health, with an Article Analysis Question.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Psychology Course and Exam Description",
+    "version": "revised course (five units), first exam May 2025",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-psychology-course-and-exam-description.pdf",
+    "checked": "2026-12-27"
+  },
+  "instructions": "The real exam has 75 multiple-choice questions in 90 minutes and two free-response questions (an Article Analysis Question and an Evidence-Based Question) in 70 minutes. The study below is invented for practice.",
+  "tags": [
+    "research methods",
+    "neuroscience",
+    "cognition",
+    "learning",
+    "social psychology",
+    "disorders"
+  ],
+  "stimuli": [
+    {
+      "id": "psy-study",
+      "body": "**Invented study summary.** Researchers recruited 120 university students and randomly assigned them to study a list of 40 words either while silent music played (control) or while instrumental music played. One week later, students recalled as many words as they could. The music group recalled a mean of 14.2 words (SD 3.1) and the silent group 16.8 words (SD 3.4); the difference was statistically significant ($p < .01$). All students gave informed consent and were debriefed.",
+      "title": "Study"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mc",
+      "title": "Multiple choice",
+      "minutes": 15,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "psy-q1",
+          "type": "choice",
+          "prompt": "Damage to Broca's area is most likely to impair a person's ability to",
+          "options": [
+            {
+              "id": "a",
+              "text": "recognize faces"
+            },
+            {
+              "id": "b",
+              "text": "produce fluent speech"
+            },
+            {
+              "id": "c",
+              "text": "form new long-term memories"
+            },
+            {
+              "id": "d",
+              "text": "understand spoken language"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q2",
+          "type": "choice",
+          "prompt": "Which neurotransmitter is most closely linked to muscle movement at the neuromuscular junction?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Serotonin"
+            },
+            {
+              "id": "b",
+              "text": "Endorphins"
+            },
+            {
+              "id": "c",
+              "text": "Acetylcholine"
+            },
+            {
+              "id": "d",
+              "text": "GABA"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q3",
+          "type": "choice",
+          "prompt": "A student remembers the first and last items on a list better than the middle ones. This is the",
+          "options": [
+            {
+              "id": "a",
+              "text": "serial position effect"
+            },
+            {
+              "id": "b",
+              "text": "testing effect"
+            },
+            {
+              "id": "c",
+              "text": "misinformation effect"
+            },
+            {
+              "id": "d",
+              "text": "spacing effect"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q4",
+          "type": "choice",
+          "prompt": "A rat presses a lever more often after it learns that pressing removes a loud noise. This is",
+          "options": [
+            {
+              "id": "a",
+              "text": "positive punishment"
+            },
+            {
+              "id": "b",
+              "text": "extinction"
+            },
+            {
+              "id": "c",
+              "text": "negative punishment"
+            },
+            {
+              "id": "d",
+              "text": "negative reinforcement"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q5",
+          "type": "choice",
+          "prompt": "A researcher finds that people who sleep more report higher mood, with $r = 0.45$. The most accurate conclusion is that",
+          "options": [
+            {
+              "id": "a",
+              "text": "sleep explains 45% of mood"
+            },
+            {
+              "id": "b",
+              "text": "more sleep causes better mood"
+            },
+            {
+              "id": "c",
+              "text": "sleep and mood are moderately and positively related"
+            },
+            {
+              "id": "d",
+              "text": "better mood causes more sleep"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "$r^2 \\approx 0.20$, and correlation alone doesn't show causation."
+        },
+        {
+          "id": "psy-q6",
+          "type": "choice",
+          "prompt": "A participant gives an obviously wrong answer after hearing several others give it first. This shows",
+          "options": [
+            {
+              "id": "a",
+              "text": "obedience"
+            },
+            {
+              "id": "b",
+              "text": "social facilitation"
+            },
+            {
+              "id": "c",
+              "text": "conformity"
+            },
+            {
+              "id": "d",
+              "text": "deindividuation"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q7",
+          "type": "choice",
+          "prompt": "Assuming a coworker is late because she is lazy, while blaming your own lateness on traffic, is an example of",
+          "options": [
+            {
+              "id": "a",
+              "text": "cognitive dissonance"
+            },
+            {
+              "id": "b",
+              "text": "the fundamental attribution error (actor-observer bias)"
+            },
+            {
+              "id": "c",
+              "text": "the mere-exposure effect"
+            },
+            {
+              "id": "d",
+              "text": "the halo effect"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q8",
+          "type": "choice",
+          "prompt": "According to Erikson, the main challenge of adolescence is",
+          "options": [
+            {
+              "id": "a",
+              "text": "trust versus mistrust"
+            },
+            {
+              "id": "b",
+              "text": "industry versus inferiority"
+            },
+            {
+              "id": "c",
+              "text": "intimacy versus isolation"
+            },
+            {
+              "id": "d",
+              "text": "identity versus role confusion"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q9",
+          "type": "choice",
+          "prompt": "Persistent low mood for at least two years, less severe than major depression, describes",
+          "options": [
+            {
+              "id": "a",
+              "text": "bipolar I disorder"
+            },
+            {
+              "id": "b",
+              "text": "seasonal affective disorder"
+            },
+            {
+              "id": "c",
+              "text": "generalized anxiety disorder"
+            },
+            {
+              "id": "d",
+              "text": "persistent depressive disorder"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q10",
+          "type": "choice",
+          "prompt": "In a double-blind drug trial, who does not know which participants receive the drug?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Only the participants"
+            },
+            {
+              "id": "b",
+              "text": "Both the participants and the researchers who interact with them"
+            },
+            {
+              "id": "c",
+              "text": "Neither group; everyone knows"
+            },
+            {
+              "id": "d",
+              "text": "Only the researchers"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q11",
+          "type": "choice",
+          "prompt": "Which is a heuristic that judges likelihood by how easily examples come to mind?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Availability heuristic"
+            },
+            {
+              "id": "b",
+              "text": "Representativeness heuristic"
+            },
+            {
+              "id": "c",
+              "text": "Functional fixedness"
+            },
+            {
+              "id": "d",
+              "text": "Algorithm"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q12",
+          "type": "choice",
+          "prompt": "The part of the brain most involved in forming new explicit memories is the",
+          "options": [
+            {
+              "id": "a",
+              "text": "cerebellum"
+            },
+            {
+              "id": "b",
+              "text": "occipital lobe"
+            },
+            {
+              "id": "c",
+              "text": "medulla"
+            },
+            {
+              "id": "d",
+              "text": "hippocampus"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "aaq",
+      "title": "Article Analysis Question",
+      "minutes": 25,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "psy-q13",
+          "type": "long",
+          "prompt": "Using the study above:\n\n(a) Identify the research method used.\n(b) State the operational definition of the dependent variable.\n(c) Describe what the means and standard deviations show.\n(d) Identify one ethical guideline the researchers followed.\n(e) Explain one limit on generalizing the findings.\n(f) Explain how the encoding specificity principle could account for the result.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Research method",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Not identified."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Experiment, justified by random assignment to conditions."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Dependent variable",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or vague."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Number of words recalled one week later."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Statistics",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or wrong."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Music group recalled fewer words on average; the spreads were similar."
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "title": "Ethics",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Informed consent or debriefing."
+                }
+              ]
+            },
+            {
+              "id": "c5",
+              "title": "Generalizability",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "University students only, or one word-list task, so results may not apply to other people or material."
+                }
+              ]
+            },
+            {
+              "id": "c6",
+              "title": "Argument",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Names encoding specificity: recall is better when retrieval context matches encoding."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Applies it: music at study but silence at recall is a context mismatch, which lowers recall."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "(a) An experiment: participants were randomly assigned to conditions. (b) The number of words each student recalled after one week. (c) The music group's mean (14.2) was lower than the silent group's (16.8), with similar standard deviations, so the groups varied about equally around different centres. (d) Informed consent (or debriefing). (e) The sample is all university students, so the effect may differ for younger or older people. (f) Encoding specificity says memory works best when the retrieval context matches the encoding context; the music group learned with music but recalled in silence, a mismatch, so their recall suffered.",
+          "points": 7,
+          "stimulus": "psy-study"
+        }
+      ]
+    }
+  ]
+}

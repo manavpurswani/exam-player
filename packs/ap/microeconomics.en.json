@@ -1,0 +1,506 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.micro",
+  "title": "AP Microeconomics",
+  "subject": "Economics",
+  "level": "AP Microeconomics",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Scarcity, supply and demand, costs and perfect competition, imperfect competition, factor markets and market failure, with a graphing-free long question.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Microeconomics Course and Exam Description",
+    "version": "current edition (six units)",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-microeconomics-course-and-exam-description.pdf",
+    "checked": "2026-12-27"
+  },
+  "instructions": "The real exam has 60 multiple-choice questions in 70 minutes and three free-response questions in 60 minutes (including 10 minutes of reading). A four-function calculator is allowed on the free response.",
+  "tags": [
+    "supply and demand",
+    "elasticity",
+    "costs",
+    "monopoly",
+    "factor markets",
+    "externalities"
+  ],
+  "sections": [
+    {
+      "id": "mc",
+      "title": "Multiple choice",
+      "minutes": 20,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "mic-q1",
+          "type": "choice",
+          "prompt": "If the price of a good rises from \\$10 to \\$12 and quantity demanded falls from 100 to 90, demand over this range is (using the simple percentage method)",
+          "options": [
+            {
+              "id": "a",
+              "text": "unit elastic"
+            },
+            {
+              "id": "b",
+              "text": "inelastic"
+            },
+            {
+              "id": "c",
+              "text": "perfectly inelastic"
+            },
+            {
+              "id": "d",
+              "text": "perfectly elastic"
+            },
+            {
+              "id": "e",
+              "text": "elastic"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$-10\\% / 20\\% = -0.5$, so $|E_d| < 1$."
+        },
+        {
+          "id": "mic-q2",
+          "type": "choice",
+          "prompt": "A decrease in the price of a substitute good, other things equal, causes the demand for a good to",
+          "options": [
+            {
+              "id": "a",
+              "text": "increase"
+            },
+            {
+              "id": "b",
+              "text": "stay the same"
+            },
+            {
+              "id": "c",
+              "text": "decrease"
+            },
+            {
+              "id": "d",
+              "text": "shift only if supply also shifts"
+            },
+            {
+              "id": "e",
+              "text": "become perfectly elastic"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mic-q3",
+          "type": "choice",
+          "prompt": "A price ceiling set below the equilibrium price causes",
+          "options": [
+            {
+              "id": "a",
+              "text": "lower deadweight loss"
+            },
+            {
+              "id": "b",
+              "text": "a surplus"
+            },
+            {
+              "id": "c",
+              "text": "no change in quantity"
+            },
+            {
+              "id": "d",
+              "text": "an increase in quantity supplied"
+            },
+            {
+              "id": "e",
+              "text": "a shortage"
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mic-q4",
+          "type": "choice",
+          "prompt": "A perfectly competitive firm maximizes profit where",
+          "options": [
+            {
+              "id": "a",
+              "text": "price equals average total cost"
+            },
+            {
+              "id": "b",
+              "text": "marginal revenue exceeds marginal cost"
+            },
+            {
+              "id": "c",
+              "text": "average variable cost is lowest"
+            },
+            {
+              "id": "d",
+              "text": "total revenue is largest"
+            },
+            {
+              "id": "e",
+              "text": "price equals marginal cost"
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mic-q5",
+          "type": "choice",
+          "prompt": "In the short run, a perfectly competitive firm should shut down when price falls below the minimum of",
+          "options": [
+            {
+              "id": "a",
+              "text": "marginal cost"
+            },
+            {
+              "id": "b",
+              "text": "average total cost"
+            },
+            {
+              "id": "c",
+              "text": "average fixed cost"
+            },
+            {
+              "id": "d",
+              "text": "marginal revenue"
+            },
+            {
+              "id": "e",
+              "text": "average variable cost"
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mic-q6",
+          "type": "choice",
+          "prompt": "Compared with a perfectly competitive industry with the same costs, a single-price monopoly produces",
+          "options": [
+            {
+              "id": "a",
+              "text": "less output at a higher price"
+            },
+            {
+              "id": "b",
+              "text": "more output at a lower price"
+            },
+            {
+              "id": "c",
+              "text": "more output at a higher price"
+            },
+            {
+              "id": "d",
+              "text": "the same output at a higher price"
+            },
+            {
+              "id": "e",
+              "text": "less output at a lower price"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mic-q7",
+          "type": "choice",
+          "prompt": "A firm hires workers until the marginal revenue product of labor equals",
+          "options": [
+            {
+              "id": "a",
+              "text": "the marginal product of labor"
+            },
+            {
+              "id": "b",
+              "text": "average revenue"
+            },
+            {
+              "id": "c",
+              "text": "the wage, in a competitive labor market"
+            },
+            {
+              "id": "d",
+              "text": "the price of the product"
+            },
+            {
+              "id": "e",
+              "text": "zero"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mic-q8",
+          "type": "choice",
+          "prompt": "A worker adds 4 units of output per hour, and each unit sells for \\$15 in a competitive market. The marginal revenue product of that worker is",
+          "options": [
+            {
+              "id": "a",
+              "text": "\\$4"
+            },
+            {
+              "id": "b",
+              "text": "\\$19"
+            },
+            {
+              "id": "c",
+              "text": "\\$3"
+            },
+            {
+              "id": "d",
+              "text": "\\$15"
+            },
+            {
+              "id": "e",
+              "text": "\\$60"
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mic-q9",
+          "type": "choice",
+          "prompt": "A factory's pollution harms nearby residents. Without intervention, the market produces",
+          "options": [
+            {
+              "id": "a",
+              "text": "exactly the socially optimal quantity"
+            },
+            {
+              "id": "b",
+              "text": "no output"
+            },
+            {
+              "id": "c",
+              "text": "more than the socially optimal quantity"
+            },
+            {
+              "id": "d",
+              "text": "less than the socially optimal quantity"
+            },
+            {
+              "id": "e",
+              "text": "a public good"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mic-q10",
+          "type": "choice",
+          "prompt": "Which is an example of a public good?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A seat on a train"
+            },
+            {
+              "id": "b",
+              "text": "A lighthouse's warning light"
+            },
+            {
+              "id": "c",
+              "text": "A cable TV subscription"
+            },
+            {
+              "id": "d",
+              "text": "A private gym membership"
+            },
+            {
+              "id": "e",
+              "text": "A sandwich"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mic-q11",
+          "type": "choice",
+          "prompt": "Two firms each choose a high or low price. Each earns more by choosing low no matter what the other does. Choosing low is",
+          "options": [
+            {
+              "id": "a",
+              "text": "price discrimination"
+            },
+            {
+              "id": "b",
+              "text": "collusion"
+            },
+            {
+              "id": "c",
+              "text": "never a Nash equilibrium"
+            },
+            {
+              "id": "d",
+              "text": "a natural monopoly outcome"
+            },
+            {
+              "id": "e",
+              "text": "a dominant strategy for each firm"
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mic-q12",
+          "type": "choice",
+          "prompt": "A per-unit tax on a good with perfectly inelastic demand is paid",
+          "options": [
+            {
+              "id": "a",
+              "text": "equally by buyers and sellers"
+            },
+            {
+              "id": "b",
+              "text": "by the government"
+            },
+            {
+              "id": "c",
+              "text": "by neither"
+            },
+            {
+              "id": "d",
+              "text": "entirely by sellers"
+            },
+            {
+              "id": "e",
+              "text": "entirely by buyers"
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "frq",
+      "title": "Free response",
+      "minutes": 25,
+      "calculator": "basic",
+      "questions": [
+        {
+          "id": "mic-q13",
+          "type": "long",
+          "prompt": "A monopolist faces the demand schedule below and has a constant marginal cost of \\$4.\n\n| Price (\\$) | 12 | 10 | 8 | 6 | 4 |\n|---|---|---|---|---|---|\n| Quantity | 1 | 2 | 3 | 4 | 5 |\n\n(a) Calculate total revenue and marginal revenue at each quantity.\n(b) Identify the profit-maximizing quantity and price.\n(c) Identify the allocatively efficient quantity and explain why the monopolist doesn't produce it.\n(d) If the firm could practise perfect price discrimination, what quantity would it produce?",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Revenue",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or mostly wrong."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Total revenue right but marginal revenue wrong."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "TR: 12, 20, 24, 24, 20; MR: 12, 8, 4, 0, −4."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Profit maximum",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Right rule, wrong row."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "MR = MC at $Q = 3$, so price \\$8."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Efficiency",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Right quantity, no explanation."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Efficient at $P = MC$: $Q = 5$. The monopolist stops where MR = MC because selling more means cutting the price on every unit."
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "title": "Price discrimination",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Answer without reason."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$Q = 5$: with each unit sold at its own price, MR equals price, so it produces where $P = MC$."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "(a) TR = 12, 20, 24, 24, 20; MR = 12, 8, 4, 0, −4. (b) MR = MC = 4 at $Q = 3$; price \\$8. (c) Allocative efficiency is where $P = MC$: $Q = 5$ at \\$4. The monopolist produces less because to sell more it must lower the price on all units, so MR falls below price. (d) Under perfect price discrimination MR equals the demand price, so it produces $Q = 5$.",
+          "points": 8
+        }
+      ]
+    }
+  ]
+}

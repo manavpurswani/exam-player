@@ -1,0 +1,508 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.macro",
+  "title": "AP Macroeconomics",
+  "subject": "Economics",
+  "level": "AP Macroeconomics",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Economic indicators, national income and price determination, the financial sector, stabilization policy and the open economy.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Macroeconomics Course and Exam Description",
+    "version": "current edition (six units)",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-macroeconomics-course-and-exam-description.pdf",
+    "checked": "2026-12-27"
+  },
+  "instructions": "The real exam has 60 multiple-choice questions in 70 minutes and three free-response questions in 60 minutes (including 10 minutes of reading).",
+  "tags": [
+    "GDP",
+    "inflation",
+    "AD-AS",
+    "money",
+    "fiscal policy",
+    "monetary policy",
+    "exchange rates"
+  ],
+  "sections": [
+    {
+      "id": "mc",
+      "title": "Multiple choice",
+      "minutes": 20,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "mac-q1",
+          "type": "choice",
+          "prompt": "Which is counted in this year's GDP?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The purchase of shares of stock"
+            },
+            {
+              "id": "b",
+              "text": "A new car produced and sold this year"
+            },
+            {
+              "id": "c",
+              "text": "Unpaid household work"
+            },
+            {
+              "id": "d",
+              "text": "A used car sold this year"
+            },
+            {
+              "id": "e",
+              "text": "A government transfer payment"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mac-q2",
+          "type": "choice",
+          "prompt": "Nominal GDP is \\$1200 billion and the GDP deflator is 120. Real GDP is",
+          "options": [
+            {
+              "id": "a",
+              "text": "\\$10 billion"
+            },
+            {
+              "id": "b",
+              "text": "\\$1200 billion"
+            },
+            {
+              "id": "c",
+              "text": "\\$1440 billion"
+            },
+            {
+              "id": "d",
+              "text": "\\$1000 billion"
+            },
+            {
+              "id": "e",
+              "text": "\\$100 billion"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mac-q3",
+          "type": "choice",
+          "prompt": "A worker who loses a job because a robot now does it is",
+          "options": [
+            {
+              "id": "a",
+              "text": "structurally unemployed"
+            },
+            {
+              "id": "b",
+              "text": "frictionally unemployed"
+            },
+            {
+              "id": "c",
+              "text": "not in the labor force"
+            },
+            {
+              "id": "d",
+              "text": "seasonally unemployed"
+            },
+            {
+              "id": "e",
+              "text": "cyclically unemployed"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mac-q4",
+          "type": "choice",
+          "prompt": "If the marginal propensity to save is 0.25, an increase in government spending of \\$20 billion can increase real GDP by at most",
+          "options": [
+            {
+              "id": "a",
+              "text": "\\$100 billion"
+            },
+            {
+              "id": "b",
+              "text": "\\$20 billion"
+            },
+            {
+              "id": "c",
+              "text": "\\$80 billion"
+            },
+            {
+              "id": "d",
+              "text": "\\$5 billion"
+            },
+            {
+              "id": "e",
+              "text": "\\$25 billion"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Multiplier $= 1/0.25 = 4$."
+        },
+        {
+          "id": "mac-q5",
+          "type": "choice",
+          "prompt": "A reserve requirement of 10% and new deposits of \\$500 give a maximum change in the money supply through bank lending of",
+          "options": [
+            {
+              "id": "a",
+              "text": "\\$4500"
+            },
+            {
+              "id": "b",
+              "text": "\\$50"
+            },
+            {
+              "id": "c",
+              "text": "\\$5000"
+            },
+            {
+              "id": "d",
+              "text": "\\$500"
+            },
+            {
+              "id": "e",
+              "text": "\\$450"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "Excess reserves \\$450 times the money multiplier 10."
+        },
+        {
+          "id": "mac-q6",
+          "type": "choice",
+          "prompt": "To fight a recession, a central bank with ample reserves would most likely",
+          "options": [
+            {
+              "id": "a",
+              "text": "raise interest on reserves"
+            },
+            {
+              "id": "b",
+              "text": "raise the discount rate"
+            },
+            {
+              "id": "c",
+              "text": "increase taxes"
+            },
+            {
+              "id": "d",
+              "text": "sell government bonds"
+            },
+            {
+              "id": "e",
+              "text": "lower its administered rates, such as the interest on reserves"
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mac-q7",
+          "type": "choice",
+          "prompt": "In the short run, a negative supply shock such as a sharp rise in oil prices causes",
+          "options": [
+            {
+              "id": "a",
+              "text": "lower price level and lower output"
+            },
+            {
+              "id": "b",
+              "text": "higher price level and higher output"
+            },
+            {
+              "id": "c",
+              "text": "higher price level and lower real output"
+            },
+            {
+              "id": "d",
+              "text": "no change in output"
+            },
+            {
+              "id": "e",
+              "text": "lower price level and higher output"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mac-q8",
+          "type": "choice",
+          "prompt": "In the long run, an increase in aggregate demand from an output level at full employment leads to",
+          "options": [
+            {
+              "id": "a",
+              "text": "a higher price level with output back at potential"
+            },
+            {
+              "id": "b",
+              "text": "a recession"
+            },
+            {
+              "id": "c",
+              "text": "a lower price level"
+            },
+            {
+              "id": "d",
+              "text": "permanently higher real output"
+            },
+            {
+              "id": "e",
+              "text": "higher unemployment"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mac-q9",
+          "type": "choice",
+          "prompt": "The crowding-out effect describes how government borrowing can",
+          "options": [
+            {
+              "id": "a",
+              "text": "increase net exports"
+            },
+            {
+              "id": "b",
+              "text": "reduce the price level"
+            },
+            {
+              "id": "c",
+              "text": "raise interest rates and reduce private investment"
+            },
+            {
+              "id": "d",
+              "text": "lower interest rates"
+            },
+            {
+              "id": "e",
+              "text": "increase the money supply"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mac-q10",
+          "type": "choice",
+          "prompt": "If a country's real interest rates rise relative to other countries, its currency tends to",
+          "options": [
+            {
+              "id": "a",
+              "text": "stay fixed"
+            },
+            {
+              "id": "b",
+              "text": "be devalued by law"
+            },
+            {
+              "id": "c",
+              "text": "appreciate"
+            },
+            {
+              "id": "d",
+              "text": "depreciate"
+            },
+            {
+              "id": "e",
+              "text": "become worthless"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mac-q11",
+          "type": "choice",
+          "prompt": "On the long-run Phillips curve, the unemployment rate is",
+          "options": [
+            {
+              "id": "a",
+              "text": "always rising"
+            },
+            {
+              "id": "b",
+              "text": "the natural rate, at any inflation rate"
+            },
+            {
+              "id": "c",
+              "text": "equal to the inflation rate"
+            },
+            {
+              "id": "d",
+              "text": "inversely related to inflation"
+            },
+            {
+              "id": "e",
+              "text": "zero"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mac-q12",
+          "type": "choice",
+          "prompt": "A nominal interest rate of 7% with expected inflation of 3% gives a real interest rate of about",
+          "options": [
+            {
+              "id": "a",
+              "text": "10%"
+            },
+            {
+              "id": "b",
+              "text": "7%"
+            },
+            {
+              "id": "c",
+              "text": "21%"
+            },
+            {
+              "id": "d",
+              "text": "4%"
+            },
+            {
+              "id": "e",
+              "text": "3%"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "frq",
+      "title": "Free response",
+      "minutes": 25,
+      "calculator": "basic",
+      "questions": [
+        {
+          "id": "mac-q13",
+          "type": "long",
+          "prompt": "An economy is in a short-run equilibrium with real output below full employment.\n\n(a) Describe the output gap and the state of unemployment.\n(b) Identify one fiscal policy that could close the gap and explain its effect on aggregate demand, real output and the price level.\n(c) If the government finances the policy by borrowing, explain the effect on the real interest rate in the loanable funds market.\n(d) Explain how the change in (c) could affect long-run economic growth.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Gap",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Names a gap but not the unemployment effect."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Negative (recessionary) gap; unemployment is above the natural rate."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Fiscal policy",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or wrong direction."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Right policy, incomplete chain."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Raise government spending or cut taxes: AD shifts right, real output and the price level rise."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Loanable funds",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Right direction, no reason."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Government borrowing raises demand for loanable funds (or cuts supply), so the real interest rate rises."
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "title": "Growth",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Vague."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Higher real rates crowd out private investment, slowing growth of the capital stock and long-run growth."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "(a) A negative output gap: real GDP is below potential and unemployment is above the natural rate. (b) Increase government spending (or cut taxes). AD shifts right, so real output and the price level both rise. (c) Borrowing increases the demand for loanable funds, raising the real interest rate. (d) A higher real interest rate reduces private investment (crowding out), so the capital stock grows more slowly and long-run growth is lower than it would otherwise be.",
+          "points": 8
+        }
+      ]
+    }
+  ]
+}

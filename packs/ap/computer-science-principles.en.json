@@ -1,0 +1,373 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.csp",
+  "title": "AP Computer Science Principles",
+  "subject": "Computer science",
+  "level": "AP Computer Science Principles",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Creative development, data, algorithms and programming, computer systems and networks, and the impact of computing, in the exam's four-option format with pseudocode.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Computer Science Principles Course and Exam Description",
+    "version": "current course; College Board has announced a redesign for 2027-28",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-and-exam-description.pdf",
+    "checked": "2026-12-27"
+  },
+  "instructions": "The real end-of-course exam has 70 multiple-choice questions in 120 minutes, including some that need two answers. The Create performance task is done in class and isn't simulated here.",
+  "tags": [
+    "pseudocode",
+    "data",
+    "internet",
+    "algorithms",
+    "impact of computing"
+  ],
+  "sections": [
+    {
+      "id": "mc",
+      "title": "Multiple choice",
+      "minutes": 25,
+      "calculator": "none",
+      "reference": "AP-style pseudocode used here:\n\n- `a ← expression` assigns a value\n- `DISPLAY(x)` shows a value\n- `REPEAT n TIMES { }` and `REPEAT UNTIL (condition) { }` are loops\n- `FOR EACH item IN list { }` visits each element\n- Lists start at index **1**; `LENGTH(list)` is the number of elements\n- `APPEND(list, value)` adds to the end\n- `a MOD b` is the remainder",
+      "questions": [
+        {
+          "id": "csp-q1",
+          "type": "choice",
+          "prompt": "What is displayed?\n\n```\nx ← 3\ny ← x + 2\nx ← y * 2\nDISPLAY(x)\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "10"
+            },
+            {
+              "id": "b",
+              "text": "6"
+            },
+            {
+              "id": "c",
+              "text": "5"
+            },
+            {
+              "id": "d",
+              "text": "3"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "csp-q2",
+          "type": "choice",
+          "prompt": "What is displayed?\n\n```\ncount ← 0\nREPEAT 4 TIMES\n{\n    count ← count + 3\n}\nDISPLAY(count)\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "3"
+            },
+            {
+              "id": "b",
+              "text": "4"
+            },
+            {
+              "id": "c",
+              "text": "7"
+            },
+            {
+              "id": "d",
+              "text": "12"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "csp-q3",
+          "type": "choice",
+          "prompt": "What is displayed?\n\n```\nnums ← [4, 9, 2, 7]\ntotal ← 0\nFOR EACH n IN nums\n{\n    IF (n MOD 2 = 1)\n    {\n        total ← total + n\n    }\n}\nDISPLAY(total)\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "16"
+            },
+            {
+              "id": "b",
+              "text": "2"
+            },
+            {
+              "id": "c",
+              "text": "22"
+            },
+            {
+              "id": "d",
+              "text": "6"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "9 and 7 are odd."
+        },
+        {
+          "id": "csp-q4",
+          "type": "choice",
+          "prompt": "What is displayed?\n\n```\nlist ← [10, 20, 30]\nAPPEND(list, 40)\nDISPLAY(list[2] + LENGTH(list))\n```",
+          "options": [
+            {
+              "id": "a",
+              "text": "14"
+            },
+            {
+              "id": "b",
+              "text": "24"
+            },
+            {
+              "id": "c",
+              "text": "34"
+            },
+            {
+              "id": "d",
+              "text": "23"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Lists start at index 1, so `list[2]` is 20, and the length is now 4."
+        },
+        {
+          "id": "csp-q5",
+          "type": "choice",
+          "prompt": "How many different values can be represented with 6 bits?",
+          "options": [
+            {
+              "id": "a",
+              "text": "64"
+            },
+            {
+              "id": "b",
+              "text": "36"
+            },
+            {
+              "id": "c",
+              "text": "6"
+            },
+            {
+              "id": "d",
+              "text": "32"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "csp-q6",
+          "type": "choice",
+          "prompt": "What is the binary number 101101 in decimal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "43"
+            },
+            {
+              "id": "b",
+              "text": "90"
+            },
+            {
+              "id": "c",
+              "text": "54"
+            },
+            {
+              "id": "d",
+              "text": "45"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "csp-q7",
+          "type": "choice",
+          "prompt": "Which **two** are examples of lossless compression? Select two answers.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Saving audio at a lower bit rate"
+            },
+            {
+              "id": "b",
+              "text": "A ZIP archive of a spreadsheet"
+            },
+            {
+              "id": "c",
+              "text": "Lowering a photo's resolution"
+            },
+            {
+              "id": "d",
+              "text": "Run-length encoding of a text file"
+            }
+          ],
+          "answer": [
+            "b",
+            "d"
+          ],
+          "multiple": true,
+          "points": 1
+        },
+        {
+          "id": "csp-q8",
+          "type": "choice",
+          "prompt": "A sorted list has 1000 elements. What is the largest number of elements binary search may need to examine?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1000"
+            },
+            {
+              "id": "b",
+              "text": "500"
+            },
+            {
+              "id": "c",
+              "text": "100"
+            },
+            {
+              "id": "d",
+              "text": "10"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "$2^{10} = 1024 \\ge 1000$."
+        },
+        {
+          "id": "csp-q9",
+          "type": "choice",
+          "prompt": "Which best describes how packets travel across the internet?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Each message is sent as a single packet"
+            },
+            {
+              "id": "b",
+              "text": "Every packet follows one fixed path"
+            },
+            {
+              "id": "c",
+              "text": "Packets of one message may take different routes and arrive out of order"
+            },
+            {
+              "id": "d",
+              "text": "Packets are always delivered in order"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "csp-q10",
+          "type": "choice",
+          "prompt": "A fault-tolerant network is one that",
+          "options": [
+            {
+              "id": "a",
+              "text": "encrypts every message"
+            },
+            {
+              "id": "b",
+              "text": "keeps working when some devices or connections fail, using redundant paths"
+            },
+            {
+              "id": "c",
+              "text": "uses only one path between devices"
+            },
+            {
+              "id": "d",
+              "text": "never has any failures"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "csp-q11",
+          "type": "choice",
+          "prompt": "Which problem is an example of one that is **undecidable**?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Deciding, for every program and input, whether the program halts"
+            },
+            {
+              "id": "b",
+              "text": "Checking whether a number is even"
+            },
+            {
+              "id": "c",
+              "text": "Finding the largest value in a list"
+            },
+            {
+              "id": "d",
+              "text": "Sorting a list of numbers"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "csp-q12",
+          "type": "choice",
+          "prompt": "A model trained mostly on photos of one group of people performs worse on others. This is an example of",
+          "options": [
+            {
+              "id": "a",
+              "text": "lossless compression"
+            },
+            {
+              "id": "b",
+              "text": "bias in the training data"
+            },
+            {
+              "id": "c",
+              "text": "a hardware failure"
+            },
+            {
+              "id": "d",
+              "text": "a phishing attack"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.ap.apes",
+  "title": "AP Environmental Science",
+  "subject": "Environmental science",
+  "level": "AP Environmental Science",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Ecosystems, biodiversity, populations, earth systems, land and water use, energy, pollution and global change, with a calculation question.",
+  "curriculum": "AP",
+  "stage": "secondary",
+  "syllabus": {
+    "body": "College Board",
+    "name": "AP Environmental Science Course and Exam Description",
+    "version": "current edition with 2026-27 clarifications",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-environmental-science-course-and-exam-description.pdf",
+    "checked": "2026-12-27"
+  },
+  "instructions": "The real exam has 80 multiple-choice questions in 90 minutes and three free-response questions in 70 minutes. A calculator is allowed. Show your working on calculations.",
+  "tags": [
+    "ecosystems",
+    "populations",
+    "energy",
+    "pollution",
+    "climate change",
+    "calculations"
+  ],
+  "sections": [
+    {
+      "id": "mc",
+      "title": "Multiple choice and numeric",
+      "minutes": 25,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "es-q1",
+          "type": "choice",
+          "prompt": "Roughly what percentage of energy passes from one trophic level to the next?",
+          "options": [
+            {
+              "id": "a",
+              "text": "10%"
+            },
+            {
+              "id": "b",
+              "text": "90%"
+            },
+            {
+              "id": "c",
+              "text": "1%"
+            },
+            {
+              "id": "d",
+              "text": "50%"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "es-q2",
+          "type": "numeric",
+          "prompt": "Producers in an ecosystem capture 50 000 kcal. Using the 10% rule, how much energy reaches tertiary consumers?",
+          "answer": 50,
+          "unit": "kcal",
+          "points": 1,
+          "explanation": "$50\\,000 \\to 5000 \\to 500 \\to 50$."
+        },
+        {
+          "id": "es-q3",
+          "type": "numeric",
+          "prompt": "A population grows at 3.5% per year. Using the rule of 70, how many years does it take to double?",
+          "answer": 20.0,
+          "tolerance": 0.01,
+          "unit": "years",
+          "points": 1
+        },
+        {
+          "id": "es-q4",
+          "type": "choice",
+          "prompt": "A species with many offspring, little parental care and early maturity is",
+          "options": [
+            {
+              "id": "a",
+              "text": "an indicator species"
+            },
+            {
+              "id": "b",
+              "text": "r-selected"
+            },
+            {
+              "id": "c",
+              "text": "K-selected"
+            },
+            {
+              "id": "d",
+              "text": "a keystone species"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "es-q5",
+          "type": "choice",
+          "prompt": "Which process converts atmospheric N₂ into ammonia?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Denitrification"
+            },
+            {
+              "id": "b",
+              "text": "Nitrogen fixation"
+            },
+            {
+              "id": "c",
+              "text": "Assimilation"
+            },
+            {
+              "id": "d",
+              "text": "Nitrification"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "es-q6",
+          "type": "choice",
+          "prompt": "A country with high birth rates and falling death rates is in which stage of the demographic transition?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Stage 2"
+            },
+            {
+              "id": "b",
+              "text": "Stage 3"
+            },
+            {
+              "id": "c",
+              "text": "Stage 4"
+            },
+            {
+              "id": "d",
+              "text": "Stage 1"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "es-q7",
+          "type": "choice",
+          "prompt": "Which gas is mainly responsible for the formation of acid rain?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Carbon monoxide"
+            },
+            {
+              "id": "b",
+              "text": "Methane"
+            },
+            {
+              "id": "c",
+              "text": "Ozone"
+            },
+            {
+              "id": "d",
+              "text": "Sulfur dioxide"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "es-q8",
+          "type": "choice",
+          "prompt": "Excess nitrogen and phosphorus running off farms into a lake most often leads to",
+          "options": [
+            {
+              "id": "a",
+              "text": "higher biodiversity"
+            },
+            {
+              "id": "b",
+              "text": "eutrophication and low dissolved oxygen"
+            },
+            {
+              "id": "c",
+              "text": "lower algae growth"
+            },
+            {
+              "id": "d",
+              "text": "colder water"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "es-q9",
+          "type": "choice",
+          "prompt": "Which energy source produces electricity without directly emitting CO₂ during operation but creates long-lived radioactive waste?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nuclear fission"
+            },
+            {
+              "id": "b",
+              "text": "Biomass"
+            },
+            {
+              "id": "c",
+              "text": "Natural gas"
+            },
+            {
+              "id": "d",
+              "text": "Coal"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "es-q10",
+          "type": "numeric",
+          "prompt": "A 60 W bulb runs 5 hours a day for a year (365 days). How many kWh does it use?",
+          "answer": 109.5,
+          "tolerance": 0.1,
+          "unit": "kWh",
+          "points": 1
+        },
+        {
+          "id": "es-q11",
+          "type": "numeric",
+          "prompt": "At \\$0.15 per kWh, what does that cost per year, in dollars?",
+          "answer": 16.43,
+          "tolerance": 0.02,
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "frq",
+      "title": "Free response",
+      "minutes": 20,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "es-q12",
+          "type": "long",
+          "prompt": "A town's coal power plant emits 2.0 million tonnes of CO₂ a year. The town proposes replacing half its output with wind turbines.\n\n(a) Calculate the CO₂ emissions avoided per year if the plan works as described.\n(b) Describe one environmental benefit of the switch other than lower CO₂.\n(c) Identify one drawback of wind power and propose a way to reduce it.\n(d) Explain how lower CO₂ emissions affect ocean acidity.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Calculation",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Right method, arithmetic slip or no units."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "1.0 million tonnes of CO₂ per year, with working."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Benefit",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Vague."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Less SO₂/NOₓ/particulates (less acid rain, smog or respiratory illness), or less mining and fly ash."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Drawback and fix",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Drawback without a fix."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "E.g. intermittency, fixed with storage or a mixed grid; or bird and bat deaths, reduced by siting or curtailment at peak migration."
+                }
+              ]
+            },
+            {
+              "id": "c4",
+              "title": "Ocean chemistry",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "States less acidity without the mechanism."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Less CO₂ dissolving forms less carbonic acid, so pH falls more slowly (acidification slows)."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "(a) Half of 2.0 million tonnes: 1.0 million tonnes of CO₂ a year avoided. (b) Less sulfur dioxide and nitrogen oxides, so less acid rain and fewer respiratory problems. (c) Wind is intermittent; pair it with battery storage or other low-carbon sources. (d) Oceans absorb CO₂, which forms carbonic acid and lowers pH; emitting less CO₂ slows ocean acidification.",
+          "points": 8
+        }
+      ]
+    }
+  ]
+}

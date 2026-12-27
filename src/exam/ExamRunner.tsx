@@ -223,7 +223,7 @@ export function ExamRunner({ id }: { id: string }) {
             </button>
           )}
           <button type="button" className={tool} onClick={() => setPanel(panel === 'notes' ? null : 'notes')} aria-pressed={panel === 'notes'}>
-            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.5h10v13H5z" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" /><path d="M7.5 7.5h5M7.5 10.5h5M7.5 13.5h3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5l3 3-8 8H4.5v-3z" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" /><path d="M10.5 6.5l3 3M11 16.5h5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>
             <span className="max-sm:sr-only">{t('notes')}</span>
           </button>
           <button type="button" className={tool} onClick={() => setSettings(true)}>
