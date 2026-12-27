@@ -107,3 +107,5 @@ No analytics, no cookies, no tracking, no accounts. Python for code questions is
 ## Licence
 
 Code: MIT. Community packs: CC BY-SA 4.0 unless stated in the pack.
+
+Third-party code shipped in the app: React, Framer Motion, CodeMirror, KaTeX, MathLive, marked, lz-string, Lenis (MIT); idb (ISC); mathjs (Apache-2.0); DOMPurify (MPL-2.0 or Apache-2.0); Pyodide, loaded at run time from jsDelivr (MPL-2.0); fonts Inter, Source Serif 4, Bricolage Grotesque, JetBrains Mono, Atkinson Hyperlegible and OpenDyslexic (SIL OFL 1.1). The authoring kit uses SymPy, NumPy, SciPy and the ANTLR runtime (BSD), which are not shipped.
