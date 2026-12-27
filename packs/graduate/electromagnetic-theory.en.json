@@ -1,0 +1,261 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.grad.electromagnetic-theory",
+  "title": "Electromagnetic theory (graduate)",
+  "subject": "Physics",
+  "level": "Masters / first-year PhD",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Boundary-value problems, multipoles, fields in matter, waves and waveguides, radiation and relativistic electrodynamics.",
+  "curriculum": "Postgraduate",
+  "stage": "graduate",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "8.311 Electromagnetic Theory (graduate course outline used as a reference syllabus)",
+    "version": "Spring 2004",
+    "url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed. SI units. $c = 3.00\\times10^8$ m/s, $\\mu_0 = 4\\pi\\times10^{-7}$ H/m.",
+  "tags": [
+    "boundary-value problems",
+    "multipoles",
+    "waveguides",
+    "radiation",
+    "relativity"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "et-q1",
+          "type": "choice",
+          "prompt": "A point charge $q$ sits a distance $d$ from an infinite grounded conducting plane. The force on it has magnitude",
+          "options": [
+            {
+              "id": "a",
+              "text": "zero"
+            },
+            {
+              "id": "b",
+              "text": "$\\dfrac{q^2}{16\\pi\\varepsilon_0 d^2}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\dfrac{q^2}{4\\pi\\varepsilon_0 d^2}$"
+            },
+            {
+              "id": "d",
+              "text": "$\\dfrac{q^2}{8\\pi\\varepsilon_0 d^2}$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "The image charge $-q$ is at distance $2d$."
+        },
+        {
+          "id": "et-q2",
+          "type": "choice",
+          "prompt": "Far from a pure electric dipole, the potential falls off as",
+          "options": [
+            {
+              "id": "a",
+              "text": "$1/r^2$"
+            },
+            {
+              "id": "b",
+              "text": "$1/r^3$"
+            },
+            {
+              "id": "c",
+              "text": "$1/r$"
+            },
+            {
+              "id": "d",
+              "text": "$e^{-r}$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "et-q3",
+          "type": "numeric",
+          "prompt": "Find the skin depth in copper ($\\sigma = 5.96\\times10^7$ S/m) at 60 Hz, in mm, to 2 significant figures.",
+          "answer": 8.4,
+          "tolerance": 0.1,
+          "unit": "mm",
+          "points": 1
+        },
+        {
+          "id": "et-q4",
+          "type": "numeric",
+          "prompt": "A rectangular waveguide has inner width $a = 2.29$ cm (and smaller height). Find the cutoff frequency of the TE$_{10}$ mode, in GHz, to 3 significant figures.",
+          "answer": 6.55,
+          "tolerance": 0.02,
+          "unit": "GHz",
+          "points": 1
+        },
+        {
+          "id": "et-q5",
+          "type": "choice",
+          "prompt": "The power radiated by an oscillating electric dipole, per unit solid angle, varies with angle $\\theta$ from the dipole axis as",
+          "options": [
+            {
+              "id": "a",
+              "text": "it is isotropic"
+            },
+            {
+              "id": "b",
+              "text": "$\\cos^2\\theta$"
+            },
+            {
+              "id": "c",
+              "text": "$\\sin\\theta$"
+            },
+            {
+              "id": "d",
+              "text": "$\\sin^2\\theta$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "et-q6",
+          "type": "choice",
+          "prompt": "Which quantity is the same in every inertial frame?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$E^2 + c^2B^2$"
+            },
+            {
+              "id": "b",
+              "text": "$\\mathbf E \\times \\mathbf B$"
+            },
+            {
+              "id": "c",
+              "text": "$|\\mathbf E|$"
+            },
+            {
+              "id": "d",
+              "text": "$E^2 - c^2B^2$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "et-q7",
+          "type": "choice",
+          "prompt": "The Larmor formula says a nonrelativistic accelerating charge radiates power proportional to",
+          "options": [
+            {
+              "id": "a",
+              "text": "its speed"
+            },
+            {
+              "id": "b",
+              "text": "the square of its speed"
+            },
+            {
+              "id": "c",
+              "text": "the square of its acceleration"
+            },
+            {
+              "id": "d",
+              "text": "its acceleration"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "et-q8",
+          "type": "long",
+          "prompt": "Starting from Maxwell's equations in vacuum with no charges or currents, derive the wave equation for $\\mathbf E$ and identify the wave speed.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Curl of Faraday",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Takes the curl but mishandles the identity."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$\\nabla\\times(\\nabla\\times\\mathbf E) = \\nabla(\\nabla\\cdot\\mathbf E) - \\nabla^2\\mathbf E = -\\nabla^2\\mathbf E$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Substitution",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Sign or factor error."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$-\\partial_t(\\nabla\\times\\mathbf B) = -\\mu_0\\varepsilon_0\\partial_t^2\\mathbf E$, giving $\\nabla^2\\mathbf E = \\mu_0\\varepsilon_0\\partial_t^2\\mathbf E$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Speed",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Formula only."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$c = 1/\\sqrt{\\mu_0\\varepsilon_0} \\approx 3\\times10^8$ m/s."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "Take the curl of $\\nabla\\times\\mathbf E = -\\partial_t\\mathbf B$: $\\nabla(\\nabla\\cdot\\mathbf E) - \\nabla^2\\mathbf E = -\\partial_t(\\nabla\\times\\mathbf B)$. In vacuum $\\nabla\\cdot\\mathbf E = 0$ and $\\nabla\\times\\mathbf B = \\mu_0\\varepsilon_0\\partial_t\\mathbf E$, so $\\nabla^2\\mathbf E = \\mu_0\\varepsilon_0\\,\\partial_t^2\\mathbf E$: a wave equation with speed $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$.",
+          "math": true,
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

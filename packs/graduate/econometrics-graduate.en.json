@@ -1,0 +1,193 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.grad.econometrics-graduate",
+  "title": "Econometrics (graduate)",
+  "subject": "Economics",
+  "level": "Masters / first-year PhD",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Asymptotic theory, instrumental variables and GMM, panel data, limited dependent variables, quantile regression and causal designs.",
+  "curriculum": "Postgraduate",
+  "stage": "graduate",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "14.382 Econometrics (graduate course outline used as a reference syllabus)",
+    "version": "Spring 2017",
+    "url": "https://ocw.mit.edu/courses/14-382-econometrics-spring-2017/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "IV",
+    "GMM",
+    "difference-in-differences",
+    "RDD",
+    "bootstrap"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 45,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "eg-q1",
+          "type": "numeric",
+          "prompt": "In a just-identified IV model, $\\operatorname{Cov}(Z, Y) = 3$ and $\\operatorname{Cov}(Z, X) = 1.5$. Find the IV estimate of $\\beta$.",
+          "answer": 2.0,
+          "tolerance": 1e-09,
+          "points": 1
+        },
+        {
+          "id": "eg-q2",
+          "type": "numeric",
+          "prompt": "Average outcomes: treated group 10 before and 16 after; control group 8 before and 11 after. Find the difference-in-differences estimate.",
+          "answer": 3,
+          "points": 1
+        },
+        {
+          "id": "eg-q3",
+          "type": "choice",
+          "prompt": "A common rule of thumb flags weak instruments when the first-stage $F$-statistic is below",
+          "options": [
+            {
+              "id": "a",
+              "text": "100"
+            },
+            {
+              "id": "b",
+              "text": "10"
+            },
+            {
+              "id": "c",
+              "text": "1"
+            },
+            {
+              "id": "d",
+              "text": "0.05"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "eg-q4",
+          "type": "choice",
+          "prompt": "Hansen's $J$-test in GMM checks",
+          "options": [
+            {
+              "id": "a",
+              "text": "the validity of overidentifying moment conditions"
+            },
+            {
+              "id": "b",
+              "text": "whether the model is just identified"
+            },
+            {
+              "id": "c",
+              "text": "the normality of errors"
+            },
+            {
+              "id": "d",
+              "text": "for heteroskedasticity only"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "eg-q5",
+          "type": "choice",
+          "prompt": "Under heteroskedasticity, a consistent estimator of the OLS variance has the form",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\hat\\sigma^2(X^\\top X)^{-1}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\hat\\sigma^2 I$"
+            },
+            {
+              "id": "c",
+              "text": "$(X^\\top X)^{-1}\\left(\\sum \\hat u_i^2 x_ix_i^\\top\\right)(X^\\top X)^{-1}$"
+            },
+            {
+              "id": "d",
+              "text": "$(X^\\top X)$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "eg-q6",
+          "type": "choice",
+          "prompt": "A sharp regression discontinuity design identifies the treatment effect",
+          "options": [
+            {
+              "id": "a",
+              "text": "only if treatment is randomly assigned everywhere"
+            },
+            {
+              "id": "b",
+              "text": "without any continuity assumption"
+            },
+            {
+              "id": "c",
+              "text": "for the whole population"
+            },
+            {
+              "id": "d",
+              "text": "at the cutoff, assuming potential outcomes are continuous there"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "eg-q7",
+          "type": "choice",
+          "prompt": "Quantile regression at quantile $\\tau$ minimises the sum of",
+          "options": [
+            {
+              "id": "a",
+              "text": "log-likelihood terms of a normal model"
+            },
+            {
+              "id": "b",
+              "text": "absolute residuals weighted equally for every $\\tau$"
+            },
+            {
+              "id": "c",
+              "text": "squared residuals"
+            },
+            {
+              "id": "d",
+              "text": "check-function losses $\\rho_\\tau(u) = u(\\tau - \\mathbb 1\\{u < 0\\})$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

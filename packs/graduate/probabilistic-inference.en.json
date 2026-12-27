@@ -1,0 +1,172 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.grad.probabilistic-inference",
+  "title": "Probabilistic graphical models and inference",
+  "subject": "Computer science",
+  "level": "Masters / first-year PhD",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Directed and undirected graphical models, conditional independence, belief propagation, hidden Markov models and Markov chains.",
+  "curriculum": "Postgraduate",
+  "stage": "graduate",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "6.438 Algorithms for Inference (graduate course outline used as a reference syllabus)",
+    "version": "Fall 2014",
+    "url": "https://ocw.mit.edu/courses/6-438-algorithms-for-inference-fall-2014/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "Bayesian networks",
+    "d-separation",
+    "belief propagation",
+    "HMMs"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 40,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "pi-q1",
+          "type": "choice",
+          "prompt": "In the chain $A \\to B \\to C$, which statement holds for every distribution that factorises over the graph?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$A \\perp C$"
+            },
+            {
+              "id": "b",
+              "text": "$B \\perp C$"
+            },
+            {
+              "id": "c",
+              "text": "$A \\perp B \\mid C$"
+            },
+            {
+              "id": "d",
+              "text": "$A \\perp C \\mid B$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "pi-q2",
+          "type": "choice",
+          "prompt": "In the v-structure $A \\to C \\leftarrow B$, $A$ and $B$ are",
+          "options": [
+            {
+              "id": "a",
+              "text": "independent, but generally dependent given $C$"
+            },
+            {
+              "id": "b",
+              "text": "always dependent"
+            },
+            {
+              "id": "c",
+              "text": "always independent"
+            },
+            {
+              "id": "d",
+              "text": "dependent, but independent given $C$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "pi-q3",
+          "type": "numeric",
+          "prompt": "How many free parameters does an unrestricted joint distribution over 5 binary variables have?",
+          "answer": 31,
+          "points": 1
+        },
+        {
+          "id": "pi-q4",
+          "type": "numeric",
+          "prompt": "A naive Bayes model has a binary class and 5 binary features. How many free parameters does it have?",
+          "answer": 11,
+          "points": 1
+        },
+        {
+          "id": "pi-q5",
+          "type": "numeric",
+          "prompt": "A two-state Markov chain moves from state 1 to state 2 with probability 0.1 and from state 2 to state 1 with probability 0.5. Find the stationary probability of state 1, to 4 decimal places.",
+          "answer": 0.8333,
+          "tolerance": 0.0002,
+          "points": 1
+        },
+        {
+          "id": "pi-q6",
+          "type": "choice",
+          "prompt": "The forward algorithm for an HMM with $K$ hidden states and $T$ observations runs in time",
+          "options": [
+            {
+              "id": "a",
+              "text": "$O(K^T)$"
+            },
+            {
+              "id": "b",
+              "text": "$O(TK^2)$"
+            },
+            {
+              "id": "c",
+              "text": "$O(TK)$"
+            },
+            {
+              "id": "d",
+              "text": "$O(T^2K)$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "pi-q7",
+          "type": "choice",
+          "prompt": "Sum-product belief propagation computes exact marginals when the graph is",
+          "options": [
+            {
+              "id": "a",
+              "text": "any graph with cycles"
+            },
+            {
+              "id": "b",
+              "text": "fully connected"
+            },
+            {
+              "id": "c",
+              "text": "a tree"
+            },
+            {
+              "id": "d",
+              "text": "bipartite with cycles"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

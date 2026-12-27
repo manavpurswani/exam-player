@@ -1,0 +1,258 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.grad.statistical-mechanics",
+  "title": "Statistical mechanics (graduate)",
+  "subject": "Physics",
+  "level": "Masters / first-year PhD",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Thermodynamics, ensembles, partition functions, quantum statistics, phase transitions and mean-field theory.",
+  "curriculum": "Postgraduate",
+  "stage": "graduate",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "8.333 Statistical Mechanics I (graduate course outline used as a reference syllabus)",
+    "version": "Fall 2013",
+    "url": "https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed. $k_B$ is Boltzmann's constant.",
+  "tags": [
+    "ensembles",
+    "partition function",
+    "quantum statistics",
+    "phase transitions"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "sm-q1",
+          "type": "numeric",
+          "prompt": "A two-level system has energies $0$ and $\\varepsilon$. At $k_BT = \\varepsilon$, find the mean energy in units of $\\varepsilon$, to 4 decimal places.",
+          "answer": 0.2689,
+          "tolerance": 0.0002,
+          "points": 1,
+          "explanation": "$\\langle E\\rangle = \\frac{\\varepsilon e^{-\\beta\\varepsilon}}{1 + e^{-\\beta\\varepsilon}} = \\frac{\\varepsilon}{e^{\\beta\\varepsilon} + 1} = \\frac{\\varepsilon}{e + 1}$."
+        },
+        {
+          "id": "sm-q2",
+          "type": "choice",
+          "prompt": "Near room temperature, the molar heat capacity at constant volume of an ideal diatomic gas is about",
+          "options": [
+            {
+              "id": "a",
+              "text": "$3R$"
+            },
+            {
+              "id": "b",
+              "text": "$\\tfrac32 R$"
+            },
+            {
+              "id": "c",
+              "text": "$\\tfrac72 R$"
+            },
+            {
+              "id": "d",
+              "text": "$\\tfrac52 R$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "Three translational and two rotational degrees of freedom; vibrations are frozen out."
+        },
+        {
+          "id": "sm-q3",
+          "type": "numeric",
+          "prompt": "Four distinguishable spin-½ particles have exactly two spins up. How many microstates is that?",
+          "answer": 6,
+          "points": 1
+        },
+        {
+          "id": "sm-q4",
+          "type": "choice",
+          "prompt": "In Fermi-Dirac statistics, the mean occupation of a level with energy equal to the chemical potential is",
+          "options": [
+            {
+              "id": "a",
+              "text": "1"
+            },
+            {
+              "id": "b",
+              "text": "0"
+            },
+            {
+              "id": "c",
+              "text": "$\\tfrac12$ at any temperature"
+            },
+            {
+              "id": "d",
+              "text": "$1/e$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "sm-q5",
+          "type": "choice",
+          "prompt": "An ideal Bose gas undergoes Bose-Einstein condensation at nonzero temperature in",
+          "options": [
+            {
+              "id": "a",
+              "text": "two dimensions, but not three"
+            },
+            {
+              "id": "b",
+              "text": "neither"
+            },
+            {
+              "id": "c",
+              "text": "three dimensions, but not two"
+            },
+            {
+              "id": "d",
+              "text": "both two and three dimensions"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "sm-q6",
+          "type": "choice",
+          "prompt": "In mean-field theory, the Ising model on a lattice with coordination number $z$ and coupling $J$ has $k_BT_c$ equal to",
+          "options": [
+            {
+              "id": "a",
+              "text": "$zJ$"
+            },
+            {
+              "id": "b",
+              "text": "$2J/z$"
+            },
+            {
+              "id": "c",
+              "text": "$J/z$"
+            },
+            {
+              "id": "d",
+              "text": "$J$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "sm-q7",
+          "type": "choice",
+          "prompt": "The mean energy of a classical one-dimensional harmonic oscillator in equilibrium at temperature $T$ is",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\tfrac12 k_BT$"
+            },
+            {
+              "id": "b",
+              "text": "$k_BT$"
+            },
+            {
+              "id": "c",
+              "text": "$\\tfrac32 k_BT$"
+            },
+            {
+              "id": "d",
+              "text": "$\\hbar\\omega/2$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "sm-q8",
+          "type": "long",
+          "prompt": "A small system is in contact with a large heat reservoir at temperature $T$. Starting from the microcanonical ensemble for system plus reservoir, derive the Boltzmann distribution $p_i \\propto e^{-E_i/k_BT}$.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Counting",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Idea present but vague."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$p_i \\propto \\Omega_R(E_{tot} - E_i)$, all joint microstates being equally likely."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Expansion",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Expands $\\Omega_R$ instead of its log."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$\\ln\\Omega_R(E_{tot} - E_i) \\approx \\ln\\Omega_R(E_{tot}) - E_i\\,\\partial_E\\ln\\Omega_R$, with $\\partial_E S_R = 1/T$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Result",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Missing normalisation."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$p_i = e^{-E_i/k_BT}/Z$ with $Z = \\sum_j e^{-E_j/k_BT}$."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "All microstates of system plus reservoir at total energy $E$ are equally likely, so $p_i \\propto \\Omega_R(E - E_i)$. Since $E_i \\ll E$, expand $S_R = k_B\\ln\\Omega_R$: $S_R(E - E_i) \\approx S_R(E) - E_i\\,\\partial S_R/\\partial E = S_R(E) - E_i/T$. Hence $p_i \\propto e^{-E_i/k_BT}$, normalised by $Z = \\sum_j e^{-E_j/k_BT}$.",
+          "math": true,
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

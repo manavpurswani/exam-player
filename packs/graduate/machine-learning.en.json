@@ -1,0 +1,186 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.grad.machine-learning",
+  "title": "Machine learning (graduate)",
+  "subject": "Computer science",
+  "level": "Masters / first-year PhD",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Regression and regularisation, classification, support vector machines, decision trees, unsupervised learning and model selection, with one Python question.",
+  "curriculum": "Postgraduate",
+  "stage": "graduate",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "6.867 Machine Learning (graduate course outline used as a reference syllabus)",
+    "version": "Fall 2006",
+    "url": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed. Code runs on this device in Python (standard library only).",
+  "tags": [
+    "regularisation",
+    "logistic regression",
+    "SVM",
+    "decision trees",
+    "PCA"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 45,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "ml-q1",
+          "type": "numeric",
+          "prompt": "Fit ridge regression with no intercept, $\\lambda = 1$, to the points $(1, 1)$, $(2, 2)$, $(3, 2)$, minimising $\\sum (y_i - wx_i)^2 + \\lambda w^2$. Find $w$ to 4 decimal places.",
+          "answer": 0.7333,
+          "tolerance": 0.0002,
+          "points": 1,
+          "explanation": "$w = \\frac{\\sum x_iy_i}{\\sum x_i^2 + \\lambda} = \\frac{11}{15}$."
+        },
+        {
+          "id": "ml-q2",
+          "type": "numeric",
+          "prompt": "A linear SVM has weight vector $\\mathbf w = (3, 4)$. Find the width of its margin, $2/\\|\\mathbf w\\|$.",
+          "answer": 0.4,
+          "tolerance": 1e-09,
+          "points": 1
+        },
+        {
+          "id": "ml-q3",
+          "type": "numeric",
+          "prompt": "A node has 8 positive and 8 negative examples. A split sends 6 positive and 2 negative left and 2 positive and 6 negative right. Find the information gain in bits, to 4 decimal places.",
+          "answer": 0.1887,
+          "tolerance": 0.0002,
+          "points": 1
+        },
+        {
+          "id": "ml-q4",
+          "type": "choice",
+          "prompt": "For logistic regression with $\\hat y = \\sigma(\\mathbf w^\\top\\mathbf x)$ and cross-entropy loss, the gradient for one example is",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\hat y(1 - \\hat y)\\,\\mathbf x$"
+            },
+            {
+              "id": "b",
+              "text": "$(\\hat y - y)\\,\\mathbf x$"
+            },
+            {
+              "id": "c",
+              "text": "$y\\,\\mathbf x$"
+            },
+            {
+              "id": "d",
+              "text": "$(y - \\hat y)^2\\,\\mathbf x$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ml-q5",
+          "type": "choice",
+          "prompt": "Increasing the regularisation strength in ridge regression typically",
+          "options": [
+            {
+              "id": "a",
+              "text": "has no effect on either"
+            },
+            {
+              "id": "b",
+              "text": "increases bias and decreases variance"
+            },
+            {
+              "id": "c",
+              "text": "decreases both"
+            },
+            {
+              "id": "d",
+              "text": "decreases bias and increases variance"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ml-q6",
+          "type": "choice",
+          "prompt": "The first principal component of centred data is",
+          "options": [
+            {
+              "id": "a",
+              "text": "the eigenvector with the smallest eigenvalue"
+            },
+            {
+              "id": "b",
+              "text": "the feature with the largest mean"
+            },
+            {
+              "id": "c",
+              "text": "the eigenvector of the covariance matrix with the largest eigenvalue"
+            },
+            {
+              "id": "d",
+              "text": "the direction of the first data point"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Code",
+      "minutes": 15,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "ml-q7",
+          "type": "code",
+          "language": "python",
+          "prompt": "Write `knn_predict(train, point, k)`. `train` is a list of `(features, label)` pairs where `features` is a tuple of numbers. Return the most common label among the `k` training examples closest to `point` by Euclidean distance. Tests use odd `k` and two labels, so there are no ties.",
+          "starter": "def knn_predict(train, point, k):\n    # your code here\n    pass\n",
+          "tests": [
+            {
+              "name": "one neighbour",
+              "code": "train = [((0, 0), 'a'), ((5, 5), 'b')]\nassert knn_predict(train, (1, 1), 1) == 'a'"
+            },
+            {
+              "name": "majority of three",
+              "code": "train = [((0, 0), 'a'), ((0, 1), 'b'), ((1, 0), 'b'), ((9, 9), 'a')]\nassert knn_predict(train, (0.2, 0.2), 3) == 'b'"
+            },
+            {
+              "name": "three dimensions",
+              "code": "train = [((0, 0, 0), 0), ((1, 1, 1), 1), ((2, 2, 2), 1), ((-1, 0, 0), 0), ((0, -1, 0), 0)]\nassert knn_predict(train, (1.6, 1.6, 1.6), 3) == 1",
+              "hidden": true
+            },
+            {
+              "name": "k equals the whole set",
+              "code": "train = [((0,), 'x'), ((1,), 'y'), ((2,), 'y')]\nassert knn_predict(train, (0,), 3) == 'y'",
+              "hidden": true
+            }
+          ],
+          "solution": "import math\nfrom collections import Counter\n\ndef knn_predict(train, point, k):\n    nearest = sorted(train, key=lambda ex: math.dist(ex[0], point))[:k]\n    return Counter(label for _, label in nearest).most_common(1)[0][0]\n",
+          "points": 4
+        }
+      ]
+    }
+  ]
+}

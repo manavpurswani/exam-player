@@ -1,0 +1,251 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.grad.probability-theory",
+  "title": "Probability theory",
+  "subject": "Mathematics",
+  "level": "Masters / first-year PhD",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Measure-theoretic probability: modes of convergence, Borel-Cantelli, laws of large numbers, characteristic functions, the CLT, martingales and random walks.",
+  "curriculum": "Postgraduate",
+  "stage": "graduate",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "18.175 Theory of Probability (graduate course outline used as a reference syllabus)",
+    "version": "Spring 2014",
+    "url": "https://ocw.mit.edu/courses/18-175-theory-of-probability-spring-2014/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed. Justify proofs.",
+  "tags": [
+    "Borel-Cantelli",
+    "LLN",
+    "CLT",
+    "martingales",
+    "random walks"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 60,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "pt-q1",
+          "type": "choice",
+          "prompt": "Events $A_n$ have $P(A_n) = 1/n^2$. The probability that infinitely many occur is",
+          "options": [
+            {
+              "id": "a",
+              "text": "1, by the second Borel-Cantelli lemma"
+            },
+            {
+              "id": "b",
+              "text": "0, by the first Borel-Cantelli lemma"
+            },
+            {
+              "id": "c",
+              "text": "$\\pi^2/6$"
+            },
+            {
+              "id": "d",
+              "text": "it depends on whether they are independent"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "pt-q2",
+          "type": "choice",
+          "prompt": "Independent events $A_n$ have $P(A_n) = 1/n$. The probability that infinitely many occur is",
+          "options": [
+            {
+              "id": "a",
+              "text": "0"
+            },
+            {
+              "id": "b",
+              "text": "1"
+            },
+            {
+              "id": "c",
+              "text": "$\\frac12$"
+            },
+            {
+              "id": "d",
+              "text": "it can't be determined"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$\\sum 1/n = \\infty$ and the events are independent: second Borel-Cantelli lemma."
+        },
+        {
+          "id": "pt-q3",
+          "type": "choice",
+          "prompt": "Which implication always holds?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Convergence in probability implies convergence in $L^2$"
+            },
+            {
+              "id": "b",
+              "text": "Convergence in probability implies almost sure convergence"
+            },
+            {
+              "id": "c",
+              "text": "Convergence in distribution implies convergence in $L^1$"
+            },
+            {
+              "id": "d",
+              "text": "Almost sure convergence implies convergence in probability"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "pt-q4",
+          "type": "choice",
+          "prompt": "The characteristic function of a standard normal random variable is",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\frac{1}{1 + t^2}$"
+            },
+            {
+              "id": "b",
+              "text": "$e^{-|t|}$"
+            },
+            {
+              "id": "c",
+              "text": "$e^{-t^2/2}$"
+            },
+            {
+              "id": "d",
+              "text": "$e^{-t^2}$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "pt-q5",
+          "type": "numeric",
+          "prompt": "A fair simple random walk starts at 3 and stops on hitting 0 or 10. Find the probability it hits 10 first.",
+          "answer": 0.3,
+          "tolerance": 1e-09,
+          "points": 1,
+          "explanation": "$S_n$ is a martingale and optional stopping gives $3 = 10\\,p$."
+        },
+        {
+          "id": "pt-q6",
+          "type": "numeric",
+          "prompt": "Now the walk steps up with probability 0.6 and down with probability 0.4, still from 3 with barriers 0 and 10. Find the probability it hits 10 first, to 4 decimal places.",
+          "answer": 0.7161,
+          "tolerance": 0.0002,
+          "points": 1,
+          "explanation": "With $r = q/p = 2/3$, $P = \\frac{1 - r^3}{1 - r^{10}} \\approx 0.7161$."
+        },
+        {
+          "id": "pt-q7",
+          "type": "numeric",
+          "prompt": "For the fair walk (start 3, barriers 0 and 10), find the expected number of steps until it stops.",
+          "answer": 21,
+          "points": 1,
+          "explanation": "$S_n^2 - n$ is a martingale, so $E\\tau = 3 \\times 7 = 21$."
+        },
+        {
+          "id": "pt-q8",
+          "type": "choice",
+          "prompt": "For a fair simple random walk $S_n$, which process is a martingale?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$|S_n|$"
+            },
+            {
+              "id": "b",
+              "text": "$S_n^2 - n$"
+            },
+            {
+              "id": "c",
+              "text": "$S_n + n$"
+            },
+            {
+              "id": "d",
+              "text": "$S_n^2$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "pt-q9",
+          "type": "long",
+          "prompt": "Let $X_1, X_2, \\dots$ be i.i.d. with mean $\\mu$ and finite variance $\\sigma^2$. Prove the weak law of large numbers: $\\bar X_n \\to \\mu$ in probability.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Variance of the mean",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "States it without independence."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$\\operatorname{Var}(\\bar X_n) = \\sigma^2/n$, using independence."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Chebyshev",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Applied with an error."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$P(|\\bar X_n - \\mu| > \\varepsilon) \\le \\frac{\\sigma^2}{n\\varepsilon^2} \\to 0$."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "By independence $\\operatorname{Var}(\\bar X_n) = \\frac{1}{n^2}\\sum \\operatorname{Var}(X_i) = \\frac{\\sigma^2}{n}$, and $E\\bar X_n = \\mu$. Chebyshev's inequality gives, for each $\\varepsilon > 0$, $P(|\\bar X_n - \\mu| > \\varepsilon) \\le \\frac{\\sigma^2}{n\\varepsilon^2} \\to 0$.",
+          "math": true,
+          "points": 4
+        }
+      ]
+    }
+  ]
+}

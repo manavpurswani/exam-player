@@ -1,0 +1,238 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.grad.quantum-theory",
+  "title": "Quantum theory (graduate)",
+  "subject": "Physics",
+  "level": "Masters / first-year PhD",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Dirac notation, angular momentum and spin, addition of angular momenta, perturbation theory and symmetries.",
+  "curriculum": "Postgraduate",
+  "stage": "graduate",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "8.321 Quantum Theory I (graduate course outline used as a reference syllabus)",
+    "version": "Fall 2017",
+    "url": "https://ocw.mit.edu/courses/8-321-quantum-theory-i-fall-2017/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Symbols have their usual meanings.",
+  "tags": [
+    "spin",
+    "angular momentum",
+    "perturbation theory",
+    "harmonic oscillator"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "qt-q1",
+          "type": "choice",
+          "prompt": "For the Pauli matrices, $\\sigma_x\\sigma_y$ equals",
+          "options": [
+            {
+              "id": "a",
+              "text": "$0$"
+            },
+            {
+              "id": "b",
+              "text": "$-i\\sigma_z$"
+            },
+            {
+              "id": "c",
+              "text": "$\\sigma_z$"
+            },
+            {
+              "id": "d",
+              "text": "$i\\sigma_z$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "qt-q2",
+          "type": "choice",
+          "prompt": "$[\\hat L_x, \\hat L_y]$ equals",
+          "options": [
+            {
+              "id": "a",
+              "text": "$i\\hbar\\hat L_z$"
+            },
+            {
+              "id": "b",
+              "text": "$0$"
+            },
+            {
+              "id": "c",
+              "text": "$\\hbar\\hat L_z$"
+            },
+            {
+              "id": "d",
+              "text": "$-i\\hbar\\hat L_z$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "qt-q3",
+          "type": "choice",
+          "prompt": "Adding angular momenta $j_1 = 1$ and $j_2 = \\tfrac12$ gives total $j$ values",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\tfrac32$ only"
+            },
+            {
+              "id": "b",
+              "text": "$1$ and $0$"
+            },
+            {
+              "id": "c",
+              "text": "$\\tfrac32$ and $\\tfrac12$"
+            },
+            {
+              "id": "d",
+              "text": "$2$, $1$ and $0$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "qt-q4",
+          "type": "numeric",
+          "prompt": "How many states does the combined system of $j_1 = 1$ and $j_2 = \\tfrac12$ have in total?",
+          "answer": 6,
+          "points": 1
+        },
+        {
+          "id": "qt-q5",
+          "type": "choice",
+          "prompt": "A harmonic oscillator is perturbed by $H' = \\lambda\\hat x$. The first-order shift in each energy level is",
+          "options": [
+            {
+              "id": "a",
+              "text": "zero"
+            },
+            {
+              "id": "b",
+              "text": "$-\\frac{\\lambda^2}{2m\\omega^2}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\lambda\\hbar\\omega$"
+            },
+            {
+              "id": "d",
+              "text": "$\\lambda\\sqrt{\\hbar/(2m\\omega)}$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "$\\langle n|\\hat x|n\\rangle = 0$. The exact shift, $-\\lambda^2/(2m\\omega^2)$, appears at second order."
+        },
+        {
+          "id": "qt-q6",
+          "type": "choice",
+          "prompt": "For the harmonic oscillator ground state, $\\langle \\hat x^2 \\rangle$ equals",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\dfrac{\\hbar}{2m\\omega}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\dfrac{\\hbar}{m\\omega}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\dfrac{\\hbar\\omega}{2}$"
+            },
+            {
+              "id": "d",
+              "text": "$0$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "qt-q7",
+          "type": "numeric",
+          "prompt": "Including electron spin, how many states does the $n = 3$ level of hydrogen have (no fine structure)?",
+          "answer": 18,
+          "points": 1
+        },
+        {
+          "id": "qt-q8",
+          "type": "long",
+          "prompt": "Prove Ehrenfest's theorem: for an operator $\\hat A$ with no explicit time dependence, $\\dfrac{d}{dt}\\langle \\hat A \\rangle = \\dfrac{i}{\\hbar}\\langle[\\hat H, \\hat A]\\rangle$.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Time derivative",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Uses the Schrödinger equation for one side only."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Differentiates $\\langle\\psi|\\hat A|\\psi\\rangle$ using $i\\hbar\\partial_t|\\psi\\rangle = \\hat H|\\psi\\rangle$ and its adjoint."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Result",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Sign error."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Collects terms into $\\frac{i}{\\hbar}\\langle\\psi|(\\hat H\\hat A - \\hat A\\hat H)|\\psi\\rangle$, using $\\hat H^\\dagger = \\hat H$."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "$\\frac{d}{dt}\\langle\\psi|\\hat A|\\psi\\rangle = \\langle\\dot\\psi|\\hat A|\\psi\\rangle + \\langle\\psi|\\hat A|\\dot\\psi\\rangle$. With $|\\dot\\psi\\rangle = -\\frac{i}{\\hbar}\\hat H|\\psi\\rangle$ and $\\langle\\dot\\psi| = \\frac{i}{\\hbar}\\langle\\psi|\\hat H$ (as $\\hat H$ is Hermitian), this is $\\frac{i}{\\hbar}\\langle\\psi|\\hat H\\hat A - \\hat A\\hat H|\\psi\\rangle = \\frac{i}{\\hbar}\\langle[\\hat H, \\hat A]\\rangle$.",
+          "math": true,
+          "points": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.grad.microeconomic-theory",
+  "title": "Microeconomic theory (graduate)",
+  "subject": "Economics",
+  "level": "Masters / first-year PhD",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Preferences and choice, utility maximisation and duality, welfare measures, producer theory and choice under uncertainty.",
+  "curriculum": "Postgraduate",
+  "stage": "graduate",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "14.121 Microeconomic Theory I (graduate course outline used as a reference syllabus)",
+    "version": "Fall 2015",
+    "url": "https://ocw.mit.edu/courses/14-121-microeconomic-theory-i-fall-2015/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "duality",
+    "Slutsky",
+    "welfare",
+    "producer theory",
+    "expected utility"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "mt-q1",
+          "type": "choice",
+          "prompt": "With $u(x, y) = x^{a}y^{1-a}$, income $m$ and prices $p_x$, $p_y$, Marshallian demand for $x$ is",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\dfrac{am}{p_x}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\dfrac{(1-a)m}{p_x}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\dfrac{a p_x}{m}$"
+            },
+            {
+              "id": "d",
+              "text": "$\\dfrac{m}{2p_x}$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mt-q2",
+          "type": "numeric",
+          "prompt": "For $u = \\sqrt{xy}$ with $m = 100$, $p_x = 1$, $p_y = 4$, find the maximised utility.",
+          "answer": 25.0,
+          "tolerance": 1e-09,
+          "points": 1,
+          "explanation": "$x = 50$, $y = 12.5$, $u = \\sqrt{625} = 25$."
+        },
+        {
+          "id": "mt-q3",
+          "type": "numeric",
+          "prompt": "The price of $x$ in the previous question rises from 1 to 4. Find the compensating variation, using the expenditure function $e(p, u) = 2u\\sqrt{p_xp_y}$.",
+          "answer": 100.0,
+          "tolerance": 1e-09,
+          "points": 1,
+          "explanation": "$e(4, 4, 25) - 100 = 200 - 100 = 100$."
+        },
+        {
+          "id": "mt-q4",
+          "type": "choice",
+          "prompt": "Roy's identity recovers Marshallian demand from",
+          "options": [
+            {
+              "id": "a",
+              "text": "the cost function"
+            },
+            {
+              "id": "b",
+              "text": "the indirect utility function"
+            },
+            {
+              "id": "c",
+              "text": "the profit function"
+            },
+            {
+              "id": "d",
+              "text": "the expenditure function"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mt-q5",
+          "type": "numeric",
+          "prompt": "A firm has production $q = \\sqrt{KL}$ with wage $w = 4$ and rental rate $r = 1$. Find the minimum cost of producing $q = 10$.",
+          "answer": 40.0,
+          "tolerance": 1e-09,
+          "points": 1,
+          "explanation": "$c(w, r, q) = 2q\\sqrt{wr} = 40$."
+        },
+        {
+          "id": "mt-q6",
+          "type": "numeric",
+          "prompt": "An agent with $u(w) = \\sqrt w$ faces a 50/50 lottery over 0 and 100. Find the certainty equivalent.",
+          "answer": 25.0,
+          "tolerance": 1e-09,
+          "points": 1
+        },
+        {
+          "id": "mt-q7",
+          "type": "choice",
+          "prompt": "The Slutsky equation decomposes the effect of a price change into",
+          "options": [
+            {
+              "id": "a",
+              "text": "a short-run and a long-run effect"
+            },
+            {
+              "id": "b",
+              "text": "a price effect and a quantity effect"
+            },
+            {
+              "id": "c",
+              "text": "a substitution effect and an income effect"
+            },
+            {
+              "id": "d",
+              "text": "a demand effect and a supply effect"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mt-q8",
+          "type": "long",
+          "prompt": "Show that Marshallian demand $x(p, m)$ is homogeneous of degree zero in $(p, m)$.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Budget set",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Asserted without reason."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$\\{x : (tp)\\cdot x \\le tm\\} = \\{x : p\\cdot x \\le m\\}$ for $t > 0$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Conclusion",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Incomplete."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "The same set and the same preferences give the same maximiser: $x(tp, tm) = x(p, m)$."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "For $t > 0$, $(tp)\\cdot x \\le tm \\iff p\\cdot x \\le m$, so the budget set is unchanged. Preferences don't depend on prices, so the utility-maximising bundle is unchanged: $x(tp, tm) = x(p, m)$.",
+          "math": true,
+          "points": 4
+        }
+      ]
+    }
+  ]
+}

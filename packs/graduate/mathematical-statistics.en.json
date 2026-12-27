@@ -1,0 +1,223 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.grad.mathematical-statistics",
+  "title": "Mathematical statistics",
+  "subject": "Statistics",
+  "level": "Masters / first-year PhD",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Sufficiency, maximum likelihood, Fisher information and the Cramér-Rao bound, hypothesis testing and Bayesian estimation.",
+  "curriculum": "Postgraduate",
+  "stage": "graduate",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "18.655 Mathematical Statistics (graduate course outline used as a reference syllabus)",
+    "version": "Spring 2016",
+    "url": "https://ocw.mit.edu/courses/18-655-mathematical-statistics-spring-2016/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "MLE",
+    "Fisher information",
+    "sufficiency",
+    "Neyman-Pearson",
+    "Bayes"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "ms-q1",
+          "type": "numeric",
+          "prompt": "An exponential sample is 0.8, 1.6, 0.4, 2.2, 1.0. Find the maximum likelihood estimate of the rate $\\lambda$, to 4 decimal places.",
+          "answer": 0.8333,
+          "tolerance": 0.0002,
+          "points": 1,
+          "explanation": "$\\hat\\lambda = 1/\\bar x = 1/1.2$."
+        },
+        {
+          "id": "ms-q2",
+          "type": "numeric",
+          "prompt": "Find the Fisher information in one Bernoulli($p$) observation at $p = 0.2$.",
+          "answer": 6.249999999999999,
+          "tolerance": 1e-09,
+          "points": 1,
+          "explanation": "$I(p) = \\frac{1}{p(1-p)}$."
+        },
+        {
+          "id": "ms-q3",
+          "type": "numeric",
+          "prompt": "Find the Cramér-Rao lower bound for the variance of an unbiased estimator of $p$ from 50 Bernoulli($0.2$) observations.",
+          "answer": 0.0032000000000000006,
+          "tolerance": 1e-09,
+          "points": 1
+        },
+        {
+          "id": "ms-q4",
+          "type": "choice",
+          "prompt": "For an i.i.d. Poisson($\\lambda$) sample $X_1, \\dots, X_n$, a sufficient statistic for $\\lambda$ is",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\max X_i$"
+            },
+            {
+              "id": "b",
+              "text": "the sample median"
+            },
+            {
+              "id": "c",
+              "text": "$\\sum X_i$"
+            },
+            {
+              "id": "d",
+              "text": "$X_1$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ms-q5",
+          "type": "choice",
+          "prompt": "For a Uniform$(0, \\theta)$ sample of size $n$, which estimator of $\\theta$ is unbiased?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\frac{n}{n+1}\\max X_i$"
+            },
+            {
+              "id": "b",
+              "text": "$\\frac{n+1}{n}\\max X_i$"
+            },
+            {
+              "id": "c",
+              "text": "$\\bar X$"
+            },
+            {
+              "id": "d",
+              "text": "$\\max X_i$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$E[\\max X_i] = \\frac{n}{n+1}\\theta$."
+        },
+        {
+          "id": "ms-q6",
+          "type": "choice",
+          "prompt": "For testing a simple null against a simple alternative at level $\\alpha$, the most powerful test",
+          "options": [
+            {
+              "id": "a",
+              "text": "is always two-sided"
+            },
+            {
+              "id": "b",
+              "text": "rejects when the likelihood ratio exceeds a threshold"
+            },
+            {
+              "id": "c",
+              "text": "rejects when the sample mean is large"
+            },
+            {
+              "id": "d",
+              "text": "does not exist in general"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ms-q7",
+          "type": "numeric",
+          "prompt": "With a Beta(2, 2) prior on $p$ and 7 successes in 10 Bernoulli trials, find the posterior mean of $p$, to 4 decimal places.",
+          "answer": 0.6429,
+          "tolerance": 0.0002,
+          "points": 1
+        },
+        {
+          "id": "ms-q8",
+          "type": "long",
+          "prompt": "For an i.i.d. sample from $N(\\mu, \\sigma^2)$, derive the maximum likelihood estimators of $\\mu$ and $\\sigma^2$, and show that the estimator of $\\sigma^2$ is biased.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Log-likelihood",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Minor error."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$\\ell = -\\frac n2\\log(2\\pi\\sigma^2) - \\frac{1}{2\\sigma^2}\\sum(x_i - \\mu)^2$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Estimators",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "One correct."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$\\hat\\mu = \\bar x$ and $\\hat\\sigma^2 = \\frac1n\\sum(x_i - \\bar x)^2$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Bias",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Claims bias without computing."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$E\\hat\\sigma^2 = \\frac{n-1}{n}\\sigma^2 \\ne \\sigma^2$."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "$\\ell(\\mu, \\sigma^2) = -\\frac n2\\log(2\\pi\\sigma^2) - \\frac{1}{2\\sigma^2}\\sum(x_i-\\mu)^2$. Setting $\\partial_\\mu\\ell = 0$ gives $\\hat\\mu = \\bar x$; $\\partial_{\\sigma^2}\\ell = 0$ gives $\\hat\\sigma^2 = \\frac1n\\sum(x_i - \\bar x)^2$. Since $\\sum(X_i - \\bar X)^2/\\sigma^2 \\sim \\chi^2_{n-1}$, $E\\hat\\sigma^2 = \\frac{n-1}{n}\\sigma^2$: biased downward.",
+          "math": true,
+          "points": 6
+        }
+      ]
+    }
+  ]
+}
