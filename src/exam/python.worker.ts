@@ -18,7 +18,45 @@ let ready: Promise<any> | null = null;
 
 async function boot() {
   const mod = await import(/* @vite-ignore */ `${INDEX}pyodide.mjs`);
-  return mod.loadPyodide({ indexURL: INDEX });
+  const py = await mod.loadPyodide({ indexURL: INDEX });
+  lockDown();
+  return py;
+}
+
+/**
+ * Pack code is untrusted: anyone can share a pack link, and its tests run on
+ * the student's (or teacher's) device. Python reaches the worker's JavaScript
+ * globals through `import js`, and the worker shares the app's origin, so
+ * without this it could read every saved attempt and result from IndexedDB
+ * and send them anywhere. Once Python has loaded, remove storage, network and
+ * new-context APIs from the worker and their prototypes, so they can't be
+ * fetched back through a getter either.
+ */
+export const LOCKED_GLOBALS = [
+  'indexedDB', 'caches', 'fetch', 'XMLHttpRequest', 'WebSocket', 'WebTransport', 'EventSource',
+  'importScripts', 'Worker', 'SharedWorker', 'BroadcastChannel', 'IDBFactory',
+] as const;
+
+function lockDown() {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const strip = (root: any, names: readonly string[]) => {
+    for (const n of names) {
+      for (let o = root; o; o = Object.getPrototypeOf(o)) {
+        try {
+          if (Object.getOwnPropertyDescriptor(o, n)) delete o[n];
+        } catch {
+          /* not configurable: overwritten below */
+        }
+      }
+      try {
+        Object.defineProperty(root, n, { value: undefined, configurable: false, writable: false });
+      } catch {
+        /* already gone */
+      }
+    }
+  };
+  strip(self, LOCKED_GLOBALS);
+  strip(self.navigator, ['storage', 'serviceWorker']);
 }
 
 function lastLine(err: unknown): string {
