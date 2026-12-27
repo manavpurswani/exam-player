@@ -31,12 +31,13 @@ export function isAnswered(r: Response | undefined): boolean {
 export function parseNumber(raw: string): number {
   // A leading currency sign or a trailing percent sign is part of how people
   // write the number ($180,000, 12%), not a different answer.
+  if (raw.length > 200) return NaN; // no real answer is this long; keeps the regexes cheap
   let s = raw.trim().replace(/\s/g, '').replace(/^([-+]?)[$€£¥₹]/, '$1').replace(/%$/, '');
   if (/^[-+]?\d{1,3}(,\d{3})+(\.\d+)?$/.test(s) && !/^[-+]?0,/.test(s)) s = s.replace(/,/g, '');
   else if (/^[-+]?\d*,\d+$/.test(s)) s = s.replace(',', '.');
   const frac = /^([-+]?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/.exec(s);
   if (frac) return Number(frac[1]) / Number(frac[2]);
-  if (!/^[-+]?(\d+\.?\d*|\.\d+)(e[-+]?\d+)?$/i.test(s)) return NaN;
+  if (!/^[-+]?(\d+(\.\d*)?|\.\d+)(e[-+]?\d+)?$/i.test(s)) return NaN;
   return Number(s);
 }
 

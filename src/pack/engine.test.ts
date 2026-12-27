@@ -240,3 +240,11 @@ describe('importing a student result', () => {
     expect(() => acceptResult({ ...submitted(), assignment: { ...assignment.meta, id: 'other' } }, assignment)).toThrow();
   });
 });
+
+describe('parseNumber on hostile input', () => {
+  it('rejects absurdly long answers quickly', () => {
+    const t = performance.now()
+    expect(parseNumber('1'.repeat(50_000) + 'x')).toBeNaN()
+    expect(performance.now() - t).toBeLessThan(50)
+  })
+})

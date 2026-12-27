@@ -5,6 +5,7 @@
 import DOMPurify from 'dompurify';
 import katex from 'katex';
 import { Marked } from 'marked';
+import { replaceDelimited } from './delimited';
 
 const marked = new Marked({ gfm: true, breaks: false });
 
@@ -56,11 +57,10 @@ export function renderMarkdown(src: string, inline = false): string {
   // input escaped by KaTeX) is inserted after sanitising so its layout styles survive.
   const math: string[] = [];
   const stash = (html: string) => `KTXMATH${math.push(html) - 1}KTX`;
-  const text = src
-    .replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => stash(renderMath(m.trim(), true)))
-    .replace(/\\\[([\s\S]+?)\\\]/g, (_, m) => stash(renderMath(m.trim(), true)))
-    .replace(/\\\(([\s\S]+?)\\\)/g, (_, m) => stash(renderMath(m.trim(), false)))
-    .replace(/(^|[^\\$])\$([^\s$](?:[^$\n]*?[^\s$])?)\$(?!\d)/g, (_, pre, m) => pre + stash(renderMath(m, false)));
+  let text = replaceDelimited(src, '$$', '$$', (m) => stash(renderMath(m.trim(), true)));
+  text = replaceDelimited(text, '\\[', '\\]', (m) => stash(renderMath(m.trim(), true)));
+  text = replaceDelimited(text, '\\(', '\\)', (m) => stash(renderMath(m.trim(), false)));
+  text = text.replace(/(^|[^\\$])\$([^\s$](?:[^$\n]*?[^\s$])?)\$(?!\d)/g, (_, pre, m) => pre + stash(renderMath(m, false)));
   const html = (inline ? marked.parseInline(text) : marked.parse(text)) as string;
   const clean = DOMPurify.sanitize(html, {
     USE_PROFILES: { html: true },
