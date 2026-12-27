@@ -1,0 +1,446 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.gre.general",
+  "title": "GRE General Test: shorter-format practice",
+  "subject": "Mixed",
+  "level": "GRE General Test",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Analytical Writing (one Issue task), Verbal Reasoning and Quantitative Reasoning, at the real test's pace. A basic calculator is available in Quant only.",
+  "curriculum": "GRE",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "ETS",
+    "name": "GRE General Test structure",
+    "version": "shorter test, from 22 September 2023",
+    "url": "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Sections follow the shorter GRE: Writing first, then Verbal and Quant. For questions with more than one answer, select every correct choice; there is no partial credit on the real test.",
+  "tags": [
+    "analytical writing",
+    "text completion",
+    "sentence equivalence",
+    "quantitative comparison",
+    "data interpretation"
+  ],
+  "stimuli": [
+    {
+      "id": "gre-rc",
+      "body": "For decades, ecologists assumed that the decline of a predator would simply allow its prey to flourish. Studies of kelp forests complicated that picture. When sea otters were hunted out along parts of the Pacific coast, sea urchins, which otters eat, multiplied and grazed the kelp down to bare rock. The loss of the kelp in turn removed shelter for dozens of fish species. The otter, in other words, mattered less for the urchins it ate than for the forest that its eating protected. Ecologists now call such chains of effects trophic cascades, and they have looked for them, with mixed success, in grasslands and lakes as well.",
+      "title": "Passage"
+    },
+    {
+      "id": "sales",
+      "body": "| Year | Units sold (thousands) | Average price (\\$) |\n|---|---|---|\n| 2022 | 40 | 25 |\n| 2023 | 50 | 24 |\n| 2024 | 45 | 28 |",
+      "title": "Sales of one product"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aw",
+      "title": "Analytical Writing: Analyze an Issue",
+      "minutes": 30,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "gre-q1",
+          "type": "long",
+          "prompt": "**Issue:** Communities benefit more from investing in public libraries than from investing in public sports facilities.\n\nWrite a response in which you discuss the extent to which you agree or disagree with the claim. In developing and supporting your position, consider ways in which the claim might or might not hold true, and explain how these considerations shape your position.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Position and insight",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No clear position."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Clear position, general support."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Clear, nuanced position that weighs when the claim holds and when it fails."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Development and support",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Little or irrelevant support."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Relevant reasons with thin examples."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Well-chosen reasons and examples, developed logically."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Organisation and language",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Hard to follow; frequent errors."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Organised, with some lapses."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Clear structure, precise and varied language, few errors."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "A strong response takes a qualified position: libraries often deliver broader benefits (free access to information, internet and study space for people who lack it at home, programmes across all ages), but the claim fails where a community's pressing problem is health or social isolation that sports facilities address, or where libraries already exist and are underused. It might argue that the better question is which investment fills an unmet need, using examples such as a rural town without broadband (library) and a dense neighbourhood without safe outdoor space (sports facility).",
+          "wordLimit": 700,
+          "points": 6
+        }
+      ]
+    },
+    {
+      "id": "verbal",
+      "title": "Verbal Reasoning",
+      "minutes": 18,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "gre-q2",
+          "type": "choice",
+          "prompt": "Choose the word that best completes the sentence.\n\nFar from being ______, the professor's lectures were so carefully organised that even students who disliked the subject found them easy to follow.",
+          "options": [
+            {
+              "id": "a",
+              "text": "concise"
+            },
+            {
+              "id": "b",
+              "text": "methodical"
+            },
+            {
+              "id": "c",
+              "text": "lucid"
+            },
+            {
+              "id": "d",
+              "text": "engaging"
+            },
+            {
+              "id": "e",
+              "text": "disjointed"
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1,
+          "explanation": "'Far from being' signals the opposite of 'carefully organised': disjointed."
+        },
+        {
+          "id": "gre-q3",
+          "type": "choice",
+          "prompt": "Select the **two** words that each complete the sentence and give it the same meaning.\n\nThe committee's report was so ______ that readers struggled to find its central recommendation among the pages of qualifications and digressions.",
+          "options": [
+            {
+              "id": "a",
+              "text": "partisan"
+            },
+            {
+              "id": "b",
+              "text": "verbose"
+            },
+            {
+              "id": "c",
+              "text": "candid"
+            },
+            {
+              "id": "d",
+              "text": "terse"
+            },
+            {
+              "id": "e",
+              "text": "prolix"
+            },
+            {
+              "id": "f",
+              "text": "incisive"
+            }
+          ],
+          "answer": [
+            "b",
+            "e"
+          ],
+          "multiple": true,
+          "points": 1,
+          "explanation": "Both mean wordy; the others don't fit 'pages of qualifications and digressions' or don't match each other."
+        },
+        {
+          "id": "gre-q4",
+          "type": "choice",
+          "prompt": "The passage is primarily concerned with",
+          "options": [
+            {
+              "id": "a",
+              "text": "arguing that sea otters should be reintroduced"
+            },
+            {
+              "id": "b",
+              "text": "comparing kelp forests with grasslands"
+            },
+            {
+              "id": "c",
+              "text": "describing how a finding revised an earlier assumption about predators"
+            },
+            {
+              "id": "d",
+              "text": "explaining why sea urchins eat kelp"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "stimulus": "gre-rc"
+        },
+        {
+          "id": "gre-q5",
+          "type": "choice",
+          "prompt": "The author mentions fish species most likely in order to",
+          "options": [
+            {
+              "id": "a",
+              "text": "show that the otters' influence extended beyond their prey"
+            },
+            {
+              "id": "b",
+              "text": "identify the otters' main food source"
+            },
+            {
+              "id": "c",
+              "text": "suggest that fish caused the kelp's decline"
+            },
+            {
+              "id": "d",
+              "text": "contrast kelp forests with lakes"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "stimulus": "gre-rc"
+        },
+        {
+          "id": "gre-q6",
+          "type": "choice",
+          "prompt": "It can be inferred that the search for trophic cascades in other ecosystems has",
+          "options": [
+            {
+              "id": "a",
+              "text": "not always found them"
+            },
+            {
+              "id": "b",
+              "text": "confirmed the kelp findings everywhere"
+            },
+            {
+              "id": "c",
+              "text": "been abandoned"
+            },
+            {
+              "id": "d",
+              "text": "focused only on otters"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "stimulus": "gre-rc",
+          "explanation": "'With mixed success' implies some searches found none."
+        }
+      ]
+    },
+    {
+      "id": "quant",
+      "title": "Quantitative Reasoning",
+      "minutes": 21,
+      "calculator": "basic",
+      "questions": [
+        {
+          "id": "gre-q7",
+          "type": "choice",
+          "prompt": "$x > 0$\n\n**Quantity A:** $\\dfrac{x}{x+1}$\n\n**Quantity B:** $\\dfrac{x+1}{x+2}$",
+          "options": [
+            {
+              "id": "a",
+              "text": "Quantity A is greater."
+            },
+            {
+              "id": "b",
+              "text": "Quantity B is greater."
+            },
+            {
+              "id": "c",
+              "text": "The two quantities are equal."
+            },
+            {
+              "id": "d",
+              "text": "The relationship cannot be determined from the information given."
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$\\frac{x+1}{x+2} - \\frac{x}{x+1} = \\frac{1}{(x+1)(x+2)} > 0$ for $x > 0$."
+        },
+        {
+          "id": "gre-q8",
+          "type": "choice",
+          "prompt": "**Quantity A:** the number of positive divisors of 36\n\n**Quantity B:** the number of positive divisors of 40",
+          "options": [
+            {
+              "id": "a",
+              "text": "Quantity A is greater."
+            },
+            {
+              "id": "b",
+              "text": "Quantity B is greater."
+            },
+            {
+              "id": "c",
+              "text": "The two quantities are equal."
+            },
+            {
+              "id": "d",
+              "text": "The relationship cannot be determined from the information given."
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "36 has 9 positive divisors (1, 2, 3, 4, 6, 9, 12, 18, 36); 40 has 8 (1, 2, 4, 5, 8, 10, 20, 40)."
+        },
+        {
+          "id": "gre-q9",
+          "type": "choice",
+          "prompt": "$n$ is an integer.\n\n**Quantity A:** $n^2$\n\n**Quantity B:** $n$",
+          "options": [
+            {
+              "id": "a",
+              "text": "Quantity A is greater."
+            },
+            {
+              "id": "b",
+              "text": "Quantity B is greater."
+            },
+            {
+              "id": "c",
+              "text": "The two quantities are equal."
+            },
+            {
+              "id": "d",
+              "text": "The relationship cannot be determined from the information given."
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "For $n = 0$ or $1$ they're equal; for $n = 2$, A is greater. It depends on $n$."
+        },
+        {
+          "id": "gre-q10",
+          "type": "numeric",
+          "prompt": "A shirt's price is reduced by 20%, and the sale price is then reduced by a further 25%. The final price is what percent of the original?",
+          "answer": 60.00000000000001,
+          "unit": "%",
+          "points": 1
+        },
+        {
+          "id": "gre-q11",
+          "type": "numeric",
+          "prompt": "The average of five numbers is 12. When one number is removed, the average of the remaining four is 10. What number was removed?",
+          "answer": 20,
+          "points": 1
+        },
+        {
+          "id": "gre-q12",
+          "type": "numeric",
+          "prompt": "Working alone, pump A fills a tank in 6 hours and pump B in 3 hours. How many hours do they take together?",
+          "answer": 2.0,
+          "points": 1
+        },
+        {
+          "id": "gre-q13",
+          "type": "choice",
+          "prompt": "Which of the following could be the value of $x$ if $|2x - 3| < 5$? Select all that apply.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$0$"
+            },
+            {
+              "id": "b",
+              "text": "$3.9$"
+            },
+            {
+              "id": "c",
+              "text": "$-1$"
+            },
+            {
+              "id": "d",
+              "text": "$5$"
+            },
+            {
+              "id": "e",
+              "text": "$-0.5$"
+            },
+            {
+              "id": "f",
+              "text": "$4$"
+            }
+          ],
+          "answer": [
+            "a",
+            "b",
+            "e"
+          ],
+          "multiple": true,
+          "points": 1,
+          "explanation": "$-5 < 2x - 3 < 5$ gives $-1 < x < 4$."
+        },
+        {
+          "id": "gre-q14",
+          "type": "numeric",
+          "prompt": "By what percent did revenue (units × price) rise from 2023 to 2024? Round to the nearest whole percent.",
+          "answer": 5,
+          "tolerance": 0.5,
+          "unit": "%",
+          "points": 1,
+          "stimulus": "sales",
+          "explanation": "Revenue: 2023 \\$1.2 million, 2024 \\$1.26 million; rise $= 5.0\\%$."
+        }
+      ]
+    }
+  ]
+}

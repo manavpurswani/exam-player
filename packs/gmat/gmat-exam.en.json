@@ -1,0 +1,453 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.gmat.exam",
+  "title": "GMAT Exam: Quant, Verbal and Data Insights",
+  "subject": "Mixed",
+  "level": "GMAT Exam",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Problem solving, critical reasoning and reading comprehension, and Data Insights with data sufficiency and table analysis. No calculator except in Data Insights.",
+  "curriculum": "GMAT",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "GMAC",
+    "name": "GMAT Exam structure",
+    "version": "current three-section exam (formerly Focus Edition)",
+    "url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Three 45-minute sections on the real exam; this set is shorter, at the same pace. A calculator is available only in Data Insights.",
+  "tags": [
+    "problem solving",
+    "critical reasoning",
+    "data sufficiency",
+    "table analysis"
+  ],
+  "stimuli": [
+    {
+      "id": "gm-rc",
+      "body": "Economists long treated a firm's decision to automate as a simple trade between the cost of machines and the cost of labour. Recent field studies suggest the decision is often driven by something else: reliability. Managers interviewed in several industries said they automated tasks not because machines were cheaper but because human output varied from shift to shift, and that variation disrupted the steps that came after. On this view, rising wages may matter less to automation than the growing complexity of production chains, where one unreliable step can stall many others.",
+      "title": "Passage"
+    },
+    {
+      "id": "tab",
+      "body": "| Region | Stores | Revenue (\\$m) | Revenue per store (\\$m) |\n|---|---|---|---|\n| North | 12 | 30 | 2.5 |\n| South | 20 | 42 | 2.1 |\n| East | 8 | 24 | 3.0 |\n| West | 15 | 27 | 1.8 |",
+      "title": "Store performance"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quant",
+      "title": "Quantitative Reasoning",
+      "minutes": 11,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "gmat-q1",
+          "type": "choice",
+          "prompt": "If $3^{x} \\cdot 9^{x+1} = 3^{14}$, what is $x$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\frac{14}{3}$"
+            },
+            {
+              "id": "b",
+              "text": "$5$"
+            },
+            {
+              "id": "c",
+              "text": "$4$"
+            },
+            {
+              "id": "d",
+              "text": "$6$"
+            },
+            {
+              "id": "e",
+              "text": "$3$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "$3^{x} \\cdot 3^{2x+2} = 3^{3x+2}$, so $3x + 2 = 14$."
+        },
+        {
+          "id": "gmat-q2",
+          "type": "choice",
+          "prompt": "A store marks up an item 40% over cost, then sells it at a 10% discount off the marked price. What is its profit as a percent of cost?",
+          "options": [
+            {
+              "id": "a",
+              "text": "26%"
+            },
+            {
+              "id": "b",
+              "text": "36%"
+            },
+            {
+              "id": "c",
+              "text": "4%"
+            },
+            {
+              "id": "d",
+              "text": "30%"
+            },
+            {
+              "id": "e",
+              "text": "50%"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "$1.4 \\times 0.9 = 1.26$."
+        },
+        {
+          "id": "gmat-q3",
+          "type": "choice",
+          "prompt": "How many integers from 1 to 100 inclusive are divisible by 4 or 6?",
+          "options": [
+            {
+              "id": "a",
+              "text": "33"
+            },
+            {
+              "id": "b",
+              "text": "50"
+            },
+            {
+              "id": "c",
+              "text": "16"
+            },
+            {
+              "id": "d",
+              "text": "41"
+            },
+            {
+              "id": "e",
+              "text": "25"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "$25 + 16 - 8 = 33$ (multiples of 12 counted twice)."
+        },
+        {
+          "id": "gmat-q4",
+          "type": "choice",
+          "prompt": "Car A leaves at 9:00 driving 60 km/h. Car B leaves the same place at 10:00 on the same road at 80 km/h. At what time does B catch A?",
+          "options": [
+            {
+              "id": "a",
+              "text": "12:00 noon"
+            },
+            {
+              "id": "b",
+              "text": "12:30 p.m."
+            },
+            {
+              "id": "c",
+              "text": "2:00 p.m."
+            },
+            {
+              "id": "d",
+              "text": "1:00 p.m."
+            },
+            {
+              "id": "e",
+              "text": "11:30 a.m."
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "A leads by 60 km; B gains 20 km/h, so 3 hours after 10:00."
+        }
+      ]
+    },
+    {
+      "id": "verbal",
+      "title": "Verbal Reasoning",
+      "minutes": 9,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "gmat-q5",
+          "type": "choice",
+          "prompt": "A city replaced its overnight bus routes with an on-demand shuttle. In the first year, late-night ridership rose 30%. The transport director concluded that the shuttle serves late-night travellers better than the buses did.\n\nWhich of the following, if true, most weakens the director's conclusion?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The shuttle uses electric vehicles."
+            },
+            {
+              "id": "b",
+              "text": "Shuttle drivers earn slightly more than bus drivers."
+            },
+            {
+              "id": "c",
+              "text": "Some riders prefer fixed routes because they are predictable."
+            },
+            {
+              "id": "d",
+              "text": "The shuttle costs more per rider than the buses did."
+            },
+            {
+              "id": "e",
+              "text": "In the same year, the city's main late-night employer added a new shift, and overnight ridership on every transit mode rose about 30%."
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1,
+          "explanation": "If ridership rose equally everywhere, the shuttle itself may not explain the rise."
+        },
+        {
+          "id": "gmat-q6",
+          "type": "choice",
+          "prompt": "Doctors at a clinic found that patients who used a step-counting app lost more weight than those who did not. The clinic plans to recommend the app to all patients to help them lose weight.\n\nThe plan assumes which of the following?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The app is free to download."
+            },
+            {
+              "id": "b",
+              "text": "Using the app, not some difference between those who chose it and those who didn't, led to the extra weight loss."
+            },
+            {
+              "id": "c",
+              "text": "All patients own a smartphone already."
+            },
+            {
+              "id": "d",
+              "text": "Weight loss is the clinic's main goal."
+            },
+            {
+              "id": "e",
+              "text": "Step counting is more accurate than calorie counting."
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Self-selection is the gap: motivated patients may both choose the app and lose more weight."
+        },
+        {
+          "id": "gmat-q7",
+          "type": "choice",
+          "prompt": "The passage suggests that, according to the field studies, managers automate mainly to",
+          "options": [
+            {
+              "id": "a",
+              "text": "reduce variation that disrupts later steps"
+            },
+            {
+              "id": "b",
+              "text": "cut wage costs"
+            },
+            {
+              "id": "c",
+              "text": "speed up hiring"
+            },
+            {
+              "id": "d",
+              "text": "make products more complex"
+            },
+            {
+              "id": "e",
+              "text": "comply with regulation"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "stimulus": "gm-rc"
+        },
+        {
+          "id": "gmat-q8",
+          "type": "choice",
+          "prompt": "The author would most likely agree that",
+          "options": [
+            {
+              "id": "a",
+              "text": "machines are always more reliable than workers"
+            },
+            {
+              "id": "b",
+              "text": "field studies are less useful than models"
+            },
+            {
+              "id": "c",
+              "text": "production chains are becoming simpler"
+            },
+            {
+              "id": "d",
+              "text": "wages have no effect on automation"
+            },
+            {
+              "id": "e",
+              "text": "the cost comparison model leaves out an important factor"
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1,
+          "stimulus": "gm-rc"
+        }
+      ]
+    },
+    {
+      "id": "di",
+      "title": "Data Insights",
+      "minutes": 9,
+      "calculator": "basic",
+      "questions": [
+        {
+          "id": "gmat-q9",
+          "type": "choice",
+          "prompt": "Data sufficiency. Is the integer $n$ even?\n\n(1) $n^2 + n$ is even.\n\n(2) $3n$ is even.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Statement (1) alone is sufficient, but statement (2) alone is not."
+            },
+            {
+              "id": "b",
+              "text": "Statement (2) alone is sufficient, but statement (1) alone is not."
+            },
+            {
+              "id": "c",
+              "text": "Both statements together are sufficient, but neither alone is."
+            },
+            {
+              "id": "d",
+              "text": "Each statement alone is sufficient."
+            },
+            {
+              "id": "e",
+              "text": "The statements together are not sufficient."
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "(1) is true for every integer, so it tells you nothing. (2) $3n$ even forces $n$ even. So (2) alone."
+        },
+        {
+          "id": "gmat-q10",
+          "type": "choice",
+          "prompt": "Data sufficiency. What is the value of $x + y$?\n\n(1) $2x + 2y = 18$.\n\n(2) $x - y = 3$.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Statement (1) alone is sufficient, but statement (2) alone is not."
+            },
+            {
+              "id": "b",
+              "text": "Statement (2) alone is sufficient, but statement (1) alone is not."
+            },
+            {
+              "id": "c",
+              "text": "Both statements together are sufficient, but neither alone is."
+            },
+            {
+              "id": "d",
+              "text": "Each statement alone is sufficient."
+            },
+            {
+              "id": "e",
+              "text": "The statements together are not sufficient."
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "(1) gives $x + y = 9$ directly; (2) alone does not fix the sum."
+        },
+        {
+          "id": "gmat-q11",
+          "type": "choice",
+          "prompt": "Data sufficiency. A rectangle has area 24. What is its perimeter?\n\n(1) Its length is 2 more than its width.\n\n(2) Its diagonal is $2\\sqrt{13}$.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Statement (1) alone is sufficient, but statement (2) alone is not."
+            },
+            {
+              "id": "b",
+              "text": "Statement (2) alone is sufficient, but statement (1) alone is not."
+            },
+            {
+              "id": "c",
+              "text": "Both statements together are sufficient, but neither alone is."
+            },
+            {
+              "id": "d",
+              "text": "Each statement alone is sufficient."
+            },
+            {
+              "id": "e",
+              "text": "The statements together are not sufficient."
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "(1): $w(w+2) = 24$ gives $w = 4$, perimeter 20. (2): $l^2 + w^2 = 52$ and $lw = 24$ give $(l + w)^2 = 100$, so perimeter 20. Each alone works."
+        },
+        {
+          "id": "gmat-q12",
+          "type": "choice",
+          "prompt": "Table analysis. Select every statement that is true based on the table.",
+          "options": [
+            {
+              "id": "a",
+              "text": "East has the highest revenue per store."
+            },
+            {
+              "id": "b",
+              "text": "South has the most stores and the most revenue."
+            },
+            {
+              "id": "c",
+              "text": "Total revenue is over \\$130 million."
+            },
+            {
+              "id": "d",
+              "text": "West's revenue is more than North's."
+            }
+          ],
+          "answer": [
+            "a",
+            "b"
+          ],
+          "multiple": true,
+          "points": 1,
+          "stimulus": "tab",
+          "explanation": "Total revenue is \\$123m; West \\$27m < North \\$30m."
+        }
+      ]
+    }
+  ]
+}

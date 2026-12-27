@@ -1,0 +1,467 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.mcat.practice",
+  "title": "MCAT: all four sections",
+  "subject": "Mixed",
+  "level": "MCAT",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Chemical and Physical Foundations, Critical Analysis and Reasoning Skills, Biological and Biochemical Foundations, and Psychological, Social and Biological Foundations, with passage sets and discrete questions.",
+  "curriculum": "MCAT",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "AAMC",
+    "name": "What's on the MCAT Exam? content outline",
+    "version": "current four-section exam",
+    "url": "https://students-residents.aamc.org/whats-mcat-exam/publication-chapters/whats-mcat-exam",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Four answer choices. No calculator, as on the real exam; numbers are chosen to work by hand.",
+  "tags": [
+    "chemistry",
+    "physics",
+    "biochemistry",
+    "biology",
+    "psychology",
+    "sociology",
+    "CARS"
+  ],
+  "stimuli": [
+    {
+      "id": "cp",
+      "body": "A student studies a buffer made by mixing 0.10 mol of a weak acid HA ($pK_a = 4.8$) with 0.10 mol of its sodium salt NaA in 1.0 L of water. She then adds 0.020 mol of HCl and measures the pH again.",
+      "title": "Passage 1"
+    },
+    {
+      "id": "cars",
+      "body": "Museums are often praised for preserving objects, but preservation is only half of what they do. The other half is selection. Every collection reflects choices about what was worth keeping, and those choices tell us as much about the collectors as about the past. A gallery of medieval armour, for instance, may say little about how most medieval people lived, since most of them never owned armour; it says a great deal about which objects later collectors found glamorous. To read a museum well, then, a visitor must look not only at what is displayed but at what is missing.",
+      "title": "Passage 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cp",
+      "title": "Chemical and Physical Foundations",
+      "minutes": 8,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "mcat-q1",
+          "type": "choice",
+          "prompt": "What was the pH of the buffer before HCl was added?",
+          "options": [
+            {
+              "id": "a",
+              "text": "9.2"
+            },
+            {
+              "id": "b",
+              "text": "2.4"
+            },
+            {
+              "id": "c",
+              "text": "7.0"
+            },
+            {
+              "id": "d",
+              "text": "4.8"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "stimulus": "cp"
+        },
+        {
+          "id": "mcat-q2",
+          "type": "choice",
+          "prompt": "After the HCl is added, the pH is closest to",
+          "options": [
+            {
+              "id": "a",
+              "text": "5.0"
+            },
+            {
+              "id": "b",
+              "text": "4.8"
+            },
+            {
+              "id": "c",
+              "text": "3.8"
+            },
+            {
+              "id": "d",
+              "text": "4.6"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "stimulus": "cp",
+          "explanation": "$[A^-] = 0.08$, $[HA] = 0.12$: pH $= 4.8 + \\log(2/3) \\approx 4.62$."
+        },
+        {
+          "id": "mcat-q3",
+          "type": "choice",
+          "prompt": "A 2.0 kg object moving at 3.0 m/s is brought to rest over 0.50 s. The average force on it has magnitude",
+          "options": [
+            {
+              "id": "a",
+              "text": "12 N"
+            },
+            {
+              "id": "b",
+              "text": "24 N"
+            },
+            {
+              "id": "c",
+              "text": "6 N"
+            },
+            {
+              "id": "d",
+              "text": "3 N"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "$F = \\Delta p / \\Delta t = 6 / 0.5 = 12$ N."
+        },
+        {
+          "id": "mcat-q4",
+          "type": "choice",
+          "prompt": "Which change increases the rate of a reaction without changing its equilibrium constant?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Adding a catalyst"
+            },
+            {
+              "id": "b",
+              "text": "Changing the solvent's polarity"
+            },
+            {
+              "id": "c",
+              "text": "Raising the temperature"
+            },
+            {
+              "id": "d",
+              "text": "Adding more product"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "cars",
+      "title": "Critical Analysis and Reasoning Skills",
+      "minutes": 5,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "mcat-q5",
+          "type": "choice",
+          "prompt": "The author's main point is that",
+          "options": [
+            {
+              "id": "a",
+              "text": "preservation matters more than selection"
+            },
+            {
+              "id": "b",
+              "text": "museum collections reflect the choices of collectors as well as the past"
+            },
+            {
+              "id": "c",
+              "text": "armour was common in medieval life"
+            },
+            {
+              "id": "d",
+              "text": "museums should stop collecting armour"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "stimulus": "cars"
+        },
+        {
+          "id": "mcat-q6",
+          "type": "choice",
+          "prompt": "The example of medieval armour is used to show that",
+          "options": [
+            {
+              "id": "a",
+              "text": "armour is hard to preserve"
+            },
+            {
+              "id": "b",
+              "text": "most visitors dislike armour"
+            },
+            {
+              "id": "c",
+              "text": "collectors always choose fairly"
+            },
+            {
+              "id": "d",
+              "text": "displayed objects can give a skewed picture of ordinary life"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "stimulus": "cars"
+        },
+        {
+          "id": "mcat-q7",
+          "type": "choice",
+          "prompt": "Which new finding would most challenge the author's view?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Some museums lack storage space"
+            },
+            {
+              "id": "b",
+              "text": "Visitors spend more time at popular exhibits"
+            },
+            {
+              "id": "c",
+              "text": "A gallery adds more armour"
+            },
+            {
+              "id": "d",
+              "text": "A museum's holdings closely match a careful survey of what ordinary people owned"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "stimulus": "cars"
+        }
+      ]
+    },
+    {
+      "id": "bb",
+      "title": "Biological and Biochemical Foundations",
+      "minutes": 8,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "mcat-q8",
+          "type": "choice",
+          "prompt": "Which amino acid has a side chain that is positively charged at physiological pH?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Serine"
+            },
+            {
+              "id": "b",
+              "text": "Leucine"
+            },
+            {
+              "id": "c",
+              "text": "Aspartate"
+            },
+            {
+              "id": "d",
+              "text": "Lysine"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mcat-q9",
+          "type": "choice",
+          "prompt": "A competitive inhibitor changes an enzyme's kinetics by",
+          "options": [
+            {
+              "id": "a",
+              "text": "lowering $V_{max}$ and leaving $K_m$ unchanged"
+            },
+            {
+              "id": "b",
+              "text": "lowering both $K_m$ and $V_{max}$"
+            },
+            {
+              "id": "c",
+              "text": "raising $V_{max}$"
+            },
+            {
+              "id": "d",
+              "text": "raising the apparent $K_m$ while leaving $V_{max}$ unchanged"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mcat-q10",
+          "type": "choice",
+          "prompt": "Where in the cell does the citric acid cycle take place in eukaryotes?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Inner mitochondrial membrane"
+            },
+            {
+              "id": "b",
+              "text": "Mitochondrial matrix"
+            },
+            {
+              "id": "c",
+              "text": "Endoplasmic reticulum"
+            },
+            {
+              "id": "d",
+              "text": "Cytosol"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mcat-q11",
+          "type": "choice",
+          "prompt": "A mutation changes a codon from UAU to UAA. This is a",
+          "options": [
+            {
+              "id": "a",
+              "text": "nonsense mutation"
+            },
+            {
+              "id": "b",
+              "text": "frameshift mutation"
+            },
+            {
+              "id": "c",
+              "text": "silent mutation"
+            },
+            {
+              "id": "d",
+              "text": "missense mutation"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "UAA is a stop codon."
+        }
+      ]
+    },
+    {
+      "id": "ps",
+      "title": "Psychological, Social and Biological Foundations",
+      "minutes": 5,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "mcat-q12",
+          "type": "choice",
+          "prompt": "A student studies better after being praised for effort. Praise here acts as",
+          "options": [
+            {
+              "id": "a",
+              "text": "positive punishment"
+            },
+            {
+              "id": "b",
+              "text": "extinction"
+            },
+            {
+              "id": "c",
+              "text": "positive reinforcement"
+            },
+            {
+              "id": "d",
+              "text": "negative reinforcement"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mcat-q13",
+          "type": "choice",
+          "prompt": "Believing that one's own success comes from skill while others' success comes from luck is an example of",
+          "options": [
+            {
+              "id": "a",
+              "text": "the bystander effect"
+            },
+            {
+              "id": "b",
+              "text": "groupthink"
+            },
+            {
+              "id": "c",
+              "text": "self-serving bias"
+            },
+            {
+              "id": "d",
+              "text": "cognitive dissonance"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mcat-q14",
+          "type": "choice",
+          "prompt": "Which part of the brain is most associated with forming new long-term declarative memories?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Occipital lobe"
+            },
+            {
+              "id": "b",
+              "text": "Cerebellum"
+            },
+            {
+              "id": "c",
+              "text": "Hippocampus"
+            },
+            {
+              "id": "d",
+              "text": "Medulla"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

@@ -132,6 +132,15 @@ class Section:
         answer = [ids[opts.index(str(correct))]]
         return self._q({"type": "choice", "prompt": prompt, "options": options, "answer": answer}, stimulus, explanation, points)
 
+    def mc_fixed(self, prompt, options: list, correct, explanation=None, points=1, stimulus=None):
+        """Single-answer choice with options in a set order (GRE quantity comparison, data sufficiency, NO CHANGE)."""
+        opts = [str(o) for o in options]
+        if len(set(opts)) != len(opts) or str(correct) not in opts:
+            raise ValueError(f"bad fixed options in: {prompt[:60]}")
+        ids = "abcdefgh"
+        q = {"type": "choice", "prompt": prompt, "options": [{"id": ids[i], "text": t} for i, t in enumerate(opts)], "answer": [ids[opts.index(str(correct))]]}
+        return self._q(q, stimulus, explanation, points)
+
     def multi(self, prompt, correct: list, wrong: list, explanation=None, points=1, stimulus=None):
         opts = [str(c) for c in correct] + [str(w) for w in wrong]
         if len(set(opts)) != len(opts):

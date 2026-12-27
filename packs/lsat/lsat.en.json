@@ -1,0 +1,281 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.lsat.practice",
+  "title": "LSAT: Logical Reasoning and Reading Comprehension",
+  "subject": "Reasoning",
+  "level": "LSAT",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Logical Reasoning (flaws, assumptions, strengthen and weaken, inference) and Reading Comprehension, in the post-2024 format without logic games.",
+  "curriculum": "LSAT",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "LSAC",
+    "name": "LSAT format (since August 2024)",
+    "version": "two Logical Reasoning sections, one Reading Comprehension; no logic games",
+    "url": "https://www.lsac.org/lsat/lsat-changes-coming-august-2024",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Five answer choices. Pick the best answer even when more than one seems possible.",
+  "tags": [
+    "logical reasoning",
+    "reading comprehension",
+    "flaws",
+    "assumptions"
+  ],
+  "stimuli": [
+    {
+      "id": "ls-rc",
+      "body": "Legal historians often describe the jury as a check on the power of judges. Yet in its early forms, the jury was something closer to a body of witnesses. Jurors were drawn from the neighbourhood precisely because they were expected to know the parties and the events already, and they were asked to report what they knew rather than to weigh evidence presented by others. Only gradually, as communities grew and fewer jurors had personal knowledge of disputes, did the jury come to be seen as a panel of impartial strangers. The modern rule that a juror with prior knowledge of a case may be excused thus reverses the institution's original logic.",
+      "title": "Passage"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lr",
+      "title": "Logical Reasoning",
+      "minutes": 12,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "lsat-q1",
+          "type": "choice",
+          "prompt": "Every apprentice at the bakery has completed the safety course. Marisol has completed the safety course. So Marisol must be an apprentice at the bakery.\n\nThe reasoning is flawed because it",
+          "options": [
+            {
+              "id": "a",
+              "text": "confuses a cause with an effect"
+            },
+            {
+              "id": "b",
+              "text": "generalises from a single case"
+            },
+            {
+              "id": "c",
+              "text": "treats a condition required of apprentices as if it were enough to make someone an apprentice"
+            },
+            {
+              "id": "d",
+              "text": "assumes what it sets out to prove in a premise"
+            },
+            {
+              "id": "e",
+              "text": "relies on the testimony of an interested party"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "All apprentices took the course; that doesn't mean everyone who took it is an apprentice."
+        },
+        {
+          "id": "lsat-q2",
+          "type": "choice",
+          "prompt": "Columnist: The town should not build the proposed parking garage. Garages encourage people to drive downtown, and more driving downtown means more congestion.\n\nWhich of the following is an assumption on which the columnist's argument depends?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Congestion downtown is worse than anywhere else in town."
+            },
+            {
+              "id": "b",
+              "text": "No other town has built a parking garage."
+            },
+            {
+              "id": "c",
+              "text": "The extra congestion would outweigh whatever benefits the garage brings."
+            },
+            {
+              "id": "d",
+              "text": "Public transit downtown is already crowded."
+            },
+            {
+              "id": "e",
+              "text": "Most residents oppose the garage."
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "To go from 'more congestion' to 'should not build', the argument needs the congestion cost to outweigh the benefits."
+        },
+        {
+          "id": "lsat-q3",
+          "type": "choice",
+          "prompt": "A study found that houses with smoke alarms had fewer fire deaths than houses without them. Researchers concluded that smoke alarms reduce fire deaths.\n\nWhich of the following, if true, most strengthens the conclusion?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Fire deaths have fallen nationwide."
+            },
+            {
+              "id": "b",
+              "text": "Most fires start in kitchens."
+            },
+            {
+              "id": "c",
+              "text": "Among houses that were otherwise similar in age, wiring and occupants, those with working alarms still had fewer fire deaths."
+            },
+            {
+              "id": "d",
+              "text": "Smoke alarms are inexpensive."
+            },
+            {
+              "id": "e",
+              "text": "Some houses with alarms had disabled them."
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Ruling out other differences between the two groups supports the causal claim."
+        },
+        {
+          "id": "lsat-q4",
+          "type": "choice",
+          "prompt": "If the museum extends its hours, it will hire more guards. If it hires more guards, its budget will rise. The museum's budget will not rise.\n\nWhich of the following must be true?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The budget will fall."
+            },
+            {
+              "id": "b",
+              "text": "The museum will hire fewer guards."
+            },
+            {
+              "id": "c",
+              "text": "The museum will not extend its hours."
+            },
+            {
+              "id": "d",
+              "text": "The museum will hire more guards."
+            },
+            {
+              "id": "e",
+              "text": "The museum will cut its hours."
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Contrapositive chain: no budget rise, so no new guards, so no extended hours."
+        }
+      ]
+    },
+    {
+      "id": "rc",
+      "title": "Reading Comprehension",
+      "minutes": 6,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "lsat-q5",
+          "type": "choice",
+          "prompt": "Which of the following best states the main point of the passage?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Early jurors were often biased against defendants."
+            },
+            {
+              "id": "b",
+              "text": "Juries have always been a check on judges."
+            },
+            {
+              "id": "c",
+              "text": "Communities grew because of changes to the jury."
+            },
+            {
+              "id": "d",
+              "text": "The jury's role shifted from supplying local knowledge to judging evidence impartially."
+            },
+            {
+              "id": "e",
+              "text": "Modern courts should prefer jurors who know the parties."
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "stimulus": "ls-rc"
+        },
+        {
+          "id": "lsat-q6",
+          "type": "choice",
+          "prompt": "The author's attitude toward the description of the jury as a check on judges is best described as",
+          "options": [
+            {
+              "id": "a",
+              "text": "complete agreement"
+            },
+            {
+              "id": "b",
+              "text": "amusement"
+            },
+            {
+              "id": "c",
+              "text": "indifference"
+            },
+            {
+              "id": "d",
+              "text": "a qualification that it overlooks the jury's earlier character"
+            },
+            {
+              "id": "e",
+              "text": "outright rejection"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "stimulus": "ls-rc"
+        },
+        {
+          "id": "lsat-q7",
+          "type": "choice",
+          "prompt": "According to the passage, which development helped change how the jury was seen?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Juries became larger."
+            },
+            {
+              "id": "b",
+              "text": "Judges gained new powers."
+            },
+            {
+              "id": "c",
+              "text": "Jurors were paid for their service."
+            },
+            {
+              "id": "d",
+              "text": "Witnesses were banned from court."
+            },
+            {
+              "id": "e",
+              "text": "Fewer jurors had personal knowledge of disputes as communities grew."
+            }
+          ],
+          "answer": [
+            "e"
+          ],
+          "points": 1,
+          "stimulus": "ls-rc"
+        }
+      ]
+    }
+  ]
+}
