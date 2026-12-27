@@ -2,12 +2,46 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react-swc';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { createHash } from 'node:crypto';
+import type { Plugin } from 'vite';
+
+/**
+ * A Content Security Policy for the built site (GitHub Pages can't send
+ * headers, so it goes in a meta tag). Packs are untrusted content, so this is
+ * a second wall behind the sanitiser: no script but our own files and the
+ * pinned pre-paint snippet, no requests except to our origin and the Python
+ * CDN, no remote images. Build only: the dev server injects inline scripts.
+ */
+function contentSecurityPolicy(): Plugin {
+  return {
+    name: 'exam-player-csp',
+    apply: 'build',
+    transformIndexHtml(html) {
+      const hashes = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => `'sha256-${createHash('sha256').update(m[1]).digest('base64')}'`);
+      const csp = [
+        "default-src 'self'",
+        `script-src 'self' ${hashes.join(' ')} https://cdn.jsdelivr.net 'wasm-unsafe-eval'`,
+        "style-src 'self' 'unsafe-inline'",
+        "img-src 'self' data: blob:",
+        "font-src 'self' data:",
+        "connect-src 'self' https://cdn.jsdelivr.net",
+        "worker-src 'self' blob:",
+        "media-src 'self' data: blob:",
+        "object-src 'none'",
+        "base-uri 'self'",
+        "form-action 'none'",
+      ].join('; ');
+      return html.replace('<meta charset="UTF-8" />', `<meta charset="UTF-8" />\n    <meta http-equiv="Content-Security-Policy" content="${csp}" />`);
+    },
+  };
+}
 
 // base './' + hash routing: the build works from any folder or domain
 // (GitHub Pages, a school server, a USB stick opened over http).
 export default defineConfig({
   base: './',
   plugins: [
+    contentSecurityPolicy(),
     react(),
     tailwindcss(),
     VitePWA({
