@@ -1,0 +1,178 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.intro-programming",
+  "title": "Introduction to programming (Python)",
+  "subject": "Computer science",
+  "level": "First-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Variables, control flow, functions, strings, lists and dictionaries, recursion and simple classes, with code run in the browser.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "6.0001 Introduction to Computer Science and Programming in Python (course outline used as a reference syllabus)",
+    "version": "Fall 2016",
+    "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Code runs on this device in Python.",
+  "tags": [
+    "python",
+    "functions",
+    "loops",
+    "recursion",
+    "dictionaries"
+  ],
+  "sections": [
+    {
+      "id": "read",
+      "title": "Reading code",
+      "minutes": 10,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "ip-q1",
+          "type": "text",
+          "prompt": "What does this print?\n\n```python\nxs = [3, 1, 2]\nxs.sort()\nprint(xs[-1] * 2)\n```",
+          "accept": [
+            "6"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ip-q2",
+          "type": "text",
+          "prompt": "What does this print?\n\n```python\ndef f(n):\n    return 1 if n <= 1 else n * f(n - 1)\nprint(f(5))\n```",
+          "accept": [
+            "120"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ip-q3",
+          "type": "choice",
+          "prompt": "What is the value of `'banana'.count('an')`?",
+          "options": [
+            {
+              "id": "a",
+              "text": "0"
+            },
+            {
+              "id": "b",
+              "text": "3"
+            },
+            {
+              "id": "c",
+              "text": "1"
+            },
+            {
+              "id": "d",
+              "text": "2"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Writing code",
+      "minutes": 30,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "ip-q4",
+          "type": "code",
+          "language": "python",
+          "prompt": "Write `word_counts(text)` that returns a dict mapping each lowercase word to how many times it appears. Words are separated by spaces; ignore case.",
+          "starter": "def word_counts(text):\n    # your code here\n    pass\n",
+          "tests": [
+            {
+              "name": "counts repeats",
+              "code": "assert word_counts('the cat the hat') == {'the': 2, 'cat': 1, 'hat': 1}"
+            },
+            {
+              "name": "ignores case",
+              "code": "assert word_counts('Go go GO') == {'go': 3}"
+            },
+            {
+              "name": "empty text",
+              "code": "assert word_counts('') == {}",
+              "hidden": true
+            },
+            {
+              "name": "extra spaces",
+              "code": "assert word_counts('  a  b a ') == {'a': 2, 'b': 1}",
+              "hidden": true
+            }
+          ],
+          "solution": "def word_counts(text):\n    counts = {}\n    for w in text.lower().split():\n        counts[w] = counts.get(w, 0) + 1\n    return counts\n",
+          "points": 4
+        },
+        {
+          "id": "ip-q5",
+          "type": "code",
+          "language": "python",
+          "prompt": "Write `flatten(xs)` that takes a list that may contain nested lists and returns one flat list of all the non-list items, in order. Use recursion.",
+          "starter": "def flatten(xs):\n    # your code here\n    pass\n",
+          "tests": [
+            {
+              "name": "one level",
+              "code": "assert flatten([1, [2, 3], 4]) == [1, 2, 3, 4]"
+            },
+            {
+              "name": "deep nesting",
+              "code": "assert flatten([[[1]], [2, [3, [4]]]]) == [1, 2, 3, 4]"
+            },
+            {
+              "name": "empty lists",
+              "code": "assert flatten([[], [[]], 5]) == [5]",
+              "hidden": true
+            },
+            {
+              "name": "keeps strings whole",
+              "code": "assert flatten(['ab', ['cd']]) == ['ab', 'cd']",
+              "hidden": true
+            }
+          ],
+          "solution": "def flatten(xs):\n    out = []\n    for x in xs:\n        if isinstance(x, list):\n            out.extend(flatten(x))\n        else:\n            out.append(x)\n    return out\n",
+          "points": 4
+        },
+        {
+          "id": "ip-q6",
+          "type": "code",
+          "language": "python",
+          "prompt": "Write a class `BankAccount` with a `balance` attribute starting at 0, a `deposit(amount)` method, and a `withdraw(amount)` method that raises `ValueError` if the amount is more than the balance.",
+          "starter": "class BankAccount:\n    # your code here\n    pass\n",
+          "tests": [
+            {
+              "name": "deposit and withdraw",
+              "code": "a = BankAccount()\na.deposit(50)\na.withdraw(20)\nassert a.balance == 30"
+            },
+            {
+              "name": "overdraw raises",
+              "code": "a = BankAccount()\ntry:\n    a.withdraw(1)\n    assert False, 'no error'\nexcept ValueError:\n    pass"
+            },
+            {
+              "name": "exact withdrawal",
+              "code": "a = BankAccount()\na.deposit(10)\na.withdraw(10)\nassert a.balance == 0",
+              "hidden": true
+            }
+          ],
+          "solution": "class BankAccount:\n    def __init__(self):\n        self.balance = 0\n\n    def deposit(self, amount):\n        self.balance += amount\n\n    def withdraw(self, amount):\n        if amount > self.balance:\n            raise ValueError('insufficient funds')\n        self.balance -= amount\n",
+          "points": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.classical-mechanics",
+  "title": "Classical mechanics (introductory)",
+  "subject": "Physics",
+  "level": "First-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Kinematics, Newton's laws, work and energy, momentum, rotation, angular momentum, gravitation and oscillations.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "8.01SC Classical Mechanics (course outline used as a reference syllabus)",
+    "version": "Fall 2016",
+    "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Use $g = 9.8$ m/s². A calculator is allowed.",
+  "tags": [
+    "Newton's laws",
+    "energy",
+    "momentum",
+    "rotation",
+    "oscillations"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "cm-q1",
+          "type": "numeric",
+          "prompt": "A block slides down a 30° incline with $\\mu_k = 0.20$. Find its acceleration to 3 significant figures.",
+          "answer": 3.2,
+          "tolerance": 0.01,
+          "unit": "m/s²",
+          "points": 1
+        },
+        {
+          "id": "cm-q2",
+          "type": "numeric",
+          "prompt": "A solid cylinder rolls without slipping from rest down a height of 5.0 m. Find its speed at the bottom, to 3 significant figures.",
+          "answer": 8.08,
+          "tolerance": 0.02,
+          "unit": "m/s",
+          "points": 1,
+          "explanation": "$mgh = \\tfrac12mv^2 + \\tfrac12\\cdot\\tfrac12mR^2\\cdot\\frac{v^2}{R^2}$, so $v = \\sqrt{4gh/3} \\approx 8.08$ m/s."
+        },
+        {
+          "id": "cm-q3",
+          "type": "numeric",
+          "prompt": "A 0.20 kg ball moving at 10 m/s bounces straight back at 8 m/s. Find the magnitude of the impulse.",
+          "answer": 3.6,
+          "tolerance": 0.01,
+          "unit": "N·s",
+          "points": 1
+        },
+        {
+          "id": "cm-q4",
+          "type": "numeric",
+          "prompt": "Find the period of a satellite in circular orbit 360 km above Earth's surface, in minutes. Use $G = 6.67\\times10^{-11}$, $M_E = 5.97\\times10^{24}$ kg, $R_E = 6.37\\times10^6$ m.",
+          "answer": 91.6,
+          "tolerance": 0.3,
+          "unit": "min",
+          "points": 1
+        },
+        {
+          "id": "cm-q5",
+          "type": "choice",
+          "prompt": "A physical pendulum is a uniform rod of length $L$ pivoted at one end. Its small-oscillation period is",
+          "options": [
+            {
+              "id": "a",
+              "text": "$2\\pi\\sqrt{\\dfrac{L}{g}}$"
+            },
+            {
+              "id": "b",
+              "text": "$2\\pi\\sqrt{\\dfrac{2L}{3g}}$"
+            },
+            {
+              "id": "c",
+              "text": "$2\\pi\\sqrt{\\dfrac{3L}{2g}}$"
+            },
+            {
+              "id": "d",
+              "text": "$2\\pi\\sqrt{\\dfrac{L}{2g}}$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$T = 2\\pi\\sqrt{I/(mgd)}$ with $I = \\frac13mL^2$, $d = L/2$."
+        },
+        {
+          "id": "cm-q6",
+          "type": "numeric",
+          "prompt": "A 3.0 kg mass moving at 4.0 m/s collides elastically head-on with a 1.0 kg mass at rest. Find the speed of the 1.0 kg mass afterwards.",
+          "answer": 6.0,
+          "unit": "m/s",
+          "points": 1,
+          "explanation": "$v_2 = \\frac{2m_1}{m_1 + m_2}u_1 = \\frac{6}{4}\\times4 = 6$ m/s."
+        },
+        {
+          "id": "cm-q7",
+          "type": "choice",
+          "prompt": "Which quantity is conserved for a planet in an elliptical orbit around a star (ignoring other bodies)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kinetic energy"
+            },
+            {
+              "id": "b",
+              "text": "Speed"
+            },
+            {
+              "id": "c",
+              "text": "Linear momentum of the planet"
+            },
+            {
+              "id": "d",
+              "text": "Angular momentum about the star"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

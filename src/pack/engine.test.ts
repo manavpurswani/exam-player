@@ -138,6 +138,10 @@ describe('auto marking', () => {
     expect(parseNumber('1,234.5')).toBe(1234.5);
     expect(parseNumber('-0,5')).toBe(-0.5);
     expect(Number.isNaN(parseNumber('12abc'))).toBe(true);
+    expect(parseNumber('$180,000')).toBe(180000);
+    expect(parseNumber('-£3.50')).toBe(-3.5);
+    expect(parseNumber('12 %')).toBe(12);
+    expect(Number.isNaN(parseNumber('$$5'))).toBe(true);
   });
 });
 

@@ -1,0 +1,168 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.macroeconomics",
+  "title": "Macroeconomics (intermediate)",
+  "subject": "Economics",
+  "level": "First or second-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "National accounts, the IS-LM model, the labour market and Phillips curve, open-economy macro, growth (Solow) and policy.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "14.02 Principles of Macroeconomics (course outline used as a reference syllabus)",
+    "version": "Spring 2023",
+    "url": "https://ocw.mit.edu/courses/14-02-principles-of-macroeconomics-spring-2023/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "GDP",
+    "IS-LM",
+    "Phillips curve",
+    "Solow model",
+    "exchange rates"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 45,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "ma-q1",
+          "type": "numeric",
+          "prompt": "If the marginal propensity to consume is 0.8, what is the simple spending multiplier?",
+          "answer": 5.000000000000001,
+          "tolerance": 1e-09,
+          "points": 1
+        },
+        {
+          "id": "ma-q2",
+          "type": "choice",
+          "prompt": "In the IS-LM model, an increase in government spending (money supply fixed) causes",
+          "options": [
+            {
+              "id": "a",
+              "text": "no change in output"
+            },
+            {
+              "id": "b",
+              "text": "both to fall"
+            },
+            {
+              "id": "c",
+              "text": "output and the interest rate to rise"
+            },
+            {
+              "id": "d",
+              "text": "output to rise and the interest rate to fall"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ma-q3",
+          "type": "choice",
+          "prompt": "In the Solow model with no technological progress, the steady state has",
+          "options": [
+            {
+              "id": "a",
+              "text": "constant capital and output per worker"
+            },
+            {
+              "id": "b",
+              "text": "zero investment"
+            },
+            {
+              "id": "c",
+              "text": "output per worker growing at the saving rate"
+            },
+            {
+              "id": "d",
+              "text": "falling capital per worker"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ma-q4",
+          "type": "numeric",
+          "prompt": "With $y = k^{1/3}$, saving rate 0.2, depreciation 0.05 and population growth 0.02, find steady-state capital per worker $k^*$ to 3 significant figures.",
+          "answer": 4.83,
+          "tolerance": 0.02,
+          "points": 1,
+          "explanation": "$sk^{1/3} = (\\delta + n)k$ gives $k^* = (s/(\\delta + n))^{3/2} \\approx 4.83$."
+        },
+        {
+          "id": "ma-q5",
+          "type": "choice",
+          "prompt": "Under a flexible exchange rate, a rise in domestic interest rates tends to",
+          "options": [
+            {
+              "id": "a",
+              "text": "leave the currency unchanged"
+            },
+            {
+              "id": "b",
+              "text": "depreciate the domestic currency"
+            },
+            {
+              "id": "c",
+              "text": "fix the currency's value"
+            },
+            {
+              "id": "d",
+              "text": "appreciate the domestic currency"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ma-q6",
+          "type": "choice",
+          "prompt": "An expectations-augmented Phillips curve implies that keeping unemployment below its natural rate leads to",
+          "options": [
+            {
+              "id": "a",
+              "text": "steadily rising inflation"
+            },
+            {
+              "id": "b",
+              "text": "deflation"
+            },
+            {
+              "id": "c",
+              "text": "permanently lower inflation"
+            },
+            {
+              "id": "d",
+              "text": "no change in inflation"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

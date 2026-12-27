@@ -1,0 +1,141 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.electricity-magnetism",
+  "title": "Electricity and magnetism",
+  "subject": "Physics",
+  "level": "First or second-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Electrostatics, Gauss's law, potential, capacitance, circuits, magnetic fields, induction and Maxwell's equations.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "8.02 Physics II: Electricity and Magnetism (course outline used as a reference syllabus)",
+    "version": "Spring 2007",
+    "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed. $k = 8.99\\times10^9$ N m²/C², $\\varepsilon_0 = 8.85\\times10^{-12}$ F/m, $\\mu_0 = 4\\pi\\times10^{-7}$ T m/A.",
+  "tags": [
+    "Gauss's law",
+    "potential",
+    "circuits",
+    "induction",
+    "Maxwell"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "em-q1",
+          "type": "numeric",
+          "prompt": "Find the electric field 0.30 m from a 2.0 µC point charge, in units of $10^5$ N/C, to 3 significant figures.",
+          "answer": 2.0,
+          "tolerance": 0.02,
+          "points": 1
+        },
+        {
+          "id": "em-q2",
+          "type": "choice",
+          "prompt": "Inside a uniformly charged solid sphere, the field at distance $r$ from the centre is proportional to",
+          "options": [
+            {
+              "id": "a",
+              "text": "$1/r$"
+            },
+            {
+              "id": "b",
+              "text": "$1/r^2$"
+            },
+            {
+              "id": "c",
+              "text": "$r^2$"
+            },
+            {
+              "id": "d",
+              "text": "$r$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "em-q3",
+          "type": "numeric",
+          "prompt": "A parallel-plate capacitor has plates of area 0.010 m² separated by 1.0 mm. Find its capacitance in pF, to 3 significant figures.",
+          "answer": 88.5,
+          "tolerance": 0.1,
+          "unit": "pF",
+          "points": 1
+        },
+        {
+          "id": "em-q4",
+          "type": "numeric",
+          "prompt": "Find the magnetic field 2.0 cm from a long straight wire carrying 5.0 A, in µT.",
+          "answer": 50.0,
+          "tolerance": 0.1,
+          "unit": "µT",
+          "points": 1
+        },
+        {
+          "id": "em-q5",
+          "type": "numeric",
+          "prompt": "A 0.20 m rod moves at 3.0 m/s perpendicular to a 0.50 T field. Find the induced emf.",
+          "answer": 0.30000000000000004,
+          "tolerance": 0.005,
+          "unit": "V",
+          "points": 1
+        },
+        {
+          "id": "em-q6",
+          "type": "choice",
+          "prompt": "Which of Maxwell's equations expresses that there are no magnetic monopoles?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\nabla\\cdot\\mathbf E = \\rho/\\varepsilon_0$"
+            },
+            {
+              "id": "b",
+              "text": "$\\nabla\\cdot\\mathbf B = 0$"
+            },
+            {
+              "id": "c",
+              "text": "$\\nabla\\times\\mathbf B = \\mu_0\\mathbf J$"
+            },
+            {
+              "id": "d",
+              "text": "$\\nabla\\times\\mathbf E = -\\partial\\mathbf B/\\partial t$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "em-q7",
+          "type": "numeric",
+          "prompt": "An RC circuit has $R = 2.0$ kΩ and $C = 50$ µF. Find the time for the capacitor to charge to 63% of its final voltage.",
+          "answer": 0.1,
+          "tolerance": 0.001,
+          "unit": "s",
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

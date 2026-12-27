@@ -1,0 +1,148 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.discrete-mathematics",
+  "title": "Discrete mathematics",
+  "subject": "Mathematics",
+  "level": "First-year university (computer science)",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Logic and proof, induction, number theory, counting, graphs and recurrences.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "6.042J Mathematics for Computer Science (course outline used as a reference syllabus)",
+    "version": "Fall 2010",
+    "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "No calculator.",
+  "tags": [
+    "logic",
+    "induction",
+    "modular arithmetic",
+    "combinatorics",
+    "graphs"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 45,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "dm-q1",
+          "type": "choice",
+          "prompt": "Which is logically equivalent to $\\neg(p \\to q)$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\neg p \\to \\neg q$"
+            },
+            {
+              "id": "b",
+              "text": "$p \\wedge \\neg q$"
+            },
+            {
+              "id": "c",
+              "text": "$\\neg p \\vee q$"
+            },
+            {
+              "id": "d",
+              "text": "$q \\to p$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "dm-q2",
+          "type": "numeric",
+          "prompt": "Find $7^{100} \\bmod 5$.",
+          "answer": 1,
+          "points": 1
+        },
+        {
+          "id": "dm-q3",
+          "type": "numeric",
+          "prompt": "Find $\\gcd(462, 1071)$.",
+          "answer": 21,
+          "points": 1
+        },
+        {
+          "id": "dm-q4",
+          "type": "numeric",
+          "prompt": "Find the inverse of 3 modulo 11 (a number between 0 and 10).",
+          "answer": 4,
+          "points": 1
+        },
+        {
+          "id": "dm-q5",
+          "type": "numeric",
+          "prompt": "How many bit strings of length 8 contain exactly three 1s?",
+          "answer": 56,
+          "points": 1
+        },
+        {
+          "id": "dm-q6",
+          "type": "numeric",
+          "prompt": "How many edges does the complete graph $K_7$ have?",
+          "answer": 21,
+          "points": 1
+        },
+        {
+          "id": "dm-q7",
+          "type": "choice",
+          "prompt": "A connected graph has an Euler circuit exactly when",
+          "options": [
+            {
+              "id": "a",
+              "text": "it has exactly two vertices of odd degree"
+            },
+            {
+              "id": "b",
+              "text": "it has no cycles"
+            },
+            {
+              "id": "c",
+              "text": "every vertex has degree 2"
+            },
+            {
+              "id": "d",
+              "text": "every vertex has even degree"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "dm-q8",
+          "type": "numeric",
+          "prompt": "$a_0 = 0$, $a_1 = 1$ and $a_n = a_{n-1} + 2a_{n-2}$. Find $a_{10}$.",
+          "answer": 341,
+          "points": 1,
+          "explanation": "Closed form $a_n = \\frac{2^n - (-1)^n}{3}$."
+        },
+        {
+          "id": "dm-q9",
+          "type": "numeric",
+          "prompt": "How many ways can 10 identical balls go into 4 distinct boxes?",
+          "answer": 286,
+          "points": 1,
+          "explanation": "Stars and bars: $\\binom{13}{3} = 286$."
+        }
+      ]
+    }
+  ]
+}

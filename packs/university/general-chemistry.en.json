@@ -1,0 +1,162 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.general-chemistry",
+  "title": "General chemistry",
+  "subject": "Chemistry",
+  "level": "First-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Atomic structure, bonding, thermodynamics, equilibrium, acid-base chemistry, electrochemistry and kinetics.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "5.111SC Principles of Chemical Science (course outline used as a reference syllabus)",
+    "version": "Fall 2014",
+    "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed. $R = 8.314$ J/(mol K), $F = 96\\,485$ C/mol.",
+  "tags": [
+    "atomic structure",
+    "bonding",
+    "thermodynamics",
+    "equilibrium",
+    "kinetics"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 45,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "gc-q1",
+          "type": "numeric",
+          "prompt": "Find the wavelength of the hydrogen emission line for $n = 3 \\to 2$, in nm, using $R_H = 1.097\\times10^7$ m⁻¹.",
+          "answer": 656,
+          "tolerance": 1,
+          "unit": "nm",
+          "points": 1
+        },
+        {
+          "id": "gc-q2",
+          "type": "choice",
+          "prompt": "How many unpaired electrons does a ground-state Fe atom have?",
+          "options": [
+            {
+              "id": "a",
+              "text": "6"
+            },
+            {
+              "id": "b",
+              "text": "2"
+            },
+            {
+              "id": "c",
+              "text": "0"
+            },
+            {
+              "id": "d",
+              "text": "4"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "[Ar]3d⁶4s²: four of the five d orbitals hold single electrons."
+        },
+        {
+          "id": "gc-q3",
+          "type": "choice",
+          "prompt": "Which molecule has a bond order of 3?",
+          "options": [
+            {
+              "id": "a",
+              "text": "O₂"
+            },
+            {
+              "id": "b",
+              "text": "B₂"
+            },
+            {
+              "id": "c",
+              "text": "F₂"
+            },
+            {
+              "id": "d",
+              "text": "N₂"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "MO theory gives bond orders N₂ 3, O₂ 2, F₂ 1 and B₂ 1."
+        },
+        {
+          "id": "gc-q4",
+          "type": "numeric",
+          "prompt": "A reaction has $\\Delta G^\\circ = -20.0$ kJ/mol at 298 K. Find $K$, to 3 significant figures, in units of $10^3$.",
+          "answer": 3.2,
+          "tolerance": 0.05,
+          "points": 1
+        },
+        {
+          "id": "gc-q5",
+          "type": "numeric",
+          "prompt": "A rate constant doubles when the temperature rises from 300 K to 310 K. Find the activation energy in kJ/mol, to 3 significant figures.",
+          "answer": 53.6,
+          "tolerance": 0.2,
+          "unit": "kJ/mol",
+          "points": 1
+        },
+        {
+          "id": "gc-q6",
+          "type": "numeric",
+          "prompt": "Find $\\Delta G^\\circ$ for a cell with $E^\\circ = 1.10$ V and $n = 2$, in kJ/mol, to 3 significant figures.",
+          "answer": -212,
+          "tolerance": 1,
+          "unit": "kJ/mol",
+          "points": 1
+        },
+        {
+          "id": "gc-q7",
+          "type": "choice",
+          "prompt": "Which has the largest lattice energy?",
+          "options": [
+            {
+              "id": "a",
+              "text": "NaCl"
+            },
+            {
+              "id": "b",
+              "text": "KBr"
+            },
+            {
+              "id": "c",
+              "text": "MgO"
+            },
+            {
+              "id": "d",
+              "text": "CsI"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Small ions with charges ±2."
+        }
+      ]
+    }
+  ]
+}

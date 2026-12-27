@@ -1,0 +1,231 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.psychology",
+  "title": "Introduction to psychology",
+  "subject": "Psychology",
+  "level": "First-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Research methods, neuroscience, perception, learning, memory, development, social psychology and mental health.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "9.00SC Introduction to Psychology (course outline used as a reference syllabus)",
+    "version": "Fall 2011",
+    "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Choose the best answer.",
+  "tags": [
+    "research methods",
+    "learning",
+    "memory",
+    "social psychology"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 25,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "psy-q1",
+          "type": "choice",
+          "prompt": "Researchers randomly assign participants to a caffeine or placebo group and measure reaction time. Reaction time is the",
+          "options": [
+            {
+              "id": "a",
+              "text": "control group"
+            },
+            {
+              "id": "b",
+              "text": "independent variable"
+            },
+            {
+              "id": "c",
+              "text": "confound"
+            },
+            {
+              "id": "d",
+              "text": "dependent variable"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q2",
+          "type": "choice",
+          "prompt": "A correlation of $r = -0.8$ between hours of sleep loss and test score means",
+          "options": [
+            {
+              "id": "a",
+              "text": "a weak relationship"
+            },
+            {
+              "id": "b",
+              "text": "no relationship"
+            },
+            {
+              "id": "c",
+              "text": "a strong negative linear relationship"
+            },
+            {
+              "id": "d",
+              "text": "sleep loss causes low scores"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q3",
+          "type": "choice",
+          "prompt": "In classical conditioning, a tone that comes to produce salivation after being paired with food is the",
+          "options": [
+            {
+              "id": "a",
+              "text": "unconditioned response"
+            },
+            {
+              "id": "b",
+              "text": "unconditioned stimulus"
+            },
+            {
+              "id": "c",
+              "text": "conditioned stimulus"
+            },
+            {
+              "id": "d",
+              "text": "neutral response"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q4",
+          "type": "choice",
+          "prompt": "Forgetting old information because new learning interferes with it is",
+          "options": [
+            {
+              "id": "a",
+              "text": "proactive interference"
+            },
+            {
+              "id": "b",
+              "text": "retroactive interference"
+            },
+            {
+              "id": "c",
+              "text": "repression"
+            },
+            {
+              "id": "d",
+              "text": "decay"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q5",
+          "type": "choice",
+          "prompt": "Piaget's stage in which children understand conservation is the",
+          "options": [
+            {
+              "id": "a",
+              "text": "formal operational stage"
+            },
+            {
+              "id": "b",
+              "text": "concrete operational stage"
+            },
+            {
+              "id": "c",
+              "text": "preoperational stage"
+            },
+            {
+              "id": "d",
+              "text": "sensorimotor stage"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q6",
+          "type": "choice",
+          "prompt": "The bystander effect describes",
+          "options": [
+            {
+              "id": "a",
+              "text": "obedience to authority"
+            },
+            {
+              "id": "b",
+              "text": "conformity to group norms"
+            },
+            {
+              "id": "c",
+              "text": "people being less likely to help when others are present"
+            },
+            {
+              "id": "d",
+              "text": "people helping more in groups"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "psy-q7",
+          "type": "choice",
+          "prompt": "A double-blind study is one in which",
+          "options": [
+            {
+              "id": "a",
+              "text": "participants rate each other"
+            },
+            {
+              "id": "b",
+              "text": "neither participants nor experimenters know who receives the treatment"
+            },
+            {
+              "id": "c",
+              "text": "the study is repeated twice"
+            },
+            {
+              "id": "d",
+              "text": "two groups get the treatment"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

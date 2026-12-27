@@ -1,0 +1,176 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.microeconomics",
+  "title": "Microeconomics (intermediate)",
+  "subject": "Economics",
+  "level": "First or second-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Consumer choice, production and costs, competitive markets, monopoly, game theory, externalities and public goods.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "14.01 Principles of Microeconomics (course outline used as a reference syllabus)",
+    "version": "Fall 2023",
+    "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "utility",
+    "costs",
+    "monopoly",
+    "game theory",
+    "externalities"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 45,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "mi-q1",
+          "type": "numeric",
+          "prompt": "A consumer has utility $U = xy$, income 100, and prices $p_x = 2$, $p_y = 5$. How many units of $x$ does the consumer buy?",
+          "answer": 25,
+          "points": 1,
+          "explanation": "With Cobb-Douglas $U = xy$, half of income goes to each good: $x = 50/2 = 25$."
+        },
+        {
+          "id": "mi-q2",
+          "type": "numeric",
+          "prompt": "A monopolist faces demand $P = 100 - 2Q$ and has constant marginal cost 20. Find the profit-maximising quantity.",
+          "answer": 20,
+          "points": 1,
+          "explanation": "$MR = 100 - 4Q = 20$ gives $Q = 20$ (price 60)."
+        },
+        {
+          "id": "mi-q3",
+          "type": "numeric",
+          "prompt": "For the same monopolist, find the deadweight loss.",
+          "answer": 400.0,
+          "points": 1,
+          "explanation": "Competitive output: $100 - 2Q = 20$, $Q = 40$. DWL $= \\frac12(40 - 20)(60 - 20) = 400$."
+        },
+        {
+          "id": "mi-q4",
+          "type": "choice",
+          "prompt": "In the prisoner's dilemma, the Nash equilibrium is",
+          "options": [
+            {
+              "id": "a",
+              "text": "both players defect, even though both cooperating would be better for each"
+            },
+            {
+              "id": "b",
+              "text": "one cooperates and one defects"
+            },
+            {
+              "id": "c",
+              "text": "there is no equilibrium"
+            },
+            {
+              "id": "d",
+              "text": "both cooperate"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mi-q5",
+          "type": "choice",
+          "prompt": "A firm's cost is $C(q) = 50 + 2q^2$. Its average cost is minimised at",
+          "options": [
+            {
+              "id": "a",
+              "text": "$q = \\sqrt{50}$"
+            },
+            {
+              "id": "b",
+              "text": "$q = 25$"
+            },
+            {
+              "id": "c",
+              "text": "$q = 5$"
+            },
+            {
+              "id": "d",
+              "text": "$q = 2$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "$AC = 50/q + 2q$; $AC' = -50/q^2 + 2 = 0$."
+        },
+        {
+          "id": "mi-q6",
+          "type": "choice",
+          "prompt": "A Pigouvian tax corrects a negative externality by",
+          "options": [
+            {
+              "id": "a",
+              "text": "fixing the price at zero"
+            },
+            {
+              "id": "b",
+              "text": "making producers pay the external cost per unit"
+            },
+            {
+              "id": "c",
+              "text": "subsidising consumers"
+            },
+            {
+              "id": "d",
+              "text": "banning the good"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mi-q7",
+          "type": "choice",
+          "prompt": "A good that is non-rival and non-excludable is",
+          "options": [
+            {
+              "id": "a",
+              "text": "a public good"
+            },
+            {
+              "id": "b",
+              "text": "a common resource"
+            },
+            {
+              "id": "c",
+              "text": "a club good"
+            },
+            {
+              "id": "d",
+              "text": "a private good"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.differential-equations",
+  "title": "Ordinary differential equations",
+  "subject": "Mathematics",
+  "level": "Second-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "First-order equations, linear equations with constant coefficients, resonance, Laplace transforms and linear systems.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "18.03 Differential Equations (course outline used as a reference syllabus)",
+    "version": "Spring 2010",
+    "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "No calculator.",
+  "tags": [
+    "first-order",
+    "second-order",
+    "Laplace transform",
+    "systems"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 45,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "ode-q1",
+          "type": "math",
+          "prompt": "Solve $y' + 2y = e^{x}$ with $y(0) = 1$.",
+          "accept": [
+            "\\frac{e^x}{3}+\\frac{2}{3}e^{-2x}"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ode-q2",
+          "type": "math",
+          "prompt": "Solve $y'' - 3y' + 2y = 0$ with $y(0) = 0$, $y'(0) = 1$.",
+          "accept": [
+            "e^{2x}-e^x"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ode-q3",
+          "type": "choice",
+          "prompt": "The equation $y'' + 9y = \\cos(3t)$ shows",
+          "options": [
+            {
+              "id": "a",
+              "text": "exponential decay"
+            },
+            {
+              "id": "b",
+              "text": "no particular solution"
+            },
+            {
+              "id": "c",
+              "text": "resonance: solutions grow without bound"
+            },
+            {
+              "id": "d",
+              "text": "critical damping"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "The forcing frequency equals the natural frequency $\\omega = 3$."
+        },
+        {
+          "id": "ode-q4",
+          "type": "math",
+          "prompt": "Find the Laplace transform of $t e^{2t}$, as a function of $s$.",
+          "accept": [
+            "\\frac{1}{(s-2)^2}"
+          ],
+          "variables": [
+            "s"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ode-q5",
+          "type": "choice",
+          "prompt": "The system $\\mathbf x' = \\begin{pmatrix}-1 & 0\\\\0 & -3\\end{pmatrix}\\mathbf x$ has an equilibrium at the origin that is",
+          "options": [
+            {
+              "id": "a",
+              "text": "an unstable node"
+            },
+            {
+              "id": "b",
+              "text": "a centre"
+            },
+            {
+              "id": "c",
+              "text": "a saddle"
+            },
+            {
+              "id": "d",
+              "text": "a stable node"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ode-q6",
+          "type": "choice",
+          "prompt": "Which equation is exact?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$xy\\,dx + dy = 0$"
+            },
+            {
+              "id": "b",
+              "text": "$y\\,dx - x\\,dy = 0$"
+            },
+            {
+              "id": "c",
+              "text": "$(2xy + 1)\\,dx + x^2\\,dy = 0$"
+            },
+            {
+              "id": "d",
+              "text": "$(x + y)\\,dx + (x - y)^2\\,dy = 0$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "$\\partial_y(2xy + 1) = 2x = \\partial_x(x^2)$."
+        },
+        {
+          "id": "ode-q7",
+          "type": "numeric",
+          "prompt": "A population follows the logistic equation $P' = 0.5P\\left(1 - \\frac{P}{100}\\right)$. What value does $P$ approach for any positive starting value?",
+          "answer": 100,
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

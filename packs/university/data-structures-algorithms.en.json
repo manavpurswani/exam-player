@@ -1,0 +1,285 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.data-structures-algorithms",
+  "title": "Data structures and algorithms (Python)",
+  "subject": "Computer science",
+  "level": "Second-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Asymptotic analysis, sorting, hashing, trees, heaps, graph search and dynamic programming, with Python code questions run in the browser.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "6.006 Introduction to Algorithms (course outline used as a reference syllabus)",
+    "version": "Spring 2020",
+    "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Code runs on this device in Python. Visible tests show what is checked; hidden tests run when you submit.",
+  "tags": [
+    "complexity",
+    "sorting",
+    "graphs",
+    "dynamic programming",
+    "python"
+  ],
+  "sections": [
+    {
+      "id": "theory",
+      "title": "Analysis",
+      "minutes": 15,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "dsa-q1",
+          "type": "choice",
+          "prompt": "What is the worst-case time of quicksort with a fixed first-element pivot?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\Theta(n)$"
+            },
+            {
+              "id": "b",
+              "text": "$\\Theta(n\\log n)$"
+            },
+            {
+              "id": "c",
+              "text": "$\\Theta(n^2)$"
+            },
+            {
+              "id": "d",
+              "text": "$\\Theta(\\log n)$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "dsa-q2",
+          "type": "choice",
+          "prompt": "Solve the recurrence $T(n) = 2T(n/2) + n$.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\Theta(n^2)$"
+            },
+            {
+              "id": "b",
+              "text": "$\\Theta(n\\log n)$"
+            },
+            {
+              "id": "c",
+              "text": "$\\Theta(n)$"
+            },
+            {
+              "id": "d",
+              "text": "$\\Theta(\\log n)$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "dsa-q3",
+          "type": "choice",
+          "prompt": "Which structure supports insert and extract-min in $O(\\log n)$ time?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A sorted array"
+            },
+            {
+              "id": "b",
+              "text": "A binary heap"
+            },
+            {
+              "id": "c",
+              "text": "A hash table"
+            },
+            {
+              "id": "d",
+              "text": "An unsorted linked list"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "dsa-q4",
+          "type": "choice",
+          "prompt": "Dijkstra's algorithm can fail when the graph has",
+          "options": [
+            {
+              "id": "a",
+              "text": "undirected edges"
+            },
+            {
+              "id": "b",
+              "text": "more than 1000 vertices"
+            },
+            {
+              "id": "c",
+              "text": "negative edge weights"
+            },
+            {
+              "id": "d",
+              "text": "cycles"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "title": "Code",
+      "minutes": 35,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "dsa-q5",
+          "type": "code",
+          "language": "python",
+          "prompt": "Write `binary_search(xs, target)` that returns an index of `target` in the sorted list `xs`, or `-1` if it is absent. It should run in $O(\\log n)$ time.",
+          "starter": "def binary_search(xs, target):\n    # your code here\n    pass\n",
+          "tests": [
+            {
+              "name": "finds a middle value",
+              "code": "assert binary_search([1, 3, 5, 7, 9], 7) == 3"
+            },
+            {
+              "name": "returns -1 when absent",
+              "code": "assert binary_search([1, 3, 5], 4) == -1"
+            },
+            {
+              "name": "handles an empty list",
+              "code": "assert binary_search([], 1) == -1",
+              "hidden": true
+            },
+            {
+              "name": "finds the first and last items",
+              "code": "xs = list(range(0, 1000, 2))\nassert binary_search(xs, 0) == 0 and binary_search(xs, 998) == 499",
+              "hidden": true
+            }
+          ],
+          "solution": "def binary_search(xs, target):\n    lo, hi = 0, len(xs) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if xs[mid] == target:\n            return mid\n        if xs[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n",
+          "points": 4
+        },
+        {
+          "id": "dsa-q6",
+          "type": "code",
+          "language": "python",
+          "prompt": "Write `balanced(s)` that returns `True` if every bracket in the string `s` (`()[]{}`) is closed in the right order, and `False` otherwise. Ignore other characters.",
+          "starter": "def balanced(s):\n    # your code here\n    pass\n",
+          "tests": [
+            {
+              "name": "nested brackets",
+              "code": "assert balanced('{[()]}')"
+            },
+            {
+              "name": "wrong order",
+              "code": "assert not balanced('([)]')"
+            },
+            {
+              "name": "ignores letters",
+              "code": "assert balanced('f(a[1]) + {b}')",
+              "hidden": true
+            },
+            {
+              "name": "an unclosed opener",
+              "code": "assert not balanced('((')",
+              "hidden": true
+            },
+            {
+              "name": "an extra closer",
+              "code": "assert not balanced('())')",
+              "hidden": true
+            }
+          ],
+          "solution": "def balanced(s):\n    pairs = {')': '(', ']': '[', '}': '{'}\n    stack = []\n    for ch in s:\n        if ch in '([{':\n            stack.append(ch)\n        elif ch in pairs:\n            if not stack or stack.pop() != pairs[ch]:\n                return False\n    return not stack\n",
+          "points": 4
+        },
+        {
+          "id": "dsa-q7",
+          "type": "code",
+          "language": "python",
+          "prompt": "Write `min_coins(coins, amount)` that returns the fewest coins from the list `coins` (unlimited supply of each) adding up to `amount`, or `-1` if it can't be done. Use dynamic programming.",
+          "starter": "def min_coins(coins, amount):\n    # your code here\n    pass\n",
+          "tests": [
+            {
+              "name": "greedy works here",
+              "code": "assert min_coins([1, 5, 10], 18) == 5"
+            },
+            {
+              "name": "greedy fails here",
+              "code": "assert min_coins([1, 3, 4], 6) == 2"
+            },
+            {
+              "name": "zero amount",
+              "code": "assert min_coins([2], 0) == 0",
+              "hidden": true
+            },
+            {
+              "name": "impossible",
+              "code": "assert min_coins([2], 3) == -1",
+              "hidden": true
+            },
+            {
+              "name": "larger amount",
+              "code": "assert min_coins([1, 7, 10], 14) == 2",
+              "hidden": true
+            }
+          ],
+          "solution": "def min_coins(coins, amount):\n    INF = float('inf')\n    best = [0] + [INF] * amount\n    for a in range(1, amount + 1):\n        for c in coins:\n            if c <= a and best[a - c] + 1 < best[a]:\n                best[a] = best[a - c] + 1\n    return best[amount] if best[amount] != INF else -1\n",
+          "points": 4
+        },
+        {
+          "id": "dsa-q8",
+          "type": "code",
+          "language": "python",
+          "prompt": "Write `shortest_path_length(graph, start, goal)` for an unweighted graph given as a dict of adjacency lists. Return the number of edges on a shortest path, or `-1` if `goal` can't be reached.",
+          "starter": "def shortest_path_length(graph, start, goal):\n    # your code here\n    pass\n",
+          "tests": [
+            {
+              "name": "a short path",
+              "code": "g = {'a': ['b', 'c'], 'b': ['d'], 'c': ['d'], 'd': []}\nassert shortest_path_length(g, 'a', 'd') == 2"
+            },
+            {
+              "name": "unreachable",
+              "code": "assert shortest_path_length({'a': ['b'], 'b': [], 'c': []}, 'a', 'c') == -1"
+            },
+            {
+              "name": "start is goal",
+              "code": "assert shortest_path_length({'a': []}, 'a', 'a') == 0",
+              "hidden": true
+            },
+            {
+              "name": "handles cycles",
+              "code": "g = {1: [2], 2: [3, 1], 3: [4], 4: [1]}\nassert shortest_path_length(g, 1, 4) == 3",
+              "hidden": true
+            }
+          ],
+          "solution": "from collections import deque\n\ndef shortest_path_length(graph, start, goal):\n    if start == goal:\n        return 0\n    seen = {start}\n    q = deque([(start, 0)])\n    while q:\n        node, d = q.popleft()\n        for nxt in graph.get(node, []):\n            if nxt == goal:\n                return d + 1\n            if nxt not in seen:\n                seen.add(nxt)\n                q.append((nxt, d + 1))\n    return -1\n",
+          "points": 4
+        }
+      ]
+    }
+  ]
+}

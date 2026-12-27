@@ -1,0 +1,127 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.financial-accounting",
+  "title": "Financial accounting and corporate finance",
+  "subject": "Business",
+  "level": "First or second-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "The accounting equation, accruals, the three statements, depreciation, ratios and time value of money.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "15.501 Introduction to Financial and Managerial Accounting (course outline used as a reference syllabus)",
+    "version": "Spring 2004",
+    "url": "https://ocw.mit.edu/courses/15-501-introduction-to-financial-and-managerial-accounting-spring-2004/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "balance sheet",
+    "accruals",
+    "depreciation",
+    "ratios",
+    "NPV"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 40,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "acc-q1",
+          "type": "numeric",
+          "prompt": "A company has assets of \\$500 000 and liabilities of \\$320 000. What is its equity, in dollars?",
+          "answer": 180000,
+          "points": 1
+        },
+        {
+          "id": "acc-q2",
+          "type": "numeric",
+          "prompt": "Equipment costs \\$50 000, has a 5-year life and a \\$5000 salvage value. What is the annual straight-line depreciation?",
+          "answer": 9000.0,
+          "points": 1
+        },
+        {
+          "id": "acc-q3",
+          "type": "choice",
+          "prompt": "A firm delivers services in December but is paid in January. Under accrual accounting, the revenue is recorded in",
+          "options": [
+            {
+              "id": "a",
+              "text": "whenever the invoice is sent"
+            },
+            {
+              "id": "b",
+              "text": "January"
+            },
+            {
+              "id": "c",
+              "text": "December"
+            },
+            {
+              "id": "d",
+              "text": "the next fiscal year only"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "acc-q4",
+          "type": "numeric",
+          "prompt": "Current assets are \\$240 000 and current liabilities \\$160 000. Find the current ratio.",
+          "answer": 1.5,
+          "tolerance": 1e-09,
+          "points": 1
+        },
+        {
+          "id": "acc-q5",
+          "type": "numeric",
+          "prompt": "A project costs \\$1000 now and returns \\$400 at the end of each of the next 3 years. At a 10% discount rate, find its NPV to the nearest cent.",
+          "answer": -5.26,
+          "tolerance": 0.01,
+          "points": 1
+        },
+        {
+          "id": "acc-q6",
+          "type": "choice",
+          "prompt": "Depreciation expense appears in the cash-flow statement (indirect method) as",
+          "options": [
+            {
+              "id": "a",
+              "text": "an amount added back to net income"
+            },
+            {
+              "id": "b",
+              "text": "a financing inflow"
+            },
+            {
+              "id": "c",
+              "text": "it does not appear"
+            },
+            {
+              "id": "d",
+              "text": "a cash outflow from investing"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

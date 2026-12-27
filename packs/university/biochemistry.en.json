@@ -1,0 +1,174 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.biochemistry",
+  "title": "Biochemistry",
+  "subject": "Biology",
+  "level": "Second-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Protein structure, enzyme kinetics, metabolism (glycolysis, TCA cycle, oxidative phosphorylation), lipids and nucleic acids.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "5.07SC Biological Chemistry I (course outline used as a reference syllabus)",
+    "version": "Fall 2013",
+    "url": "https://ocw.mit.edu/courses/5-07sc-biological-chemistry-i-fall-2013/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "proteins",
+    "enzyme kinetics",
+    "metabolism",
+    "bioenergetics"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 40,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "bc-q1",
+          "type": "numeric",
+          "prompt": "An enzyme has $V_{max} = 100$ µmol/min and $K_m = 5$ mM. Find the rate at $[S] = 2$ mM, to 3 significant figures.",
+          "answer": 28.6,
+          "tolerance": 0.1,
+          "unit": "µmol/min",
+          "points": 1
+        },
+        {
+          "id": "bc-q2",
+          "type": "choice",
+          "prompt": "At $[S] = K_m$, the reaction rate is",
+          "options": [
+            {
+              "id": "a",
+              "text": "a quarter of $V_{max}$"
+            },
+            {
+              "id": "b",
+              "text": "zero"
+            },
+            {
+              "id": "c",
+              "text": "half of $V_{max}$"
+            },
+            {
+              "id": "d",
+              "text": "equal to $V_{max}$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "bc-q3",
+          "type": "choice",
+          "prompt": "Which bond stabilises an α-helix?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Peptide bonds between adjacent turns"
+            },
+            {
+              "id": "b",
+              "text": "Ionic bonds between side chains only"
+            },
+            {
+              "id": "c",
+              "text": "Hydrogen bonds between backbone C=O and N–H groups four residues apart"
+            },
+            {
+              "id": "d",
+              "text": "Disulfide bonds"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "bc-q4",
+          "type": "numeric",
+          "prompt": "How many net ATP are produced per glucose by glycolysis alone?",
+          "answer": 2,
+          "points": 1
+        },
+        {
+          "id": "bc-q5",
+          "type": "choice",
+          "prompt": "Which enzyme catalyses the committed step of glycolysis?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hexokinase"
+            },
+            {
+              "id": "b",
+              "text": "Aldolase"
+            },
+            {
+              "id": "c",
+              "text": "Phosphofructokinase-1"
+            },
+            {
+              "id": "d",
+              "text": "Pyruvate kinase"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "bc-q6",
+          "type": "choice",
+          "prompt": "Cyanide blocks oxidative phosphorylation by inhibiting",
+          "options": [
+            {
+              "id": "a",
+              "text": "cytochrome c oxidase (complex IV)"
+            },
+            {
+              "id": "b",
+              "text": "complex I"
+            },
+            {
+              "id": "c",
+              "text": "the citrate synthase step"
+            },
+            {
+              "id": "d",
+              "text": "ATP synthase"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "bc-q7",
+          "type": "numeric",
+          "prompt": "Alanine has $pK_a$ values 2.34 and 9.69. Find its isoelectric point.",
+          "answer": 6.015,
+          "tolerance": 0.01,
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

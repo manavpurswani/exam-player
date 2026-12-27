@@ -1,0 +1,137 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.multivariable-calculus",
+  "title": "Multivariable calculus",
+  "subject": "Mathematics",
+  "level": "First or second-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Vectors, partial derivatives, gradients, Lagrange multipliers, multiple integrals and vector calculus.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "18.02 Multivariable Calculus (course outline used as a reference syllabus)",
+    "version": "Fall 2007",
+    "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "No calculator. Give exact answers.",
+  "tags": [
+    "partial derivatives",
+    "gradient",
+    "double integrals",
+    "line integrals",
+    "divergence"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "mv-q1",
+          "type": "math",
+          "prompt": "Find $\\dfrac{\\partial f}{\\partial x}$ for $f(x, y) = x^2y + \\sin(xy)$.",
+          "accept": [
+            "2xy+y\\cos(xy)"
+          ],
+          "variables": [
+            "x",
+            "y"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mv-q2",
+          "type": "numeric",
+          "prompt": "Find the directional derivative of $g(x, y) = x^2 + 3y^2$ at $(1, 1)$ in the direction of $\\langle 3, 4 \\rangle$.",
+          "answer": 6.0,
+          "tolerance": 1e-09,
+          "points": 1,
+          "explanation": "$\\nabla g(1,1) = \\langle 2, 6 \\rangle$; $\\frac{2\\cdot3 + 6\\cdot4}{5} = 6$."
+        },
+        {
+          "id": "mv-q3",
+          "type": "numeric",
+          "prompt": "Evaluate $\\displaystyle\\int_0^2\\int_0^x xy\\,dy\\,dx$.",
+          "answer": 2.0,
+          "tolerance": 1e-09,
+          "points": 1
+        },
+        {
+          "id": "mv-q4",
+          "type": "math",
+          "prompt": "Evaluate $\\displaystyle\\iint_{\\mathbb{R}^2} e^{-(x^2 + y^2)}\\,dA$ using polar coordinates.",
+          "accept": [
+            "\\pi"
+          ],
+          "variables": [],
+          "points": 1
+        },
+        {
+          "id": "mv-q5",
+          "type": "numeric",
+          "prompt": "Find the maximum of $f(x, y) = xy$ subject to $x + y = 10$.",
+          "answer": 25,
+          "points": 1,
+          "explanation": "Lagrange: $y = \\lambda$, $x = \\lambda$, so $x = y = 5$."
+        },
+        {
+          "id": "mv-q6",
+          "type": "math",
+          "prompt": "Find the divergence of $\\mathbf{F} = \\langle x^2, xy, z \\rangle$.",
+          "accept": [
+            "3x+1"
+          ],
+          "points": 1
+        },
+        {
+          "id": "mv-q7",
+          "type": "math",
+          "prompt": "Evaluate $\\oint_C (-y\\,dx + x\\,dy)$ where $C$ is the unit circle traversed counterclockwise.",
+          "accept": [
+            "2\\pi"
+          ],
+          "variables": [],
+          "points": 1
+        },
+        {
+          "id": "mv-q8",
+          "type": "choice",
+          "prompt": "Green's theorem relates a line integral around a simple closed curve $C$ to",
+          "options": [
+            {
+              "id": "a",
+              "text": "a double integral over the region $C$ encloses"
+            },
+            {
+              "id": "b",
+              "text": "a triple integral over a solid"
+            },
+            {
+              "id": "c",
+              "text": "the arc length of $C$"
+            },
+            {
+              "id": "d",
+              "text": "a surface integral over a sphere"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

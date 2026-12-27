@@ -1,0 +1,263 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.organic-chemistry",
+  "title": "Organic chemistry",
+  "subject": "Chemistry",
+  "level": "Second-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Structure and bonding, stereochemistry, substitution and elimination, alkenes, alcohols, carbonyl chemistry and spectroscopy.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "5.12 Organic Chemistry I (course outline used as a reference syllabus)",
+    "version": "Spring 2003",
+    "url": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2003/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "No calculator.",
+  "tags": [
+    "stereochemistry",
+    "SN1 SN2",
+    "E1 E2",
+    "carbonyls",
+    "spectroscopy"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 40,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "oc-q1",
+          "type": "choice",
+          "prompt": "Which substrate reacts fastest by the SN2 mechanism?",
+          "options": [
+            {
+              "id": "a",
+              "text": "(CH₃)₂CHBr"
+            },
+            {
+              "id": "b",
+              "text": "(CH₃)₃CBr"
+            },
+            {
+              "id": "c",
+              "text": "CH₃CH₂CH(CH₃)Br"
+            },
+            {
+              "id": "d",
+              "text": "CH₃Br"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "SN2 is slowed by steric hindrance at the carbon attacked."
+        },
+        {
+          "id": "oc-q2",
+          "type": "choice",
+          "prompt": "An SN1 reaction at a chiral centre usually gives",
+          "options": [
+            {
+              "id": "a",
+              "text": "no product"
+            },
+            {
+              "id": "b",
+              "text": "complete inversion"
+            },
+            {
+              "id": "c",
+              "text": "a mostly racemic product"
+            },
+            {
+              "id": "d",
+              "text": "complete retention"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "The planar carbocation can be attacked from either face."
+        },
+        {
+          "id": "oc-q3",
+          "type": "choice",
+          "prompt": "Treating 2-bromo-2-methylbutane with a strong, bulky base such as potassium tert-butoxide mainly gives",
+          "options": [
+            {
+              "id": "a",
+              "text": "an ether by SN2"
+            },
+            {
+              "id": "b",
+              "text": "the less substituted (Hofmann) alkene"
+            },
+            {
+              "id": "c",
+              "text": "the more substituted alkene only"
+            },
+            {
+              "id": "d",
+              "text": "an alcohol"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "oc-q4",
+          "type": "choice",
+          "prompt": "How many stereoisomers does 2,3-dibromobutane have?",
+          "options": [
+            {
+              "id": "a",
+              "text": "4"
+            },
+            {
+              "id": "b",
+              "text": "1"
+            },
+            {
+              "id": "c",
+              "text": "2"
+            },
+            {
+              "id": "d",
+              "text": "3"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "Two enantiomers plus one meso form."
+        },
+        {
+          "id": "oc-q5",
+          "type": "choice",
+          "prompt": "A strong IR absorption near 1715 cm⁻¹ suggests",
+          "options": [
+            {
+              "id": "a",
+              "text": "an aromatic C–H"
+            },
+            {
+              "id": "b",
+              "text": "a C≡N"
+            },
+            {
+              "id": "c",
+              "text": "an O–H stretch"
+            },
+            {
+              "id": "d",
+              "text": "a ketone C=O"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "oc-q6",
+          "type": "choice",
+          "prompt": "Markovnikov addition of HBr to propene gives",
+          "options": [
+            {
+              "id": "a",
+              "text": "1-bromopropane"
+            },
+            {
+              "id": "b",
+              "text": "propan-2-ol"
+            },
+            {
+              "id": "c",
+              "text": "2-bromopropane"
+            },
+            {
+              "id": "d",
+              "text": "1,2-dibromopropane"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "oc-q7",
+          "type": "choice",
+          "prompt": "Which reagent reduces a ketone to a secondary alcohol but leaves an ester untouched?",
+          "options": [
+            {
+              "id": "a",
+              "text": "H₂O₂"
+            },
+            {
+              "id": "b",
+              "text": "KMnO₄"
+            },
+            {
+              "id": "c",
+              "text": "NaBH₄"
+            },
+            {
+              "id": "d",
+              "text": "LiAlH₄"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "oc-q8",
+          "type": "choice",
+          "prompt": "The ¹H NMR spectrum of ethyl ethanoate shows the CH₂ signal as a",
+          "options": [
+            {
+              "id": "a",
+              "text": "triplet"
+            },
+            {
+              "id": "b",
+              "text": "singlet"
+            },
+            {
+              "id": "c",
+              "text": "doublet"
+            },
+            {
+              "id": "d",
+              "text": "quartet"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "It has three neighbouring CH₃ protons: $n + 1 = 4$."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.introductory-biology",
+  "title": "Introductory biology",
+  "subject": "Biology",
+  "level": "First-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Biochemistry, genetics, molecular biology, cell biology, recombinant DNA and an introduction to immunology and cancer.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "7.016 Introductory Biology (course outline used as a reference syllabus)",
+    "version": "Fall 2018",
+    "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "genetics",
+    "molecular biology",
+    "cell biology",
+    "recombinant DNA"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 35,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "bio-q1",
+          "type": "choice",
+          "prompt": "A restriction enzyme that cuts at a 6-base-pair site cuts random DNA on average once every",
+          "options": [
+            {
+              "id": "a",
+              "text": "64 base pairs"
+            },
+            {
+              "id": "b",
+              "text": "4096 base pairs"
+            },
+            {
+              "id": "c",
+              "text": "16 384 base pairs"
+            },
+            {
+              "id": "d",
+              "text": "1024 base pairs"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$4^6 = 4096$."
+        },
+        {
+          "id": "bio-q2",
+          "type": "numeric",
+          "prompt": "Two genes are 12 map units apart. What percent of offspring from a test cross are expected to be recombinant?",
+          "answer": 12,
+          "unit": "%",
+          "points": 1
+        },
+        {
+          "id": "bio-q3",
+          "type": "choice",
+          "prompt": "During PCR, the step at about 95 °C",
+          "options": [
+            {
+              "id": "a",
+              "text": "extends new strands"
+            },
+            {
+              "id": "b",
+              "text": "ligates fragments"
+            },
+            {
+              "id": "c",
+              "text": "lets primers anneal"
+            },
+            {
+              "id": "d",
+              "text": "separates the DNA strands"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "bio-q4",
+          "type": "choice",
+          "prompt": "A loss-of-function mutation in a tumour suppressor gene usually has to occur",
+          "options": [
+            {
+              "id": "a",
+              "text": "only in mitochondria"
+            },
+            {
+              "id": "b",
+              "text": "in one copy only, acting dominantly"
+            },
+            {
+              "id": "c",
+              "text": "in both copies to cause loss of control"
+            },
+            {
+              "id": "d",
+              "text": "only in germ cells"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "bio-q5",
+          "type": "choice",
+          "prompt": "Which molecule carries amino acids to the ribosome?",
+          "options": [
+            {
+              "id": "a",
+              "text": "snRNA"
+            },
+            {
+              "id": "b",
+              "text": "rRNA"
+            },
+            {
+              "id": "c",
+              "text": "mRNA"
+            },
+            {
+              "id": "d",
+              "text": "tRNA"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "bio-q6",
+          "type": "choice",
+          "prompt": "A cross of two heterozygotes for an X-linked recessive trait ($X^AX^a \\times X^aY$) gives affected offspring in the proportion",
+          "options": [
+            {
+              "id": "a",
+              "text": "0"
+            },
+            {
+              "id": "b",
+              "text": "1/2"
+            },
+            {
+              "id": "c",
+              "text": "3/4"
+            },
+            {
+              "id": "d",
+              "text": "1/4"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Half of daughters ($X^aX^a$) and half of sons ($X^aY$)."
+        }
+      ]
+    }
+  ]
+}

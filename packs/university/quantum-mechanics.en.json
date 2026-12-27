@@ -1,0 +1,168 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.quantum-mechanics",
+  "title": "Quantum mechanics (introductory)",
+  "subject": "Physics",
+  "level": "Second or third-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Wave functions, the Schrödinger equation, the infinite well, the harmonic oscillator, operators, uncertainty and measurement.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "8.04 Quantum Physics I (course outline used as a reference syllabus)",
+    "version": "Spring 2016",
+    "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Use $\\hbar$ and other symbols as given.",
+  "tags": [
+    "Schrödinger equation",
+    "infinite well",
+    "harmonic oscillator",
+    "operators"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 45,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "qm-q1",
+          "type": "choice",
+          "prompt": "The energy levels of a particle in a 1D infinite well of width $L$ are proportional to",
+          "options": [
+            {
+              "id": "a",
+              "text": "$1/n^2$"
+            },
+            {
+              "id": "b",
+              "text": "$n^2$"
+            },
+            {
+              "id": "c",
+              "text": "$n$"
+            },
+            {
+              "id": "d",
+              "text": "$n + \\tfrac12$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "qm-q2",
+          "type": "choice",
+          "prompt": "The energy levels of the quantum harmonic oscillator are",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\hbar\\omega\\left(n + \\tfrac12\\right)$"
+            },
+            {
+              "id": "b",
+              "text": "$\\hbar\\omega n^2$"
+            },
+            {
+              "id": "c",
+              "text": "$\\hbar\\omega n$"
+            },
+            {
+              "id": "d",
+              "text": "$\\hbar\\omega/n^2$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "qm-q3",
+          "type": "choice",
+          "prompt": "$[\\hat x, \\hat p]$ equals",
+          "options": [
+            {
+              "id": "a",
+              "text": "$0$"
+            },
+            {
+              "id": "b",
+              "text": "$-i\\hbar$"
+            },
+            {
+              "id": "c",
+              "text": "$i\\hbar$"
+            },
+            {
+              "id": "d",
+              "text": "$\\hbar$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "qm-q4",
+          "type": "numeric",
+          "prompt": "For the ground state of an infinite well on $[0, L]$, find the probability of finding the particle in $[0, L/4]$, to 4 decimal places.",
+          "answer": 0.0908,
+          "tolerance": 0.0002,
+          "points": 1,
+          "explanation": "$\\int_0^{L/4} \\frac2L\\sin^2\\frac{\\pi x}{L}dx = \\frac14 - \\frac{1}{2\\pi} \\approx 0.0908$."
+        },
+        {
+          "id": "qm-q5",
+          "type": "choice",
+          "prompt": "A state is $\\psi = \\frac{1}{\\sqrt3}\\phi_1 + \\sqrt{\\frac23}\\phi_2$ in terms of normalised energy eigenstates. The probability of measuring $E_2$ is",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\sqrt{\\frac23}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\frac23$"
+            },
+            {
+              "id": "c",
+              "text": "$\\frac13$"
+            },
+            {
+              "id": "d",
+              "text": "$\\frac12$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "qm-q6",
+          "type": "numeric",
+          "prompt": "Find the ground-state energy of an electron in a 1.0 nm infinite well, in eV, to 3 significant figures. ($h = 6.63\\times10^{-34}$ J s, $m_e = 9.11\\times10^{-31}$ kg)",
+          "answer": 0.377,
+          "tolerance": 0.002,
+          "unit": "eV",
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

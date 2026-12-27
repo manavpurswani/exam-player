@@ -1,0 +1,219 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.abstract-algebra",
+  "title": "Abstract algebra",
+  "subject": "Mathematics",
+  "level": "Third-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Groups, subgroups, cosets, homomorphisms, quotient groups, group actions and an introduction to rings.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "18.701 Algebra I (course outline used as a reference syllabus)",
+    "version": "Fall 2010",
+    "url": "https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Justify your answers.",
+  "tags": [
+    "groups",
+    "Lagrange's theorem",
+    "homomorphisms",
+    "rings"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "aa-q1",
+          "type": "numeric",
+          "prompt": "What is the order of the element 6 in the additive group $\\mathbb{Z}_{15}$?",
+          "answer": 5,
+          "points": 1
+        },
+        {
+          "id": "aa-q2",
+          "type": "numeric",
+          "prompt": "How many elements does the symmetric group $S_5$ have?",
+          "answer": 120,
+          "points": 1
+        },
+        {
+          "id": "aa-q3",
+          "type": "choice",
+          "prompt": "Which could be the order of a subgroup of a group of order 30?",
+          "options": [
+            {
+              "id": "a",
+              "text": "4"
+            },
+            {
+              "id": "b",
+              "text": "9"
+            },
+            {
+              "id": "c",
+              "text": "7"
+            },
+            {
+              "id": "d",
+              "text": "6"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "Lagrange: subgroup orders divide 30."
+        },
+        {
+          "id": "aa-q4",
+          "type": "numeric",
+          "prompt": "How many generators does the cyclic group $\\mathbb{Z}_{12}$ have?",
+          "answer": 4,
+          "points": 1
+        },
+        {
+          "id": "aa-q5",
+          "type": "choice",
+          "prompt": "The kernel of a group homomorphism is always",
+          "options": [
+            {
+              "id": "a",
+              "text": "abelian but not necessarily normal"
+            },
+            {
+              "id": "b",
+              "text": "a normal subgroup"
+            },
+            {
+              "id": "c",
+              "text": "cyclic"
+            },
+            {
+              "id": "d",
+              "text": "the whole group"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "aa-q6",
+          "type": "choice",
+          "prompt": "The permutation $(1\\,2\\,3)(4\\,5)$ in $S_5$ has order",
+          "options": [
+            {
+              "id": "a",
+              "text": "3"
+            },
+            {
+              "id": "b",
+              "text": "2"
+            },
+            {
+              "id": "c",
+              "text": "6"
+            },
+            {
+              "id": "d",
+              "text": "5"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "The lcm of the cycle lengths 3 and 2."
+        },
+        {
+          "id": "aa-q7",
+          "type": "choice",
+          "prompt": "Which ring is a field?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\mathbb{Z}_7$"
+            },
+            {
+              "id": "b",
+              "text": "$\\mathbb{Z}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\mathbb{Z}_8$"
+            },
+            {
+              "id": "d",
+              "text": "$\\mathbb{Z}_{12}$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "aa-q8",
+          "type": "long",
+          "prompt": "Prove that every group of prime order $p$ is cyclic.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Lagrange",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Cites Lagrange without applying it."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Takes $g \\ne e$; the order of $\\langle g\\rangle$ divides $p$ and is greater than 1."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Conclusion",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Incomplete."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "So $|\\langle g\\rangle| = p$, hence $\\langle g\\rangle = G$ and $G$ is cyclic."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "Let $|G| = p$ and pick $g \\ne e$ (possible since $p \\ge 2$). By Lagrange, $|\\langle g \\rangle|$ divides $p$, so it is 1 or $p$. It isn't 1 because $g \\ne e$. Hence $\\langle g \\rangle = G$, and $G$ is cyclic.",
+          "math": true,
+          "points": 4
+        }
+      ]
+    }
+  ]
+}

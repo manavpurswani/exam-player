@@ -1,0 +1,227 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.linear-algebra",
+  "title": "Linear algebra",
+  "subject": "Mathematics",
+  "level": "First or second-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Systems of equations, vector spaces, rank, determinants, eigenvalues, diagonalisation, orthogonality and least squares.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "18.06 Linear Algebra (course outline used as a reference syllabus)",
+    "version": "Spring 2010",
+    "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed but every question works by hand.",
+  "tags": [
+    "matrices",
+    "rank",
+    "eigenvalues",
+    "orthogonality",
+    "least squares"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "la-q1",
+          "type": "numeric",
+          "prompt": "Find the rank of $\\begin{pmatrix}1&2&3\\\\2&4&6\\\\1&0&1\\end{pmatrix}$.",
+          "answer": 2,
+          "points": 1
+        },
+        {
+          "id": "la-q2",
+          "type": "numeric",
+          "prompt": "For the same matrix, what is the dimension of its null space?",
+          "answer": 1,
+          "points": 1
+        },
+        {
+          "id": "la-q3",
+          "type": "choice",
+          "prompt": "What are the eigenvalues of $\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$1$ and $6$"
+            },
+            {
+              "id": "b",
+              "text": "$3$ and $4$"
+            },
+            {
+              "id": "c",
+              "text": "$2$ and $5$"
+            },
+            {
+              "id": "d",
+              "text": "$-2$ and $5$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "la-q4",
+          "type": "numeric",
+          "prompt": "Find $\\det\\begin{pmatrix}2&0&1\\\\1&3&2\\\\1&1&1\\end{pmatrix}$.",
+          "answer": 0,
+          "points": 1
+        },
+        {
+          "id": "la-q5",
+          "type": "choice",
+          "prompt": "If $A$ is a $4\\times 4$ matrix with $\\det A = 3$, then $\\det(2A)$ is",
+          "options": [
+            {
+              "id": "a",
+              "text": "12"
+            },
+            {
+              "id": "b",
+              "text": "24"
+            },
+            {
+              "id": "c",
+              "text": "6"
+            },
+            {
+              "id": "d",
+              "text": "48"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "$\\det(cA) = c^n\\det A = 16 \\times 3$."
+        },
+        {
+          "id": "la-q6",
+          "type": "choice",
+          "prompt": "Find the projection of $\\mathbf u = (1, 2, 2)$ onto $\\mathbf v = (3, 0, 4)$.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\left(\\tfrac{33}{25}, 0, \\tfrac{44}{25}\\right)$"
+            },
+            {
+              "id": "b",
+              "text": "$\\left(\\tfrac{11}{5}, 0, \\tfrac{11}{5}\\right)$"
+            },
+            {
+              "id": "c",
+              "text": "$(3, 0, 4)$"
+            },
+            {
+              "id": "d",
+              "text": "$\\left(\\tfrac{11}{9}, \\tfrac{22}{9}, \\tfrac{22}{9}\\right)$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "la-q7",
+          "type": "numeric",
+          "prompt": "Fit the least-squares line $y = a + bx$ to the points $(0, 1)$, $(1, 2)$, $(2, 4)$. Give the slope $b$.",
+          "answer": 1.5,
+          "tolerance": 0.0005,
+          "points": 1
+        },
+        {
+          "id": "la-q8",
+          "type": "choice",
+          "prompt": "A square matrix is diagonalisable over $\\mathbb{R}$ if",
+          "options": [
+            {
+              "id": "a",
+              "text": "it is upper triangular"
+            },
+            {
+              "id": "b",
+              "text": "it has $n$ linearly independent real eigenvectors"
+            },
+            {
+              "id": "c",
+              "text": "all its entries are positive"
+            },
+            {
+              "id": "d",
+              "text": "its determinant is nonzero"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "la-q9",
+          "type": "long",
+          "prompt": "Let $A$ be a real symmetric matrix. Prove that eigenvectors of $A$ for distinct eigenvalues are orthogonal.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Setup",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "States the goal only."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Takes $A\\mathbf u = \\lambda\\mathbf u$, $A\\mathbf v = \\mu\\mathbf v$ with $\\lambda \\ne \\mu$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Argument",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Invalid."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Uses symmetry but the algebra has a gap."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$\\lambda\\,\\mathbf u\\cdot\\mathbf v = (A\\mathbf u)\\cdot\\mathbf v = \\mathbf u\\cdot(A\\mathbf v) = \\mu\\,\\mathbf u\\cdot\\mathbf v$, so $(\\lambda - \\mu)\\,\\mathbf u\\cdot\\mathbf v = 0$ and $\\mathbf u\\cdot\\mathbf v = 0$."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "Let $A\\mathbf u = \\lambda\\mathbf u$ and $A\\mathbf v = \\mu\\mathbf v$ with $\\lambda \\ne \\mu$. Since $A = A^T$, $(A\\mathbf u)\\cdot\\mathbf v = \\mathbf u^TA^T\\mathbf v = \\mathbf u\\cdot(A\\mathbf v)$. So $\\lambda(\\mathbf u\\cdot\\mathbf v) = \\mu(\\mathbf u\\cdot\\mathbf v)$, i.e. $(\\lambda - \\mu)(\\mathbf u\\cdot\\mathbf v) = 0$. As $\\lambda \\ne \\mu$, $\\mathbf u\\cdot\\mathbf v = 0$.",
+          "math": true,
+          "points": 4
+        }
+      ]
+    }
+  ]
+}

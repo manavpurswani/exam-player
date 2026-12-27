@@ -1,0 +1,244 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.real-analysis",
+  "title": "Real analysis",
+  "subject": "Mathematics",
+  "level": "Second or third-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Completeness, sequences and series, continuity, differentiability, Riemann integration and uniform convergence.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "18.100A Real Analysis (course outline used as a reference syllabus)",
+    "version": "Fall 2020",
+    "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Write complete proofs where asked.",
+  "tags": [
+    "sequences",
+    "series",
+    "continuity",
+    "uniform convergence",
+    "epsilon-delta"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 60,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "ra-q1",
+          "type": "choice",
+          "prompt": "What is $\\sup\\{1 - \\frac{1}{n} : n \\in \\mathbb{N}\\}$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$0$"
+            },
+            {
+              "id": "b",
+              "text": "$1$"
+            },
+            {
+              "id": "c",
+              "text": "$\\frac12$"
+            },
+            {
+              "id": "d",
+              "text": "It does not exist"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ra-q2",
+          "type": "choice",
+          "prompt": "Which series converges?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\displaystyle\\sum \\frac{1}{\\sqrt n}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\displaystyle\\sum \\frac{(-1)^n}{n}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\displaystyle\\sum \\frac{n}{n + 1}$"
+            },
+            {
+              "id": "d",
+              "text": "$\\displaystyle\\sum \\frac{1}{n}$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "Alternating series test; the others fail the $p$-test or the divergence test."
+        },
+        {
+          "id": "ra-q3",
+          "type": "choice",
+          "prompt": "The sequence of functions $f_n(x) = x^n$ on $[0, 1]$ converges",
+          "options": [
+            {
+              "id": "a",
+              "text": "nowhere"
+            },
+            {
+              "id": "b",
+              "text": "uniformly to a continuous limit"
+            },
+            {
+              "id": "c",
+              "text": "pointwise but not uniformly"
+            },
+            {
+              "id": "d",
+              "text": "uniformly to 0"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "The pointwise limit is discontinuous at $x = 1$, so the convergence can't be uniform."
+        },
+        {
+          "id": "ra-q4",
+          "type": "choice",
+          "prompt": "Which function is uniformly continuous on $(0, 1)$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$f(x) = \\sin\\frac1x$"
+            },
+            {
+              "id": "b",
+              "text": "$f(x) = \\ln x$"
+            },
+            {
+              "id": "c",
+              "text": "$f(x) = x^2$"
+            },
+            {
+              "id": "d",
+              "text": "$f(x) = \\frac1x$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ra-q5",
+          "type": "choice",
+          "prompt": "Which statement is the Bolzano-Weierstrass theorem?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Every Cauchy sequence is bounded"
+            },
+            {
+              "id": "b",
+              "text": "Every monotone sequence converges"
+            },
+            {
+              "id": "c",
+              "text": "Every continuous function on $[a,b]$ is bounded"
+            },
+            {
+              "id": "d",
+              "text": "Every bounded sequence in $\\mathbb{R}$ has a convergent subsequence"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ra-q6",
+          "type": "long",
+          "prompt": "Prove directly from the definition that $\\displaystyle\\lim_{n\\to\\infty} \\frac{2n + 1}{n + 3} = 2$.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Estimate",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Computes the difference but bounds it poorly."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$\\left|\\frac{2n+1}{n+3} - 2\\right| = \\frac{5}{n+3} < \\frac5n$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Choice of N",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Chooses $N$ but doesn't justify."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "Given $\\varepsilon > 0$, take $N > 5/\\varepsilon$; then $n \\ge N$ gives the bound below $\\varepsilon$."
+                }
+              ]
+            },
+            {
+              "id": "c3",
+              "title": "Write-up",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Disorganised."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Logic order unclear."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "States $\\forall\\varepsilon\\,\\exists N\\,\\forall n \\ge N$ clearly."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "Let $\\varepsilon > 0$. Note $\\left|\\frac{2n+1}{n+3} - 2\\right| = \\left|\\frac{-5}{n+3}\\right| = \\frac{5}{n+3} < \\frac{5}{n}$. Choose $N \\in \\mathbb{N}$ with $N > 5/\\varepsilon$ (Archimedean property). For $n \\ge N$, $\\frac{5}{n} \\le \\frac{5}{N} < \\varepsilon$. So the limit is 2.",
+          "math": true,
+          "points": 6
+        }
+      ]
+    }
+  ]
+}

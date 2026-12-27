@@ -29,7 +29,9 @@ export function isAnswered(r: Response | undefined): boolean {
  * otherwise it is a decimal comma. The UI shows "Read as …" so the student sees the result.
  */
 export function parseNumber(raw: string): number {
-  let s = raw.trim().replace(/\s/g, '');
+  // A leading currency sign or a trailing percent sign is part of how people
+  // write the number ($180,000, 12%), not a different answer.
+  let s = raw.trim().replace(/\s/g, '').replace(/^([-+]?)[$€£¥₹]/, '$1').replace(/%$/, '');
   if (/^[-+]?\d{1,3}(,\d{3})+(\.\d+)?$/.test(s) && !/^[-+]?0,/.test(s)) s = s.replace(/,/g, '');
   else if (/^[-+]?\d*,\d+$/.test(s)) s = s.replace(',', '.');
   const frac = /^([-+]?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/.exec(s);

@@ -1,0 +1,181 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.calculus-1",
+  "title": "Calculus I: single-variable calculus",
+  "subject": "Mathematics",
+  "level": "First-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Limits, derivatives and their applications, integrals, techniques of integration and improper integrals.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "18.01 Single Variable Calculus (course outline used as a reference syllabus)",
+    "version": "Fall 2006",
+    "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "No calculator. Give exact answers.",
+  "tags": [
+    "limits",
+    "derivatives",
+    "integration",
+    "series"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "c1-q1",
+          "type": "numeric",
+          "prompt": "Evaluate $\\displaystyle\\lim_{x\\to\\infty} \\left(1 + \\frac{3}{x}\\right)^{x}$ to 4 decimal places.",
+          "answer": 20.0855,
+          "tolerance": 0.0005,
+          "points": 1,
+          "explanation": "The limit is $e^3 \\approx 20.0855$."
+        },
+        {
+          "id": "c1-q2",
+          "type": "math",
+          "prompt": "Differentiate $f(x) = \\arctan(x^2)$.",
+          "accept": [
+            "\\frac{2x}{1+x^4}"
+          ],
+          "points": 1
+        },
+        {
+          "id": "c1-q3",
+          "type": "math",
+          "prompt": "Find $\\dfrac{dy}{dx}$ for $y = x^{x}$, $x > 0$.",
+          "accept": [
+            "x^x(\\ln x+1)",
+            "x^{x}(\\ln(x)+1)"
+          ],
+          "points": 1
+        },
+        {
+          "id": "c1-q4",
+          "type": "math",
+          "prompt": "Evaluate $\\displaystyle\\int x^2 e^{x}\\,dx$. Omit the constant.",
+          "accept": [
+            "(x^2-2x+2)e^x",
+            "e^x(x^2-2x+2)"
+          ],
+          "points": 1
+        },
+        {
+          "id": "c1-q5",
+          "type": "math",
+          "prompt": "Evaluate $\\displaystyle\\int_0^{\\pi/2} \\sin^2 x\\,dx$ exactly.",
+          "accept": [
+            "\\frac{\\pi}{4}"
+          ],
+          "variables": [],
+          "points": 1
+        },
+        {
+          "id": "c1-q6",
+          "type": "choice",
+          "prompt": "Does $\\displaystyle\\int_1^{\\infty} \\frac{dx}{x^{p}}$ converge for $p = 1$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes, to $\\infty$"
+            },
+            {
+              "id": "b",
+              "text": "No, it diverges"
+            },
+            {
+              "id": "c",
+              "text": "Yes, to 1"
+            },
+            {
+              "id": "d",
+              "text": "Yes, to $\\ln 2$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "explanation": "$\\int_1^R \\frac{dx}{x} = \\ln R \\to \\infty$."
+        },
+        {
+          "id": "c1-q7",
+          "type": "math",
+          "prompt": "Find the second-order Taylor polynomial of $\\sqrt{1 + x}$ about $x = 0$.",
+          "accept": [
+            "1+\\frac{x}{2}-\\frac{x^2}{8}"
+          ],
+          "points": 1
+        },
+        {
+          "id": "c1-q8",
+          "type": "numeric",
+          "prompt": "A rectangle is inscribed under $y = 12 - x^2$ with its base on the $x$-axis, symmetric about the $y$-axis. Find its maximum area.",
+          "answer": 32,
+          "points": 1,
+          "explanation": "Area $A = 2x(12 - x^2)$; $A' = 24 - 6x^2 = 0$ at $x = 2$, giving $A = 4 \\cdot 8 = 32$."
+        },
+        {
+          "id": "c1-q9",
+          "type": "long",
+          "prompt": "State the Mean Value Theorem and use it to show that $|\\sin a - \\sin b| \\le |a - b|$ for all real $a$, $b$.",
+          "rubric": [
+            {
+              "id": "c1",
+              "title": "Statement",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "Missing or wrong."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Missing a hypothesis."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "If $f$ is continuous on $[a, b]$ and differentiable on $(a, b)$, some $c \\in (a, b)$ has $f'(c) = \\frac{f(b) - f(a)}{b - a}$."
+                }
+              ]
+            },
+            {
+              "id": "c2",
+              "title": "Application",
+              "levels": [
+                {
+                  "points": 0,
+                  "descriptor": "No valid argument."
+                },
+                {
+                  "points": 1,
+                  "descriptor": "Applies MVT but doesn't bound the derivative."
+                },
+                {
+                  "points": 2,
+                  "descriptor": "$\\sin a - \\sin b = \\cos c\\,(a - b)$ and $|\\cos c| \\le 1$, so the inequality follows (trivial if $a = b$)."
+                }
+              ]
+            }
+          ],
+          "modelAnswer": "**MVT:** if $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, there is $c \\in (a,b)$ with $f'(c) = \\frac{f(b)-f(a)}{b-a}$.\n\nFor $a \\ne b$, apply it to $\\sin$: $\\sin a - \\sin b = \\cos(c)(a - b)$ for some $c$ between them. Since $|\\cos c| \\le 1$, $|\\sin a - \\sin b| \\le |a - b|$. For $a = b$ both sides are 0.",
+          "math": true,
+          "points": 4
+        }
+      ]
+    }
+  ]
+}

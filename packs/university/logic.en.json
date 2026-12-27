@@ -1,0 +1,185 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.logic",
+  "title": "Logic (introductory formal logic)",
+  "subject": "Philosophy",
+  "level": "First-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Truth tables, validity, natural deduction, quantifiers and translation into first-order logic.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "24.241 Logic I (course outline used as a reference syllabus)",
+    "version": "Fall 2009",
+    "url": "https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "Choose the best answer.",
+  "tags": [
+    "propositional logic",
+    "validity",
+    "quantifiers",
+    "translation"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 25,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "lg-q1",
+          "type": "choice",
+          "prompt": "Which argument form is valid?",
+          "options": [
+            {
+              "id": "a",
+              "text": "P or Q; P; therefore not Q"
+            },
+            {
+              "id": "b",
+              "text": "If P then Q; not P; therefore not Q"
+            },
+            {
+              "id": "c",
+              "text": "If P then Q; not Q; therefore not P"
+            },
+            {
+              "id": "d",
+              "text": "If P then Q; Q; therefore P"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1,
+          "explanation": "Modus tollens."
+        },
+        {
+          "id": "lg-q2",
+          "type": "numeric",
+          "prompt": "How many rows does the truth table for a formula with 4 distinct sentence letters have?",
+          "answer": 16,
+          "points": 1
+        },
+        {
+          "id": "lg-q3",
+          "type": "choice",
+          "prompt": "Which formula is a tautology?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$(P \\to Q) \\to P$"
+            },
+            {
+              "id": "b",
+              "text": "$P \\to \\neg P$"
+            },
+            {
+              "id": "c",
+              "text": "$P \\wedge \\neg P$"
+            },
+            {
+              "id": "d",
+              "text": "$P \\vee \\neg P$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "lg-q4",
+          "type": "choice",
+          "prompt": "'Not every student passed' is best translated as",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\neg\\forall x\\,(Sx \\to Px)$"
+            },
+            {
+              "id": "b",
+              "text": "$\\exists x\\,(Sx \\wedge Px)$"
+            },
+            {
+              "id": "c",
+              "text": "$\\neg\\exists x\\,(Sx \\wedge Px)$"
+            },
+            {
+              "id": "d",
+              "text": "$\\forall x\\,(Sx \\to \\neg Px)$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "lg-q5",
+          "type": "choice",
+          "prompt": "$\\neg\\exists x\\, Fx$ is equivalent to",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\forall x\\, Fx$"
+            },
+            {
+              "id": "b",
+              "text": "$\\exists x\\,\\neg Fx$"
+            },
+            {
+              "id": "c",
+              "text": "$\\neg\\forall x\\, Fx$"
+            },
+            {
+              "id": "d",
+              "text": "$\\forall x\\,\\neg Fx$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "lg-q6",
+          "type": "choice",
+          "prompt": "A set of sentences is consistent when",
+          "options": [
+            {
+              "id": "a",
+              "text": "each is false"
+            },
+            {
+              "id": "b",
+              "text": "some assignment makes them all true at once"
+            },
+            {
+              "id": "c",
+              "text": "they are all tautologies"
+            },
+            {
+              "id": "d",
+              "text": "they share a sentence letter"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

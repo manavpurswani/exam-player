@@ -1,0 +1,174 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.econometrics",
+  "title": "Econometrics",
+  "subject": "Economics",
+  "level": "Third-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "OLS and its assumptions, inference, omitted variable bias, heteroskedasticity, instrumental variables and panel data.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "14.32 Econometrics (course outline used as a reference syllabus)",
+    "version": "Spring 2007",
+    "url": "https://ocw.mit.edu/courses/14-32-econometrics-spring-2007/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A calculator is allowed.",
+  "tags": [
+    "OLS",
+    "omitted variable bias",
+    "heteroskedasticity",
+    "instrumental variables"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 45,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "ecm-q1",
+          "type": "numeric",
+          "prompt": "For data $x = (1, 2, 3, 4, 5)$ and $y = (2, 4, 5, 4, 5)$, find the OLS slope.",
+          "answer": 0.6,
+          "tolerance": 0.0005,
+          "points": 1
+        },
+        {
+          "id": "ecm-q2",
+          "type": "numeric",
+          "prompt": "A coefficient estimate is 0.84 with standard error 0.35. Find the $t$-statistic for $H_0: \\beta = 0$.",
+          "answer": 2.4,
+          "tolerance": 0.005,
+          "points": 1
+        },
+        {
+          "id": "ecm-q3",
+          "type": "choice",
+          "prompt": "If a relevant variable positively correlated with $x$ and with a positive effect on $y$ is omitted, the OLS estimate of $x$'s coefficient is",
+          "options": [
+            {
+              "id": "a",
+              "text": "unbiased but inefficient"
+            },
+            {
+              "id": "b",
+              "text": "always zero"
+            },
+            {
+              "id": "c",
+              "text": "biased downward"
+            },
+            {
+              "id": "d",
+              "text": "biased upward"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ecm-q4",
+          "type": "choice",
+          "prompt": "Heteroskedasticity in a linear regression makes OLS",
+          "options": [
+            {
+              "id": "a",
+              "text": "impossible to compute"
+            },
+            {
+              "id": "b",
+              "text": "biased and inconsistent"
+            },
+            {
+              "id": "c",
+              "text": "more efficient than GLS"
+            },
+            {
+              "id": "d",
+              "text": "unbiased but the usual standard errors wrong"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ecm-q5",
+          "type": "choice",
+          "prompt": "A valid instrument $Z$ for $X$ must be",
+          "options": [
+            {
+              "id": "a",
+              "text": "uncorrelated with $X$"
+            },
+            {
+              "id": "b",
+              "text": "the same as $Y$"
+            },
+            {
+              "id": "c",
+              "text": "correlated with $X$ and uncorrelated with the error term"
+            },
+            {
+              "id": "d",
+              "text": "correlated with the error term"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ecm-q6",
+          "type": "choice",
+          "prompt": "Fixed-effects panel regression removes bias from",
+          "options": [
+            {
+              "id": "a",
+              "text": "all omitted variables"
+            },
+            {
+              "id": "b",
+              "text": "unobserved factors that are constant over time within each unit"
+            },
+            {
+              "id": "c",
+              "text": "reverse causality"
+            },
+            {
+              "id": "d",
+              "text": "measurement error in $Y$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ecm-q7",
+          "type": "numeric",
+          "prompt": "A regression has residual sum of squares 30 and total sum of squares 120. Find $R^2$.",
+          "answer": 0.75,
+          "tolerance": 1e-09,
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

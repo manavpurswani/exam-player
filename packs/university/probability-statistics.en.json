@@ -1,0 +1,154 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.uni.probability-statistics",
+  "title": "Probability and statistics",
+  "subject": "Statistics",
+  "level": "First or second-year university",
+  "language": "en",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Counting, conditional probability, random variables, expectation, common distributions, the central limit theorem, estimation and hypothesis tests.",
+  "curriculum": "University",
+  "stage": "university",
+  "syllabus": {
+    "body": "MIT OpenCourseWare",
+    "name": "18.05 Introduction to Probability and Statistics (course outline used as a reference syllabus)",
+    "version": "Spring 2022",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+    "checked": "2026-12-26"
+  },
+  "instructions": "A scientific calculator is allowed.",
+  "tags": [
+    "probability",
+    "distributions",
+    "CLT",
+    "confidence intervals",
+    "hypothesis tests"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Exam",
+      "minutes": 50,
+      "calculator": "scientific",
+      "questions": [
+        {
+          "id": "ps-q1",
+          "type": "numeric",
+          "prompt": "Two cards are drawn without replacement from a standard 52-card deck. Find the probability both are hearts, to 4 decimal places.",
+          "answer": 0.0588,
+          "tolerance": 0.0001,
+          "points": 1
+        },
+        {
+          "id": "ps-q2",
+          "type": "numeric",
+          "prompt": "$X$ has density $f(x) = 3x^2$ on $[0, 1]$. Find $E[X]$.",
+          "answer": 0.75,
+          "tolerance": 1e-09,
+          "points": 1
+        },
+        {
+          "id": "ps-q3",
+          "type": "numeric",
+          "prompt": "For the same $X$, find $\\operatorname{Var}(X)$ to 4 decimal places.",
+          "answer": 0.0375,
+          "tolerance": 0.0001,
+          "points": 1
+        },
+        {
+          "id": "ps-q4",
+          "type": "numeric",
+          "prompt": "Calls arrive as a Poisson process with rate 3 per hour. Find the probability of no calls in an hour, to 4 decimal places.",
+          "answer": 0.0498,
+          "tolerance": 0.0001,
+          "points": 1
+        },
+        {
+          "id": "ps-q5",
+          "type": "numeric",
+          "prompt": "A population has mean 50 and standard deviation 10. Using the CLT, approximate the probability that the mean of a sample of 100 exceeds 52. Give 4 decimal places.",
+          "answer": 0.0228,
+          "tolerance": 0.0002,
+          "points": 1
+        },
+        {
+          "id": "ps-q6",
+          "type": "numeric",
+          "prompt": "A sample of 16 has mean 72 and standard deviation 8. Find the lower end of a 95% $t$-confidence interval for the mean, to 2 decimal places.",
+          "answer": 67.74,
+          "tolerance": 0.02,
+          "points": 1,
+          "explanation": "$72 - t_{0.975,15} \\cdot \\frac{8}{4} = 72 - 2.131 \\times 2 \\approx 67.74$."
+        },
+        {
+          "id": "ps-q7",
+          "type": "choice",
+          "prompt": "A test has significance level 0.05. Which statement is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The null hypothesis is true with probability 0.95"
+            },
+            {
+              "id": "b",
+              "text": "The alternative is true with probability 0.05"
+            },
+            {
+              "id": "c",
+              "text": "The p-value is always 0.05"
+            },
+            {
+              "id": "d",
+              "text": "If the null hypothesis is true, the test rejects it 5% of the time"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ps-q8",
+          "type": "numeric",
+          "prompt": "A disease affects 1% of people. A test detects it 90% of the time and gives false positives 5% of the time. Given a positive test, find the probability of disease, to 4 decimal places.",
+          "answer": 0.1538,
+          "tolerance": 0.0002,
+          "points": 1
+        },
+        {
+          "id": "ps-q9",
+          "type": "choice",
+          "prompt": "The maximum likelihood estimate of $p$ from 7 successes in 20 Bernoulli trials is",
+          "options": [
+            {
+              "id": "a",
+              "text": "0.35"
+            },
+            {
+              "id": "b",
+              "text": "0.2"
+            },
+            {
+              "id": "c",
+              "text": "0.7"
+            },
+            {
+              "id": "d",
+              "text": "0.5"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}
