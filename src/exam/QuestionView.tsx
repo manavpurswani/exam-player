@@ -45,7 +45,7 @@ export function QuestionHeader({
         type="button"
         onClick={() => dispatch({ type: 'flag', q: q.id })}
         aria-pressed={flagged}
-        className={`inline-flex h-8 items-center gap-1.5 rounded-md px-2.5 text-sm font-medium ${flagged ? 'tint-flag' : 'text-muted hover:bg-sunk hover:text-ink'}`}
+        className={`inline-flex h-8 pointer-coarse:h-11 items-center gap-1.5 rounded-md px-2.5 text-sm font-medium ${flagged ? 'tint-flag' : 'text-muted hover:bg-sunk hover:text-ink'}`}
       >
         <FlagIcon filled={flagged} />
         {flagged ? t('markedForReview') : t('markForReview')}

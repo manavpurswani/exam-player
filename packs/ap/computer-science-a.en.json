@@ -400,7 +400,7 @@
                 },
                 {
                   "points": 2,
-                  "descriptor": "Compares each element with its neighbour, staying in bounds."
+                  "descriptor": "Compares each element with its neighbor, staying in bounds."
                 }
               ]
             },
@@ -418,7 +418,7 @@
                 },
                 {
                   "points": 2,
-                  "descriptor": "Increments on equal neighbours and resets to 1 otherwise."
+                  "descriptor": "Increments on equal neighbors and resets to 1 otherwise."
                 }
               ]
             },

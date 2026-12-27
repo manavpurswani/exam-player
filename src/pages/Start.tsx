@@ -23,7 +23,7 @@ function loadSitting(): AttemptSettings {
 /** How to sit it: timed or practice, extra time, breaks. Remembered for next time on this device. */
 function SittingOptions({ value, onChange, assigned, minutes, t }: { value: AttemptSettings; onChange: (s: AttemptSettings) => void; assigned: boolean; minutes: number; t: T }) {
   const radio = 'peer sr-only';
-  const seg = 'flex min-h-10 cursor-pointer items-center justify-center rounded-md px-2 text-sm hover:bg-sunk peer-checked:bg-ink peer-checked:font-medium peer-checked:text-ground peer-checked:hover:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-1 peer-focus-visible:outline-[var(--focus)]';
+  const seg = 'flex min-h-10 pointer-coarse:min-h-11 cursor-pointer items-center justify-center rounded-md px-2 text-sm hover:bg-sunk peer-checked:bg-ink peer-checked:font-medium peer-checked:text-ground peer-checked:hover:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-1 peer-focus-visible:outline-[var(--focus)]';
   const practice = value.mode === 'practice';
   return (
     <div className="space-y-4">

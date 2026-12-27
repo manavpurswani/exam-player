@@ -92,7 +92,7 @@
             },
             {
               "id": "c3",
-              "title": "Organisation and language",
+              "title": "Organization and language",
               "levels": [
                 {
                   "points": 0,
@@ -100,7 +100,7 @@
                 },
                 {
                   "points": 1,
-                  "descriptor": "Organised, with some lapses."
+                  "descriptor": "Organized, with some lapses."
                 },
                 {
                   "points": 2,
@@ -109,7 +109,7 @@
               ]
             }
           ],
-          "modelAnswer": "A strong response takes a qualified position: libraries often deliver broader benefits (free access to information, internet and study space for people who lack it at home, programmes across all ages), but the claim fails where a community's pressing problem is health or social isolation that sports facilities address, or where libraries already exist and are underused. It might argue that the better question is which investment fills an unmet need, using examples such as a rural town without broadband (library) and a dense neighbourhood without safe outdoor space (sports facility).",
+          "modelAnswer": "A strong response takes a qualified position: libraries often deliver broader benefits (free access to information, internet and study space for people who lack it at home, programmes across all ages), but the claim fails where a community's pressing problem is health or social isolation that sports facilities address, or where libraries already exist and are underused. It might argue that the better question is which investment fills an unmet need, using examples such as a rural town without broadband (library) and a dense neighborhood without safe outdoor space (sports facility).",
           "wordLimit": 700,
           "points": 6
         }
@@ -124,15 +124,15 @@
         {
           "id": "gre-q2",
           "type": "choice",
-          "prompt": "Choose the word that best completes the sentence.\n\nFar from being ______, the professor's lectures were so carefully organised that even students who disliked the subject found them easy to follow.",
+          "prompt": "Choose the word that best completes the sentence.\n\nFar from being ______, the professor's lectures were so carefully organized that even students who disliked the subject found them easy to follow.",
           "options": [
             {
               "id": "a",
-              "text": "concise"
+              "text": "methodical"
             },
             {
               "id": "b",
-              "text": "methodical"
+              "text": "concise"
             },
             {
               "id": "c",
@@ -151,7 +151,7 @@
             "e"
           ],
           "points": 1,
-          "explanation": "'Far from being' signals the opposite of 'carefully organised': disjointed."
+          "explanation": "'Far from being' signals the opposite of 'carefully organized': disjointed."
         },
         {
           "id": "gre-q3",

@@ -169,7 +169,7 @@ def biology():
     p = Pack(
         "ap/biology.en.json", "community.ap.biology", "AP Biology: mixed practice", "Biology", "AP Biology", "AP", "secondary",
         syllabus={"body": CB, "name": "AP Biology Course and Exam Description", "version": "effective fall 2025", "url": CED + "ap-biology-course-and-exam-description.pdf"},
-        description="Chemistry of life, cells, energetics, signalling and the cell cycle, heredity, gene expression, evolution and ecology.",
+        description="Chemistry of life, cells, energetics, signaling and the cell cycle, heredity, gene expression, evolution and ecology.",
         instructions="A calculator is allowed. A few questions use the formulas in the Reference panel.",
         tags=["cells", "genetics", "evolution", "ecology", "hardy-weinberg", "enzymes"], prefix="bio",
     )

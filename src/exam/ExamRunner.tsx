@@ -23,7 +23,7 @@ function Timer({ ms, lowAt, hidden, onToggle, practice, elapsed, onPause }: { ms
   const low = !practice && ms <= lowAt;
   // As in most on-screen exams, the clock can't be hidden in the last few minutes.
   const isHidden = hidden && !low;
-  const small = 'min-h-6 rounded-full border border-line px-2.5 text-[11px] font-medium text-muted hover:bg-sunk hover:text-ink';
+  const small = 'relative min-h-6 rounded-full after:absolute after:-inset-x-1 after:-inset-y-2.5 after:content-[\'\'] border border-line px-2.5 text-[11px] font-medium text-muted hover:bg-sunk hover:text-ink';
   return (
     <div className="flex flex-col items-center">
       <div className={`num h-7 text-xl font-semibold leading-7 ${low ? 'text-bad' : ''}`} role="timer" aria-live="off" aria-label={practice ? t('practiceSoFar', { t: fmtDuration(elapsed) }) : isHidden ? t('timerHidden') : t('timeRemaining', { t: fmtDuration(ms) })}>
@@ -213,7 +213,7 @@ export function ExamRunner({ id }: { id: string }) {
       <header className="grid h-16 shrink-0 grid-cols-[1fr_auto_1fr] items-center gap-2 border-b border-line bg-surface px-3 sm:px-5">
         <div className="min-w-0">
           <p className="truncate text-sm font-semibold" title={section.title}>{section.title}</p>
-          <button type="button" onClick={() => setDirections(section.id)} className="text-xs text-muted underline-offset-2 hover:text-ink hover:underline">
+          <button type="button" onClick={() => setDirections(section.id)} className="relative text-xs text-muted after:absolute after:-inset-x-1 after:-inset-y-3.5 after:content-[''] underline-offset-2 hover:text-ink hover:underline">
             {t('directions')}<span className="max-sm:hidden">{attempt.pack.sections.length > 1 ? ` · ${t('sectionOf', { n: attempt.sectionIndex + 1, total: attempt.pack.sections.length })}` : ''}</span>
           </button>
         </div>
@@ -358,7 +358,7 @@ export function ExamRunner({ id }: { id: string }) {
           type="button"
           onClick={() => setNav(!nav)}
           aria-expanded={nav}
-          className="inline-flex h-10 items-center gap-2 whitespace-nowrap rounded-lg bg-ink px-4 text-sm font-semibold text-ground active:scale-[0.98] max-sm:px-3"
+          className="inline-flex h-10 pointer-coarse:h-11 items-center gap-2 whitespace-nowrap rounded-lg bg-ink px-4 text-sm font-semibold text-ground active:scale-[0.98] max-sm:px-3"
         >
           {review ? t('review') : <span className="num">{t('questionOf', { n: offset + qIndex + 1, total: offset + section.questions.length })}</span>}
           <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" className={nav ? '' : 'rotate-180'}><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg>

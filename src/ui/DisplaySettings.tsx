@@ -18,7 +18,7 @@ function Segmented<K extends keyof Prefs>({ name, label, value, options, hint }:
               checked={value === v}
               onChange={() => setPrefs({ [name]: v } as Partial<Prefs>)}
             />
-            <span className="flex min-h-10 cursor-pointer items-center justify-center whitespace-nowrap rounded-md px-3 text-sm hover:bg-sunk peer-checked:bg-ink peer-checked:font-medium peer-checked:text-ground peer-checked:hover:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-1 peer-focus-visible:outline-[var(--focus)]">
+            <span className="flex min-h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-md px-3 text-sm hover:bg-sunk peer-checked:bg-ink peer-checked:font-medium peer-checked:text-ground peer-checked:hover:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-1 peer-focus-visible:outline-[var(--focus)]">
               {l}
             </span>
           </label>
@@ -66,7 +66,7 @@ function OverlayPicker({ value }: { value: Prefs['overlay'] }) {
         {OVERLAYS.map(([v, l, c]) => (
           <label key={v} className="cursor-pointer">
             <input type="radio" name={`${id}-overlay`} className="peer sr-only" checked={value === v} onChange={() => setPrefs({ overlay: v })} />
-            <span className="flex min-h-10 items-center gap-2 rounded-lg border border-line px-3 text-sm peer-checked:border-ink peer-checked:font-medium peer-checked:ring-2 peer-checked:ring-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--focus)]">
+            <span className="flex min-h-11 items-center gap-2 rounded-lg border border-line px-3 text-sm peer-checked:border-ink peer-checked:font-medium peer-checked:ring-2 peer-checked:ring-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[var(--focus)]">
               <span aria-hidden="true" className="h-4 w-4 rounded-full border border-line" style={{ background: c || 'var(--surface)' }} />
               {l}
             </span>
@@ -116,11 +116,11 @@ export function DisplaySettings({ onDone }: { onDone?: () => void }) {
         <Toggle label="Reduce motion" hint="Turns off movement in the interface. Your device's own setting is always respected." checked={p.motion === 'reduce'} onChange={(v) => setPrefs({ motion: v ? 'reduce' : 'system' })} />
       </div>
       <div className="flex items-center justify-between gap-3 border-t border-line pt-4">
-        <button type="button" className="min-h-10 text-sm text-muted underline underline-offset-2 hover:text-ink disabled:opacity-40" disabled={prefsChanged(p) === 0} onClick={resetPrefs}>
+        <button type="button" className="min-h-11 text-sm text-muted underline underline-offset-2 hover:text-ink disabled:opacity-40" disabled={prefsChanged(p) === 0} onClick={resetPrefs}>
           Reset to standard
         </button>
         {onDone && (
-          <button type="button" onClick={onDone} className="inline-flex h-10 items-center rounded-lg border border-line bg-surface px-4 text-sm font-medium hover:bg-sunk active:scale-[0.98]">
+          <button type="button" onClick={onDone} className="inline-flex h-11 items-center rounded-lg border border-line bg-surface px-4 text-sm font-medium hover:bg-sunk active:scale-[0.98]">
             Done
           </button>
         )}

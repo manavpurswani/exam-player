@@ -138,7 +138,7 @@ export function Library() {
   }, [shown]);
   const stageCount = (st: Stage | '') => all.filter((e) => (!st || e.stage === st) && (!lang || e.language === lang)).length;
   const bodyOf = (g: string) => shown.find((e) => groupOf(e) === g && e.syllabusBody)?.syllabusBody;
-  const pill = (on: boolean) => `inline-flex min-h-10 items-center gap-1.5 whitespace-nowrap rounded-full border px-3.5 text-sm ${on ? 'border-ink bg-ink font-medium text-ground' : 'border-line bg-surface hover:bg-sunk'}`;
+  const pill = (on: boolean) => `inline-flex min-h-10 pointer-coarse:min-h-11 items-center gap-1.5 whitespace-nowrap rounded-full border px-3.5 text-sm ${on ? 'border-ink bg-ink font-medium text-ground' : 'border-line bg-surface hover:bg-sunk'}`;
 
   return (
     <Page wide>
@@ -161,10 +161,10 @@ export function Library() {
         ))}
       </nav>
       {curricula.length > 1 && (
-        <div className="mt-3 flex flex-wrap gap-1.5" role="group" aria-label="Curriculum or exam">
-          <button type="button" aria-pressed={!cur} onClick={() => setCur('')} className={`min-h-9 rounded-lg px-3 text-sm ${!cur ? 'tint-accent font-medium' : 'text-muted hover:bg-sunk hover:text-ink'}`}>All</button>
+        <div className="-mx-4 mt-3 flex gap-1.5 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0" role="group" aria-label="Curriculum or exam">
+          <button type="button" aria-pressed={!cur} onClick={() => setCur('')} className={`min-h-9 shrink-0 whitespace-nowrap pointer-coarse:min-h-11 rounded-lg px-3 text-sm ${!cur ? 'tint-accent font-medium' : 'text-muted hover:bg-sunk hover:text-ink'}`}>All</button>
           {curricula.map(([c, n]) => (
-            <button key={c} type="button" aria-pressed={cur === c} onClick={() => setCur(cur === c ? '' : c)} className={`min-h-9 rounded-lg px-3 text-sm ${cur === c ? 'tint-accent font-medium' : 'text-muted hover:bg-sunk hover:text-ink'}`}>
+            <button key={c} type="button" aria-pressed={cur === c} onClick={() => setCur(cur === c ? '' : c)} className={`min-h-9 shrink-0 whitespace-nowrap pointer-coarse:min-h-11 rounded-lg px-3 text-sm ${cur === c ? 'tint-accent font-medium' : 'text-muted hover:bg-sunk hover:text-ink'}`}>
               {c} <span className="num text-xs">{n}</span>
             </button>
           ))}

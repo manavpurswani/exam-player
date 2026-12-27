@@ -472,7 +472,7 @@
               ]
             }
           ],
-          "modelAnswer": "(a) An experiment: participants were randomly assigned to conditions. (b) The number of words each student recalled after one week. (c) The music group's mean (14.2) was lower than the silent group's (16.8), with similar standard deviations, so the groups varied about equally around different centres. (d) Informed consent (or debriefing). (e) The sample is all university students, so the effect may differ for younger or older people. (f) Encoding specificity says memory works best when the retrieval context matches the encoding context; the music group learned with music but recalled in silence, a mismatch, so their recall suffered.",
+          "modelAnswer": "(a) An experiment: participants were randomly assigned to conditions. (b) The number of words each student recalled after one week. (c) The music group's mean (14.2) was lower than the silent group's (16.8), with similar standard deviations, so the groups varied about equally around different centers. (d) Informed consent (or debriefing). (e) The sample is all university students, so the effect may differ for younger or older people. (f) Encoding specificity says memory works best when the retrieval context matches the encoding context; the music group learned with music but recalled in silence, a mismatch, so their recall suffered.",
           "points": 7,
           "stimulus": "psy-study"
         }

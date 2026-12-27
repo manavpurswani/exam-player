@@ -59,7 +59,7 @@ export function Dialog({ open, onClose, title, children, wide }: { open: boolean
           >
             <div className="mb-3 flex items-start justify-between gap-4">
               <h2 className="font-display text-xl font-semibold">{title}</h2>
-              <button type="button" onClick={onClose} className="-mr-2 -mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-md text-muted hover:bg-sunk hover:text-ink" aria-label="Close">
+              <button type="button" onClick={onClose} className="-mr-2 -mt-1 flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-muted hover:bg-sunk hover:text-ink" aria-label="Close">
                 <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
               </button>
             </div>

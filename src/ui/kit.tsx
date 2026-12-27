@@ -21,7 +21,7 @@ export function Button({
   children,
   ...rest
 }: ButtonHTMLAttributes<HTMLButtonElement> & { variant?: Variant; size?: 'sm' | 'md' | 'lg'; ref?: Ref<HTMLButtonElement> }) {
-  const sz = size === 'sm' ? 'h-8 px-3 text-sm' : size === 'lg' ? 'h-12 px-6 text-base' : 'h-10 px-4 text-sm';
+  const sz = size === 'sm' ? 'h-8 px-3 text-sm pointer-coarse:h-11' : size === 'lg' ? 'h-12 px-6 text-base' : 'h-10 px-4 text-sm pointer-coarse:h-11';
   return (
     <button
       type="button"
@@ -34,7 +34,7 @@ export function Button({
 }
 
 export function LinkButton({ to, variant = 'secondary', size = 'md', className = '', children }: { to: string; variant?: Variant; size?: 'sm' | 'md' | 'lg'; className?: string; children: ReactNode }) {
-  const sz = size === 'sm' ? 'h-8 px-3 text-sm' : size === 'lg' ? 'h-12 px-6 text-base' : 'h-10 px-4 text-sm';
+  const sz = size === 'sm' ? 'h-8 px-3 text-sm pointer-coarse:h-11' : size === 'lg' ? 'h-12 px-6 text-base' : 'h-10 px-4 text-sm pointer-coarse:h-11';
   return (
     <a href={to} className={`inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-[filter,background-color] duration-100 active:scale-[0.98] select-none ${sz} ${variants[variant]} ${className}`}>
       {children}
@@ -61,7 +61,7 @@ export function Field({ label, hint, children }: { label: string; hint?: string;
 }
 
 export const inputCls =
-  'w-full rounded-lg border border-line bg-surface px-3 h-10 text-[15px] text-ink placeholder:text-muted/70 focus:outline-2 focus:outline-[var(--focus)] focus:outline-offset-1';
+  'w-full rounded-lg border border-line bg-surface px-3 h-10 pointer-coarse:h-11 text-[15px] text-ink placeholder:text-muted/70 focus:outline-2 focus:outline-[var(--focus)] focus:outline-offset-1';
 
 export const textareaCls =
   'w-full rounded-lg border border-line bg-surface px-3 py-2 text-[15px] text-ink placeholder:text-muted/70 focus:outline-2 focus:outline-[var(--focus)] focus:outline-offset-1';
@@ -72,7 +72,7 @@ export function Skeleton({ className = '' }: { className?: string }) {
 
 export function Logo({ className = '' }: { className?: string }) {
   return (
-    <a href={href()} className={`inline-flex items-center gap-2 font-display text-[17px] font-semibold tracking-tight ${className}`}>
+    <a href={href()} className={`inline-flex min-h-10 pointer-coarse:min-h-11 items-center gap-2 font-display text-[17px] font-semibold tracking-tight ${className}`}>
       <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true">
         <rect x="3" y="3" width="26" height="26" rx="7" fill="var(--accent)" />
         <path d="M10 11h12M10 16h12M10 21h7" stroke="var(--accent-ink)" strokeWidth="2.6" strokeLinecap="round" />
@@ -89,7 +89,7 @@ export function DisplayButton({ className = '' }: { className?: string }) {
   const n = prefsChanged(p);
   return (
     <>
-      <button type="button" onClick={() => setOpen(true)} className={`inline-flex min-h-10 items-center gap-1.5 rounded-md px-3 text-muted hover:bg-sunk hover:text-ink ${className}`} aria-haspopup="dialog">
+      <button type="button" onClick={() => setOpen(true)} className={`inline-flex min-h-10 pointer-coarse:min-h-11 items-center gap-1.5 rounded-md px-3 text-muted hover:bg-sunk hover:text-ink ${className}`} aria-haspopup="dialog">
         <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 16 8.5 4h1L15 16M5.3 11.5h6.4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /><path d="M14.5 9.5c1.6 0 2.5.8 2.5 2.3V16m0-2.7c-.4 1.7-1.5 2.9-3 2.9-1.2 0-2-.7-2-1.7 0-1.3 1.3-1.9 5-1.9" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" /></svg>
         <span className="max-sm:sr-only">Display</span>{n ? <span className="num rounded bg-sunk px-1 text-[11px] text-ink">{n}</span> : null}
       </button>
@@ -108,7 +108,7 @@ const NAV: [string, string][] = [
 
 export function SiteHeader({ right }: { right?: ReactNode }) {
   const [menu, setMenu] = useState(false);
-  const link = 'flex min-h-10 items-center rounded-md px-3 text-muted hover:bg-sunk hover:text-ink';
+  const link = 'flex min-h-10 pointer-coarse:min-h-11 items-center rounded-md px-3 text-muted hover:bg-sunk hover:text-ink';
   return (
     <header className="no-print border-b border-line bg-surface/80 backdrop-blur supports-[backdrop-filter]:bg-surface/70 sticky top-0 z-30">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-4">
@@ -148,13 +148,13 @@ export function SiteFooter() {
             not proctoring software. Exam and curriculum names are trademarks of their owners, used only to say what a pack practises.
           </p>
         </div>
-        <div className="grid grid-cols-2 gap-x-10 gap-y-2">
-          <a className="hover:text-ink" href={href('library')}>Library</a>
-          <a className="hover:text-ink" href={href('teach')}>For teachers</a>
-          <a className="hover:text-ink" href={href('data')}>Your data</a>
-          <a className="hover:text-ink" href="https://github.com/manavpurswani/exam-player">Source code</a>
-          <a className="hover:text-ink" href={href('privacy')}>Privacy</a>
-          <a className="hover:text-ink" href={href('terms')}>Terms</a>
+        <div className="grid grid-cols-2 gap-x-10 gap-y-2 pointer-coarse:gap-y-0">
+          <a className="hover:text-ink pointer-coarse:inline-flex pointer-coarse:min-h-11 pointer-coarse:items-center" href={href('library')}>Library</a>
+          <a className="hover:text-ink pointer-coarse:inline-flex pointer-coarse:min-h-11 pointer-coarse:items-center" href={href('teach')}>For teachers</a>
+          <a className="hover:text-ink pointer-coarse:inline-flex pointer-coarse:min-h-11 pointer-coarse:items-center" href={href('data')}>Your data</a>
+          <a className="hover:text-ink pointer-coarse:inline-flex pointer-coarse:min-h-11 pointer-coarse:items-center" href="https://github.com/manavpurswani/exam-player">Source code</a>
+          <a className="hover:text-ink pointer-coarse:inline-flex pointer-coarse:min-h-11 pointer-coarse:items-center" href={href('privacy')}>Privacy</a>
+          <a className="hover:text-ink pointer-coarse:inline-flex pointer-coarse:min-h-11 pointer-coarse:items-center" href={href('terms')}>Terms</a>
         </div>
       </div>
     </footer>

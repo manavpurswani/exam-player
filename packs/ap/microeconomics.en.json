@@ -422,7 +422,7 @@
         {
           "id": "mic-q13",
           "type": "long",
-          "prompt": "A monopolist faces the demand schedule below and has a constant marginal cost of \\$4.\n\n| Price (\\$) | 12 | 10 | 8 | 6 | 4 |\n|---|---|---|---|---|---|\n| Quantity | 1 | 2 | 3 | 4 | 5 |\n\n(a) Calculate total revenue and marginal revenue at each quantity.\n(b) Identify the profit-maximizing quantity and price.\n(c) Identify the allocatively efficient quantity and explain why the monopolist doesn't produce it.\n(d) If the firm could practise perfect price discrimination, what quantity would it produce?",
+          "prompt": "A monopolist faces the demand schedule below and has a constant marginal cost of \\$4.\n\n| Price (\\$) | 12 | 10 | 8 | 6 | 4 |\n|---|---|---|---|---|---|\n| Quantity | 1 | 2 | 3 | 4 | 5 |\n\n(a) Calculate total revenue and marginal revenue at each quantity.\n(b) Identify the profit-maximizing quantity and price.\n(c) Identify the allocatively efficient quantity and explain why the monopolist doesn't produce it.\n(d) If the firm could practice perfect price discrimination, what quantity would it produce?",
           "rubric": [
             {
               "id": "c1",
