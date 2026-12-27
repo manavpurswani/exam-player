@@ -8,6 +8,35 @@ import { Marked } from 'marked';
 
 const marked = new Marked({ gfm: true, breaks: false });
 
+// Opening a pack must not contact anyone. A remote image would load the
+// moment the question shows, telling its host who opened the pack and when
+// (a tracking pixel in a shared pack). Embedded images (data:) still show;
+// a remote one becomes a link the student can choose to open. Every link
+// opens in a new tab so an exam is never navigated away from by accident.
+DOMPurify.addHook('afterSanitizeAttributes', (node) => {
+  if (node.tagName === 'IMG') {
+    const src = node.getAttribute('src') ?? '';
+    if (!/^data:image\//i.test(src)) {
+      const a = document.createElement('a');
+      let host = '';
+      try {
+        host = new URL(src).host;
+      } catch {
+        /* not a URL: dropped below */
+      }
+      if (!host) return void node.remove();
+      a.setAttribute('href', src);
+      a.textContent = `Image: ${node.getAttribute('alt') || 'picture'} (${host})`;
+      node.replaceWith(a);
+      node = a;
+    }
+  }
+  if (node.tagName === 'A' && node.getAttribute('href')) {
+    node.setAttribute('target', '_blank');
+    node.setAttribute('rel', 'noopener noreferrer');
+  }
+});
+
 function renderMath(src: string, display: boolean) {
   try {
     return katex.renderToString(src, { displayMode: display, throwOnError: false, output: 'htmlAndMathml', strict: 'ignore' });
@@ -38,6 +67,7 @@ export function renderMarkdown(src: string, inline = false): string {
     FORBID_TAGS: ['style', 'iframe', 'form', 'input', 'button', 'textarea', 'select'],
     FORBID_ATTR: ['style'],
     ALLOWED_URI_REGEXP: /^(?:https?:|mailto:|data:image\/(?:png|jpe?g|gif|webp);)/i,
+    ADD_ATTR: ['target'],
   });
   const withKatex = clean.replace(/KTXMATH(\d+)KTX/g, (_, i) => math[Number(i)] ?? '');
   cache.set(key, withKatex);

@@ -42,7 +42,7 @@ The easiest way to write one is the editor in the app (**Teach → New pack**), 
 
 ## Text, maths and code
 
-Every `prompt`, `text`, `body`, `explanation`, `instructions` and `modelAnswer` is **Markdown**. Maths uses `$inline$` and `$$display$$` LaTeX (rendered with KaTeX). Code blocks use fenced Markdown. HTML is sanitised: no scripts, styles or forms.
+Every `prompt`, `text`, `body`, `explanation`, `instructions` and `modelAnswer` is **Markdown**. Maths uses `$inline$` and `$$display$$` LaTeX (rendered with KaTeX). Code blocks use fenced Markdown. HTML is sanitised: no scripts, styles or forms. Images must be embedded as `data:` URIs (PNG, JPEG, GIF or WebP); an image on another server is shown as a link instead, so opening a pack never contacts anyone. Links open in a new tab.
 
 In JSON, backslashes must be doubled: `"$\\frac{1}{2}$"`.
 
