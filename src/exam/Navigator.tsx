@@ -16,7 +16,7 @@ function Cell({ n, answered, flagged, current, onClick }: { n: number; answered:
       type="button"
       onClick={onClick}
       aria-label={`${t('question')} ${n}${answered ? t('cellAnswered') : t('cellNotAnswered')}${flagged ? t('markedSuffix') : ''}${current ? t('cellCurrent') : ''}`}
-      className={`relative flex h-10 w-10 items-center justify-center rounded-md text-sm font-semibold num active:scale-[0.97] ${
+      className={`relative flex h-11 w-11 items-center justify-center rounded-md text-sm font-semibold num active:scale-[0.97] ${
         answered ? 'bg-accent text-accent-ink' : 'border-2 border-dashed border-[color-mix(in_srgb,var(--ink)_35%,var(--line))] text-ink'
       } ${current ? 'ring-2 ring-ink ring-offset-2 ring-offset-surface' : ''}`}
     >
@@ -95,7 +95,7 @@ export function NavigatorPopover({
                 <p className="font-semibold">{section.title}</p>
                 <div className="mt-2"><Legend /></div>
               </div>
-              <button type="button" onClick={onClose} className="rounded-md p-1 text-muted hover:bg-sunk" aria-label={t('close')}>
+              <button type="button" onClick={onClose} className="-m-2.5 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-muted hover:bg-sunk" aria-label={t('close')}>
                 <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
               </button>
             </div>

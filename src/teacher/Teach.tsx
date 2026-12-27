@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { assignmentFromPack } from '../pack/attempt';
 import type { Assignment, Pack } from '../pack/types';
-import { loadPack, useCatalog } from '../library/catalog';
+import { groupForPicker, loadPack, useCatalog } from '../library/catalog';
 import { go, href } from '../lib/router';
 import { deletePack, listAssignments, listPacks, saveAssignment } from '../store/db';
 import { Button, Card, Chip, Empty, Field, inputCls, LinkButton, Page } from '../ui/kit';
@@ -42,8 +42,12 @@ function NewAssignment({ onDone }: { onDone: () => void }) {
         <Field label="Pack">
           <select className={inputCls} value={packId} onChange={(e) => setPackId(e.target.value)}>
             <option value="">Choose a pack…</option>
-            {entries?.map((e) => (
-              <option key={e.id} value={e.id}>{e.title}{e.source === 'local' ? ' (yours)' : ''}</option>
+            {entries && groupForPicker(entries).map((g) => (
+              <optgroup key={g.label} label={g.label}>
+                {g.entries.map((e) => (
+                  <option key={e.id} value={e.id}>{e.title}</option>
+                ))}
+              </optgroup>
             ))}
           </select>
         </Field>

@@ -95,27 +95,27 @@
         {
           "id": "m1-q3",
           "type": "choice",
-          "prompt": "¿Cuál expresión es igual a $\\sqrt{50} + \\sqrt{18}$?",
+          "prompt": "¿Cuál expresión es igual a $\\sqrt{75} - \\sqrt{12}$?",
           "options": [
             {
               "id": "a",
-              "text": "$8\\sqrt{2}$"
+              "text": "$\\sqrt{63}$"
             },
             {
               "id": "b",
-              "text": "$\\sqrt{68}$"
+              "text": "$7\\sqrt{3}$"
             },
             {
               "id": "c",
-              "text": "$15\\sqrt{2}$"
+              "text": "$3\\sqrt{7}$"
             },
             {
               "id": "d",
-              "text": "$2\\sqrt{17}$"
+              "text": "$3\\sqrt{3}$"
             }
           ],
           "answer": [
-            "a"
+            "d"
           ],
           "points": 1
         },

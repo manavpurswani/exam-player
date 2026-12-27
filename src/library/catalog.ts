@@ -82,3 +82,27 @@ export const LANGUAGE_NAMES: Record<string, string> = {
 export function languageName(tag: string) {
   return LANGUAGE_NAMES[tag] ?? LANGUAGE_NAMES[tag.split('-')[0]] ?? tag;
 }
+
+const STAGE_ORDER = ['secondary', 'admissions', 'university', 'graduate'] as const;
+const STAGE_NAMES: Record<string, string> = { secondary: 'School', admissions: 'Admissions tests', university: 'University', graduate: 'Postgraduate' };
+
+/**
+ * Packs grouped for a long <select>: the teacher's own packs first, then by
+ * stage and curriculum ("School · AP"), titles sorted inside each group.
+ */
+export function groupForPicker(entries: CatalogEntry[]): { label: string; entries: CatalogEntry[] }[] {
+  const groups = new Map<string, { label: string; rank: string; entries: CatalogEntry[] }>();
+  for (const e of entries) {
+    const stage = e.stage ?? '';
+    const si = STAGE_ORDER.indexOf(stage as (typeof STAGE_ORDER)[number]);
+    const stageName = STAGE_NAMES[stage] ?? 'Other';
+    const label = e.source === 'local' ? 'Your packs' : e.curriculum && e.curriculum !== stageName ? `${stageName} · ${e.curriculum}` : stageName;
+    const rank = e.source === 'local' ? '0' : `${si < 0 ? 9 : si + 1}${(e.curriculum ?? '\uffff').toLowerCase()}`;
+    const g = groups.get(label) ?? { label, rank, entries: [] };
+    g.entries.push(e);
+    groups.set(label, g);
+  }
+  return [...groups.values()]
+    .sort((a, b) => a.rank.localeCompare(b.rank))
+    .map(({ label, entries: es }) => ({ label, entries: es.sort((a, b) => a.title.localeCompare(b.title)) }));
+}

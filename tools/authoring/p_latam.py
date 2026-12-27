@@ -23,8 +23,8 @@ def paes():
     s.mc("Una polera cuesta \\$12 000 y tiene un 25% de descuento. ¿Cuánto se paga?", "\\$9000", ["\\$3000", "\\$11 750", "\\$9500"])
     s.mc("¿Cuál es el valor de $\\left(\\tfrac{2}{3}\\right)^{-2} \\cdot \\tfrac{8}{9}$?", "$2$", ["$\\tfrac{32}{81}$", "$\\tfrac{4}{9}$", "$\\tfrac{3}{2}$"])
     assert F(3, 2)**2 * F(8, 9) == 2
-    s.mc("¿Cuál expresión es igual a $\\sqrt{50} + \\sqrt{18}$?", "$8\\sqrt{2}$", ["$\\sqrt{68}$", "$2\\sqrt{17}$", "$15\\sqrt{2}$"])
-    assert sp.simplify(sp.sqrt(50) + sp.sqrt(18) - 8 * sp.sqrt(2)) == 0
+    s.mc("¿Cuál expresión es igual a $\\sqrt{75} - \\sqrt{12}$?", "$3\\sqrt{3}$", ["$\\sqrt{63}$", "$7\\sqrt{3}$", "$3\\sqrt{7}$"])
+    assert sp.simplify(sp.sqrt(75) - sp.sqrt(12) - 3 * sp.sqrt(3)) == 0
     s.mc("¿Cuál es la factorización de $x^2 - 5x + 6$?", "$(x - 2)(x - 3)$", ["$(x + 2)(x + 3)$", "$(x - 1)(x - 6)$", "$(x + 1)(x - 6)$"])
     assert sp.factor(x**2 - 5 * x + 6) == (x - 2) * (x - 3)
     s.mc("Cuatro máquinas iguales envasan un pedido en 6 horas. ¿Cuántas horas tardan 3 de esas máquinas?", "8 horas", ["4,5 horas", "7 horas", "9 horas"], "Proporción inversa: $4 \\cdot 6 = 3 \\cdot t$.")

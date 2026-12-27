@@ -60,6 +60,10 @@ export function ExamRunner({ id }: { id: string }) {
   const [warning, setWarning] = useState<string | null>(null);
   const [finishing, setFinishing] = useState<string | null>(null);
   const splitRef = useRef<HTMLDivElement>(null);
+  // Where keyboard and screen-reader focus lands when the button that had it
+  // disappears (the navigator closing, Next opening the review page).
+  const mainRef = useRef<HTMLElement>(null);
+  const reviewHeading = useRef<HTMLHeadingElement>(null);
   const shownDirections = useRef(new Set<string>());
   const warned = useRef(new Set<number>());
 
@@ -175,11 +179,16 @@ export function ExamRunner({ id }: { id: string }) {
   const isLastSection = attempt.sectionIndex === attempt.pack.sections.length - 1;
   const unanswered = section.questions.filter((q) => !isAnswered(attempt.responses[q.id])).length;
   const flagged = section.questions.filter((q) => attempt.flags[q.id]).length;
-  const goTo = (qid: string) => {
+  const goTo = (qid: string, moveFocus = false) => {
     setReview(false);
     dispatch({ type: 'go', q: qid });
+    if (moveFocus) requestAnimationFrame(() => mainRef.current?.focus({ preventScroll: true }));
   };
-  const next = () => (qIndex + 1 < section.questions.length ? goTo(section.questions[qIndex + 1].id) : setReview(true));
+  const openReview = () => {
+    setReview(true);
+    requestAnimationFrame(() => reviewHeading.current?.focus({ preventScroll: true }));
+  };
+  const next = () => (qIndex + 1 < section.questions.length ? goTo(section.questions[qIndex + 1].id) : openReview());
   const back = () => (review ? setReview(false) : qIndex > 0 && goTo(section.questions[qIndex - 1].id));
 
   const startDrag = (e: React.PointerEvent) => {
@@ -254,10 +263,10 @@ export function ExamRunner({ id }: { id: string }) {
 
       {/* Main, with the reference sheet or notes docked beside it so they never cover the question */}
       <div className="flex min-h-0 flex-1">
-      <main className="min-h-0 min-w-0 flex-1" aria-label={t('exam')}>
+      <main ref={mainRef} tabIndex={-1} className="min-h-0 min-w-0 flex-1 outline-none" aria-label={t('exam')}>
         {review ? (
           <div className="mx-auto h-full max-w-3xl overflow-y-auto px-4 py-10">
-            <h1 className="font-display text-3xl font-semibold tracking-tight">{t('checkWork')}</h1>
+            <h1 ref={reviewHeading} tabIndex={-1} className="font-display text-3xl font-semibold tracking-tight outline-none">{t('checkWork')}</h1>
             <p className="mt-2 text-muted">
               {unanswered ? (unanswered === 1 ? t('unansweredOne') : t('unansweredMany', { n: unanswered })) : t('allAnswered')}{' '}
               {flagged ? `${flagged === 1 ? t('flaggedOne') : t('flaggedMany', { n: flagged })} ` : ''}{t('pickNumber')}
@@ -267,7 +276,7 @@ export function ExamRunner({ id }: { id: string }) {
                 <p className="font-semibold">{section.title}</p>
                 <Legend />
               </div>
-              <QuestionGrid attempt={attempt} section={section} offset={offset} onPick={goTo} />
+              <QuestionGrid attempt={attempt} section={section} offset={offset} onPick={(id) => goTo(id, true)} />
             </div>
             <div className="mt-8 flex justify-end">
               <Button variant="primary" size="lg" onClick={() => setConfirmEnd(true)}>
@@ -364,7 +373,7 @@ export function ExamRunner({ id }: { id: string }) {
         </div>
       </footer>
 
-      <NavigatorPopover open={nav} onClose={() => setNav(false)} attempt={attempt} section={section} offset={offset} onPick={goTo} onReview={() => setReview(true)} />
+      <NavigatorPopover open={nav} onClose={() => setNav(false)} attempt={attempt} section={section} offset={offset} onPick={(id) => goTo(id, true)} onReview={openReview} />
       {calc && section.calculator !== 'none' && <Calculator kind={section.calculator} onClose={() => setCalc(false)} />}
 
       <Dialog open={!!directions} onClose={() => setDirections(null)} title={t('directionsTitle', { s: section.title })} wide>
