@@ -218,8 +218,13 @@ math-field::part(menu-toggle) { display: none; }
   body { background: white; }
 }
 
-h1, h2, h3 { text-wrap: balance; }
-p, li { text-wrap: pretty; }
+/* In the base layer so utilities win: text-wrap is a shorthand that resets
+   text-wrap-mode, which silently undid `truncate` (white-space: nowrap) on
+   every heading and paragraph when it sat outside a layer. */
+@layer base {
+  h1, h2, h3 { text-wrap: balance; }
+  p, li { text-wrap: pretty; }
+}
 
 /* Full-bleed alternating band without a card edge */
 /* Alternate landing bands are graph paper: the page an exam is worked out on. */

@@ -1,0 +1,355 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.co.saber11-mat",
+  "title": "Saber 11: Matemáticas, práctica",
+  "subject": "Matemáticas",
+  "level": "Saber 11.° (Colombia)",
+  "language": "es",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Interpretación y representación, formulación y ejecución, y argumentación, con preguntas de selección múltiple con única respuesta.",
+  "curriculum": "Saber 11",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "Icfes",
+    "name": "Guía de orientación del examen Saber 11.°, prueba de Matemáticas",
+    "version": "2026-1",
+    "url": "https://www.icfes.gov.co/evaluaciones-icfes/saber-11/guia-de-orientacion-examen-saber-11/",
+    "checked": "2026-12-27"
+  },
+  "instructions": "En el examen real, Matemáticas se reparte entre dos sesiones. Este ensayo junta preguntas de las tres competencias. No se permite calculadora.",
+  "tags": [
+    "interpretación",
+    "formulación",
+    "argumentación",
+    "estadística",
+    "geometría",
+    "álgebra"
+  ],
+  "stimuli": [
+    {
+      "id": "s11-tabla",
+      "body": "| Mes | Enero | Febrero | Marzo | Abril |\n|---|---|---|---|---|\n| Ventas (unidades) | 120 | 150 | 135 | 195 |",
+      "title": "Ventas de una tienda"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Matemáticas",
+      "minutes": 30,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "s11-q1",
+          "type": "choice",
+          "prompt": "¿En qué mes aumentaron más las ventas respecto del mes anterior?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Enero"
+            },
+            {
+              "id": "b",
+              "text": "Abril"
+            },
+            {
+              "id": "c",
+              "text": "Marzo"
+            },
+            {
+              "id": "d",
+              "text": "Febrero"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1,
+          "stimulus": "s11-tabla",
+          "explanation": "Febrero +30, marzo −15, abril +60."
+        },
+        {
+          "id": "s11-q2",
+          "type": "choice",
+          "prompt": "¿Cuál fue el promedio mensual de ventas en esos cuatro meses?",
+          "options": [
+            {
+              "id": "a",
+              "text": "150"
+            },
+            {
+              "id": "b",
+              "text": "135"
+            },
+            {
+              "id": "c",
+              "text": "600"
+            },
+            {
+              "id": "d",
+              "text": "142,5"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "stimulus": "s11-tabla"
+        },
+        {
+          "id": "s11-q3",
+          "type": "choice",
+          "prompt": "Un estudiante afirma: «Las ventas de abril fueron más del 50% mayores que las de enero». ¿Es correcta la afirmación?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sí, porque 195 es más que el doble de 120"
+            },
+            {
+              "id": "b",
+              "text": "No, porque solo aumentaron 75 unidades"
+            },
+            {
+              "id": "c",
+              "text": "No, porque el aumento fue del 37,5%"
+            },
+            {
+              "id": "d",
+              "text": "Sí, porque 195 es 62,5% mayor que 120"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "stimulus": "s11-tabla"
+        },
+        {
+          "id": "s11-q4",
+          "type": "choice",
+          "prompt": "Un taxi cobra \\$5000 de arranque más \\$1200 por kilómetro. ¿Qué expresión da el costo $C$ de un viaje de $k$ kilómetros?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$C = 5000k + 1200k$"
+            },
+            {
+              "id": "b",
+              "text": "$C = 5000 + 1200k$"
+            },
+            {
+              "id": "c",
+              "text": "$C = 1200 + 5000k$"
+            },
+            {
+              "id": "d",
+              "text": "$C = 6200k$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "s11-q5",
+          "type": "choice",
+          "prompt": "Con esa tarifa, un viaje costó \\$23 000. ¿Cuántos kilómetros recorrió?",
+          "options": [
+            {
+              "id": "a",
+              "text": "15"
+            },
+            {
+              "id": "b",
+              "text": "19"
+            },
+            {
+              "id": "c",
+              "text": "18"
+            },
+            {
+              "id": "d",
+              "text": "12"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "s11-q6",
+          "type": "choice",
+          "prompt": "Un terreno rectangular mide 40 m por 25 m. Se quiere cercar con tres vueltas de alambre. ¿Cuántos metros de alambre se necesitan?",
+          "options": [
+            {
+              "id": "a",
+              "text": "3000 m"
+            },
+            {
+              "id": "b",
+              "text": "130 m"
+            },
+            {
+              "id": "c",
+              "text": "195 m"
+            },
+            {
+              "id": "d",
+              "text": "390 m"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "s11-q7",
+          "type": "choice",
+          "prompt": "Para resolver $3(x - 2) = 2x + 5$, un estudiante escribe: $3x - 2 = 2x + 5$, luego $x = 7$. ¿Qué error cometió?",
+          "options": [
+            {
+              "id": "a",
+              "text": "No multiplicó el 3 por el −2 al eliminar el paréntesis"
+            },
+            {
+              "id": "b",
+              "text": "Restó $2x$ en ambos lados"
+            },
+            {
+              "id": "c",
+              "text": "El resultado es correcto"
+            },
+            {
+              "id": "d",
+              "text": "Debió dividir entre 3 primero y obtener $x = 5$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "Lo correcto es $3x - 6 = 2x + 5$, de donde $x = 11$."
+        },
+        {
+          "id": "s11-q8",
+          "type": "choice",
+          "prompt": "En un salón de 40 estudiantes, 24 practican fútbol, 18 practican baloncesto y 8 practican ambos. ¿Cuántos no practican ninguno de los dos?",
+          "options": [
+            {
+              "id": "a",
+              "text": "2"
+            },
+            {
+              "id": "b",
+              "text": "14"
+            },
+            {
+              "id": "c",
+              "text": "0"
+            },
+            {
+              "id": "d",
+              "text": "6"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "s11-q9",
+          "type": "choice",
+          "prompt": "La sombra de un poste mide 6 m cuando la sombra de una persona de 1,6 m mide 2 m. ¿Cuánto mide el poste?",
+          "options": [
+            {
+              "id": "a",
+              "text": "4,8 m"
+            },
+            {
+              "id": "b",
+              "text": "7,5 m"
+            },
+            {
+              "id": "c",
+              "text": "9,6 m"
+            },
+            {
+              "id": "d",
+              "text": "3,2 m"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1,
+          "explanation": "Triángulos semejantes: $h/6 = 1{,}6/2$."
+        },
+        {
+          "id": "s11-q10",
+          "type": "choice",
+          "prompt": "Se escoge al azar un número del 1 al 20. ¿Cuál es la probabilidad de que sea múltiplo de 3 o de 5?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\tfrac{10}{20}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\tfrac{11}{20}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\tfrac{8}{20}$"
+            },
+            {
+              "id": "d",
+              "text": "$\\tfrac{9}{20}$"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1
+        },
+        {
+          "id": "s11-q11",
+          "type": "choice",
+          "prompt": "Una afirmación dice: «Si un número es par, su cuadrado es par». ¿Qué ejemplo sirve para **refutar** la afirmación?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$3^2 = 9$"
+            },
+            {
+              "id": "b",
+              "text": "$2^2 = 4$"
+            },
+            {
+              "id": "c",
+              "text": "$5^2 = 25$"
+            },
+            {
+              "id": "d",
+              "text": "Ninguno, la afirmación es verdadera"
+            }
+          ],
+          "answer": [
+            "d"
+          ],
+          "points": 1,
+          "explanation": "Si $n = 2k$, $n^2 = 4k^2$, que es par."
+        }
+      ]
+    }
+  ]
+}

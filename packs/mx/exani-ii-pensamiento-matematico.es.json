@@ -1,0 +1,343 @@
+{
+  "schema": "exam-pack/1",
+  "id": "community.mx.exani2-pm",
+  "title": "EXANI-II: Pensamiento matemático, práctica",
+  "subject": "Matemáticas",
+  "level": "EXANI-II (México)",
+  "language": "es",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Exam Player contributors"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "description": "Comprensión de lo matemático (conexiones, estimación, sentido numérico) y matematización (desarrollo de usos, lenguaje matemático, resignificaciones), con tres opciones por pregunta.",
+  "curriculum": "EXANI-II",
+  "stage": "admissions",
+  "syllabus": {
+    "body": "Ceneval",
+    "name": "Guía para el sustentante EXANI-II, área de Pensamiento matemático",
+    "version": "edición de junio de 2025",
+    "url": "https://ceneval.edu.mx/instituciones-guias_ceneval/",
+    "checked": "2026-12-27"
+  },
+  "instructions": "En el examen real, Pensamiento matemático tiene 30 preguntas de tres opciones dentro de una sesión de 4 horas y media. No se permite calculadora.",
+  "tags": [
+    "porcentajes",
+    "exponentes",
+    "polinomios",
+    "sistemas de ecuaciones",
+    "estadística",
+    "trigonometría"
+  ],
+  "sections": [
+    {
+      "id": "ex",
+      "title": "Pensamiento matemático",
+      "minutes": 25,
+      "calculator": "none",
+      "questions": [
+        {
+          "id": "ex2-q1",
+          "type": "choice",
+          "prompt": "Una receta usa 3 tazas de harina por cada 2 de azúcar. Si se usan 9 tazas de harina, ¿cuántas de azúcar se necesitan?",
+          "options": [
+            {
+              "id": "a",
+              "text": "13,5"
+            },
+            {
+              "id": "b",
+              "text": "6"
+            },
+            {
+              "id": "c",
+              "text": "4"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q2",
+          "type": "choice",
+          "prompt": "Simplifica $\\dfrac{a^5 b^{-2}}{a^2 b^3}$.",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\dfrac{a^3}{b^5}$"
+            },
+            {
+              "id": "b",
+              "text": "$a^3 b$"
+            },
+            {
+              "id": "c",
+              "text": "$\\dfrac{a^7}{b}$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q3",
+          "type": "choice",
+          "prompt": "Un celular de \\$8000 sube 15% y después baja 15%. ¿Cuál es su precio final?",
+          "options": [
+            {
+              "id": "a",
+              "text": "\\$7800"
+            },
+            {
+              "id": "b",
+              "text": "\\$8000"
+            },
+            {
+              "id": "c",
+              "text": "\\$7820"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q4",
+          "type": "choice",
+          "prompt": "¿Cuál es el conjunto solución de $2x - 7 > 3$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$x < 5$"
+            },
+            {
+              "id": "b",
+              "text": "$x > 5$"
+            },
+            {
+              "id": "c",
+              "text": "$x > -2$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q5",
+          "type": "choice",
+          "prompt": "En un triángulo rectángulo, el cateto opuesto a un ángulo $\\theta$ mide 5 y la hipotenusa 13. ¿Cuánto vale $\\cos\\theta$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$\\tfrac{12}{13}$"
+            },
+            {
+              "id": "b",
+              "text": "$\\tfrac{5}{13}$"
+            },
+            {
+              "id": "c",
+              "text": "$\\tfrac{5}{12}$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q6",
+          "type": "choice",
+          "prompt": "¿Cuál es la media de 4, 7, 7, 10 y 12?",
+          "options": [
+            {
+              "id": "a",
+              "text": "7"
+            },
+            {
+              "id": "b",
+              "text": "8"
+            },
+            {
+              "id": "c",
+              "text": "10"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q7",
+          "type": "choice",
+          "prompt": "¿Cuál es la desviación estándar poblacional de 2, 4, 4, 4, 5, 5, 7, 9?",
+          "options": [
+            {
+              "id": "a",
+              "text": "4"
+            },
+            {
+              "id": "b",
+              "text": "2"
+            },
+            {
+              "id": "c",
+              "text": "5"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q8",
+          "type": "choice",
+          "prompt": "Se lanza una moneda tres veces. ¿Cuántos elementos tiene el espacio muestral?",
+          "options": [
+            {
+              "id": "a",
+              "text": "6"
+            },
+            {
+              "id": "b",
+              "text": "8"
+            },
+            {
+              "id": "c",
+              "text": "3"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q9",
+          "type": "choice",
+          "prompt": "Si $P = 2x^2 - 3x + 1$ y $Q = -x^2 + 5x - 4$, ¿cuánto es $P - 2Q$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$3x^2 - 8x + 5$"
+            },
+            {
+              "id": "b",
+              "text": "$4x^2 + 7x - 7$"
+            },
+            {
+              "id": "c",
+              "text": "$4x^2 - 13x + 9$"
+            }
+          ],
+          "answer": [
+            "c"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q10",
+          "type": "choice",
+          "prompt": "Resuelve el sistema $x + y + z = 6$, $2x - y + z = 3$, $x + 2y - z = 2$. ¿Cuánto vale $z$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$1$"
+            },
+            {
+              "id": "b",
+              "text": "$3$"
+            },
+            {
+              "id": "c",
+              "text": "$4$"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q11",
+          "type": "choice",
+          "prompt": "¿Cuál es el eje de simetría de la parábola $y = 2x^2 + 8x - 1$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "$x = -2$"
+            },
+            {
+              "id": "b",
+              "text": "$x = -4$"
+            },
+            {
+              "id": "c",
+              "text": "$x = 2$"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q12",
+          "type": "choice",
+          "prompt": "La tabla muestra $x$: 0, 1, 2, 3 y $y$: 7, 10, 13, 16. ¿Qué valor tiene $y$ cuando $x = 10$?",
+          "options": [
+            {
+              "id": "a",
+              "text": "34"
+            },
+            {
+              "id": "b",
+              "text": "37"
+            },
+            {
+              "id": "c",
+              "text": "40"
+            }
+          ],
+          "answer": [
+            "b"
+          ],
+          "points": 1
+        },
+        {
+          "id": "ex2-q13",
+          "type": "choice",
+          "prompt": "En los datos 1, 2, 3, …, 20, ¿qué valor ocupa el percentil 50 (la mediana)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "10,5"
+            },
+            {
+              "id": "b",
+              "text": "11"
+            },
+            {
+              "id": "c",
+              "text": "10"
+            }
+          ],
+          "answer": [
+            "a"
+          ],
+          "points": 1
+        }
+      ]
+    }
+  ]
+}

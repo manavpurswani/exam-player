@@ -234,11 +234,11 @@ export function ExamRunner({ id }: { id: string }) {
       </header>
 
       {/* Status strip: save state and connection, always truthful */}
-      <div className="flex h-7 shrink-0 items-center justify-between border-b border-line bg-sunk px-3 text-[11px] text-muted sm:px-5" aria-live="polite">
-        <span className="truncate">{attempt.pack.title}</span>
-        <span className="flex items-center gap-3">
-          {!online && <span className="font-medium text-ink">{t('offline')}</span>}
-          <span className={save === 'failed' ? 'font-medium text-bad' : ''}>{save === 'saving' ? t('saving') : save === 'failed' ? t('saveFailed') : t('saved')}</span>
+      <div className="flex h-7 shrink-0 items-center justify-between gap-3 border-b border-line bg-sunk px-3 text-[11px] text-muted sm:px-5" aria-live="polite">
+        <span className="min-w-0 truncate">{attempt.pack.title}</span>
+        <span className="flex min-w-0 items-center gap-3">
+          {!online && <span className="truncate font-medium text-ink">{t('offline')}</span>}
+          <span className={`shrink-0 whitespace-nowrap ${save === 'failed' ? 'font-medium text-bad' : ''}`}>{save === 'saving' ? t('saving') : save === 'failed' ? t('saveFailed') : t('saved')}</span>
         </span>
       </div>
 
