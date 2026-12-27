@@ -30,6 +30,15 @@ The easiest way to write one is the editor in the app (**Teach → New pack**), 
 | `id` | Unique. Lowercase letters, digits, `.`, `-`, `_`. Community packs start with `community.` |
 | `language` | A BCP 47 tag: `en`, `es`, `pt-BR`, `fr`, `zh`… The library filters by it. |
 | `license` | An SPDX id. `CC-BY-SA-4.0` is the default for the community library. |
+| `curriculum` | Optional. The exam or curriculum the pack practises (`AP`, `IB Diploma`, `GRE`, `PAU`…). The library groups packs by it. |
+| `stage` | Optional. `secondary`, `admissions`, `university` or `graduate`: the library's top-level tabs. |
+| `syllabus` | Optional, recommended for anything written to an official specification: `{ "body", "name", "version", "url", "checked" }`. `url` must be `https`, `checked` is a `YYYY-MM-DD` date. The start screen shows it with a not-affiliated note. |
+
+```json
+"curriculum": "AP", "stage": "secondary",
+"syllabus": { "body": "College Board", "name": "AP Chemistry Course and Exam Description", "version": "effective fall 2024",
+              "url": "https://apcentral.collegeboard.org/media/pdf/ap-chemistry-course-and-exam-description.pdf", "checked": "2026-12-26" }
+```
 
 ## Text, maths and code
 
@@ -83,7 +92,7 @@ Add `"multiple": true` for select-all-that-apply; then `answer` lists every corr
 { "id": "q2", "type": "numeric", "prompt": "…", "points": 2, "answer": 9.81, "tolerance": 0.01, "unit": "m/s²" }
 ```
 
-Students may type `9.81`, `9,81`, fractions like `7/2`, or `1.2e3`. The screen shows how their input was read.
+Students may type `9.81`, `9,81`, `1,234` (thousands), fractions like `7/2`, `1.2e3`, a leading currency sign (`$180,000`) or a trailing `%`. The screen shows how their input was read.
 
 ### Short text
 
@@ -129,6 +138,8 @@ The student types in an equation editor. Answers are compared by evaluating both
 ```
 
 Each test runs the student's code and then the test code in a fresh namespace; a test passes if nothing raises. Visible tests are available to the student while writing; hidden ones run on submit. Points are shared equally between tests, or add a `rubric` to mark by hand instead. Code runs in the browser (Pyodide) and stops after 10 seconds.
+
+Add `"solution"` with a reference answer and `npm run check:code` (which CI runs) checks that it passes every test, visible and hidden. The app shows it only after the exam, on the review page.
 
 ## Assignments and results
 

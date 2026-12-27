@@ -67,7 +67,10 @@ export function speak(text: string, lang: string, onEnd?: () => void) {
   const u = new SpeechSynthesisUtterance(text);
   u.lang = lang;
   const voices = window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith(lang.toLowerCase().slice(0, 2)));
-  u.voice = voices.find((v) => v.localService) ?? voices[0] ?? null;
+  // Only voices installed on the device. Some browsers also list online
+  // voices, which send the text to their provider; with no local voice for
+  // the language, the browser's default voice is used instead.
+  u.voice = voices.find((v) => v.localService) ?? null;
   u.rate = 0.95;
   u.onend = () => {
     if (speaking === u) speaking = null;

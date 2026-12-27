@@ -10,6 +10,8 @@ It is not affiliated with any exam board, ships no past papers, and is not proct
 - Question types: multiple choice, numeric, short text, equations marked by mathematical meaning (2(x+1) counts as 2x+2), essays and proofs marked against a rubric, and Python code checked by hidden tests.
 - A split view with the source text beside the question.
 - Results that show time per question and habits such as rushing, never returning to flagged questions, or changing right answers to wrong ones.
+- Accommodations: practice or timed mode, +25%/+50%/double time, rest breaks that stop the clock, text size, high-contrast and yellow-on-black themes, colour overlays, Atkinson Hyperlegible and OpenDyslexic, line focus, read aloud and reduced motion. The exam screen speaks the pack's language (English, Spanish, French, German, Portuguese, Chinese).
+- A starter library of 84 original packs: school (AP, IB Diploma, A-level, GCSE, Abitur, baccalauréat, CBSE, gaokao-style, PAU), admissions tests (SAT, ACT, GRE, GMAT, LSAT, MCAT, JEE Main, NEET, ENEM, PAES, Saber 11, EXANI-II), 23 university courses and 10 postgraduate courses. Each names the public syllabus it follows and when it was checked.
 - For teachers: a pack editor, assignments shared as a single link, rubric marking and a CSV gradebook. Results travel as files the students send, with no server involved.
 
 ## Links

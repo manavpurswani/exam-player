@@ -8,14 +8,14 @@ const prose = 'space-y-4 text-[15px] leading-relaxed [&_h2]:mt-8 [&_h2]:font-dis
 export function Privacy() {
   return (
     <Page>
-      <p className="text-sm text-muted">Draft for legal review · last updated 28 November 2026</p>
+      <p className="text-sm text-muted">Draft for legal review · last updated 27 December 2026</p>
       <h1 className="mt-1 font-display text-4xl font-semibold tracking-tight">Privacy</h1>
       <div className={`${prose} mt-6`}>
         <p>Exam Player has no accounts and no server of its own. This page describes what the code actually does.</p>
         <h2>What is stored, and where</h2>
         <ul>
           <li>Your exams, answers, timings, highlights and flags are stored in this browser's IndexedDB, on this device only.</li>
-          <li>Your name (as typed on the start screen), text size and colour choices are kept in this browser's local storage.</li>
+          <li>Your name (as typed on the start screen), a teacher's name on the Teach page, and your display settings (text size, colours, typeface, spacing, line focus, read aloud, motion) are kept in this browser's local storage.</li>
           <li>Packs you import or write, and results a teacher imports, are stored the same way.</li>
         </ul>
         <h2>What leaves your device</h2>
@@ -24,6 +24,8 @@ export function Privacy() {
           <li>Share links contain the pack or assignment inside the link itself. Anyone with the link can read that pack.</li>
           <li>Code questions download the Python runtime (Pyodide) once from cdn.jsdelivr.net. Your code runs on your device and is never uploaded. jsDelivr sees an ordinary download request (your IP address and browser).</li>
           <li>The site is served as static files by its host (for the public copy, GitHub Pages), which sees ordinary page requests.</li>
+          <li>Read aloud is off unless you turn it on. It uses a voice installed on your device when there is one for the pack's language; otherwise your browser's default voice, which in some browsers is an online voice that sends the text being read to the browser's provider.</li>
+          <li>Fonts, including Atkinson Hyperlegible and OpenDyslexic, are bundled with the app. No font service is contacted.</li>
         </ul>
         <h2>What we don't do</h2>
         <ul>

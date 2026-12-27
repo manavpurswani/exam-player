@@ -34,13 +34,35 @@ Because the pack travels inside the link (compressed), a teacher anywhere can sh
 | `type` | What the student does | How it's marked |
 |---|---|---|
 | `choice` | Picks one option, or several with `multiple: true`. Can cross options out. | Automatically |
-| `numeric` | Types a number (`3.5`, `3,5`, `7/2`, `-2e3`) | Automatically, with optional tolerance |
+| `numeric` | Types a number (`3.5`, `3,5`, `1,234`, `7/2`, `-2e3`, `$180,000`, `12%`) | Automatically, with optional tolerance |
 | `text` | Types a short answer | Automatically against accepted answers |
 | `math` | Types an expression in the equation editor | Automatically: equivalent expressions are accepted (`2(x+1)` = `2x+2`) |
 | `long` | Writes an essay or explanation. With `math: true`, writes a proof or worked solution with typeset equations | By a teacher (or the student, for practice) against a rubric |
 | `code` | Writes Python, runs it, checks it against examples | Automatically by hidden tests, or by rubric |
 
 See [docs/pack-format.md](docs/pack-format.md) for the full format with examples.
+
+### Sitting it your way
+
+Every exam starts with a choice of **timed** (answers and explanations at the end) or **practice** (untimed, check each answer as you go). Then:
+
+- **Extra time** of +25%, +50% or double, applied to every section. On an assigned exam the teacher sees it on the result.
+- **Rest breaks**: a Pause button stops the clock and hides the questions. The screen between sections also stops the clock.
+- **Display**: four text sizes, light, dark, high contrast and yellow-on-black, colour overlays, Atkinson Hyperlegible or OpenDyslexic, wider spacing, a line-focus band, read-aloud with the device's own voices, and reduced motion. These follow the student from page to page and are stored on the device.
+- **Time warnings** scale with the section, so a five-minute section doesn't open with a "5 minutes left" alarm.
+- **Keyboard and screen readers**: every control has an accessible name, focus is kept in place when the navigator closes or the review page opens, and touch targets are at least 44px on phones.
+- **The exam screen speaks the pack's language**: English, Spanish, French, German, Portuguese and Chinese.
+
+### The starter library
+
+The library has 84 original packs, grouped by stage and curriculum so a student can find theirs in a few taps:
+
+- **School**: AP (14 courses), IB Diploma, A-level and GCSE, Abitur, the French baccalauréat, CBSE, gaokao-style maths, PAU (Spain), Argentina's NAP.
+- **Admissions tests**: SAT, ACT, GRE, GMAT, LSAT, MCAT, JEE Main, NEET, ENEM, PAES (Chile), Saber 11 (Colombia), EXANI-II (Mexico).
+- **University**: 23 first- to third-year courses, from calculus and organic chemistry to econometrics and algorithms with runnable Python.
+- **Postgraduate**: 10 Masters and first-year PhD courses, such as measure theory, quantum theory and machine learning.
+
+Each pack names the public syllabus it was written to, its version and the date it was last checked, and says it is not affiliated with the exam's owner. Questions are original. Numeric and symbolic answers are computed, not typed, by the scripts in [`tools/authoring`](tools/authoring/README.md), and every code question's reference solution must pass its own tests in CI.
 
 ## Run it locally
 
@@ -51,6 +73,7 @@ npm install
 npm run dev        # http://localhost:5173
 npm test           # engine tests: validation, marking, maths equivalence, habits
 npm run validate   # check every pack in packs/
+npm run check:code # run every code question's reference solution against its tests
 npm run build      # production build in dist/
 ```
 
@@ -74,6 +97,7 @@ src/exam/              the exam screen: timer, navigator, split view, tools, edi
 src/pages/             library, start, results, history, privacy, terms, your data
 src/teacher/           pack editor, assignments, marking, class patterns
 src/store/db.ts        IndexedDB storage
+tools/authoring/       Python scripts that write the starter library and check its answer keys
 ```
 
 ## Privacy
