@@ -245,7 +245,7 @@ export function ExamRunner({ id }: { id: string }) {
       {/* Status strip: save state and connection, always truthful */}
       <div className="flex h-7 shrink-0 items-center justify-between gap-3 border-b border-line bg-sunk px-3 text-[11px] text-muted sm:px-5" aria-live="polite">
         <span className="min-w-0 truncate">{attempt.pack.title}</span>
-        <span className="flex min-w-0 items-center gap-3">
+        <span className="flex shrink-0 items-center gap-3">
           {!online && <span className="truncate font-medium text-ink">{t('offline')}</span>}
           <span className={`shrink-0 whitespace-nowrap ${save === 'failed' ? 'font-medium text-bad' : ''}`}>{save === 'saving' ? t('saving') : save === 'failed' ? t('saveFailed') : t('saved')}</span>
         </span>
@@ -360,7 +360,15 @@ export function ExamRunner({ id }: { id: string }) {
           aria-expanded={nav}
           className="inline-flex h-10 pointer-coarse:h-11 items-center gap-2 whitespace-nowrap rounded-lg bg-ink px-4 text-sm font-semibold text-ground active:scale-[0.98] max-sm:px-3"
         >
-          {review ? t('review') : <span className="num">{t('questionOf', { n: offset + qIndex + 1, total: offset + section.questions.length })}</span>}
+          {review ? (
+            t('review')
+          ) : (
+            <span className="num">
+              {/* Phones get "3/10" (French and Spanish labels pushed Next off-screen); screen readers always hear the full label. */}
+              <span className="max-sm:sr-only">{t('questionOf', { n: offset + qIndex + 1, total: offset + section.questions.length })}</span>
+              <span aria-hidden="true" className="sm:hidden">{offset + qIndex + 1}/{offset + section.questions.length}</span>
+            </span>
+          )}
           <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" className={nav ? '' : 'rotate-180'}><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </button>
         <div className="flex justify-end gap-2">
