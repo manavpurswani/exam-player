@@ -272,7 +272,7 @@ export function Home() {
     <Page wide>
       <section className="grid items-center gap-10 pb-6 md:grid-cols-[1fr_1.15fr] md:pt-6">
         <motion.div initial={{ y: 10 }} animate={{ y: 0 }} transition={{ duration: 0.25, ease: 'easeOut' }}>
-          <h1 className="font-display text-5xl font-semibold leading-[1.03] tracking-tight sm:text-6xl">
+          <h1 className="font-display text-[clamp(2.25rem,11vw,3rem)] font-semibold leading-[1.03] tracking-tight sm:text-6xl">
             Sit the exam{' '}
             <PenUnderline>before the exam.</PenUnderline>
           </h1>
@@ -307,7 +307,7 @@ export function Home() {
             whileInView={{ y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.28, ease: 'easeOut' }}
-            className={`grid items-center gap-8 py-16 md:grid-cols-2 md:gap-14 ${i % 2 ? '' : 'band'}`}
+            className={`grid grid-cols-[minmax(0,1fr)] items-center gap-8 py-16 md:grid-cols-2 md:gap-14 ${i % 2 ? '' : 'band'}`}
           >
             <div className={i % 2 ? 'md:order-2' : ''}>
               <h2 className="font-display text-3xl font-semibold tracking-tight">{f.title}</h2>
