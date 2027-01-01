@@ -130,7 +130,7 @@
           ],
           "points": 1,
           "stimulus": "s11-tabla",
-          "explanation": "El aumento es $195 - 120 = 75$ unidades, y $\\frac{75}{120} = 0{,}625$, es decir, 62,5%, más del 50%. La última opción falla porque el doble de 120 es 240, más que 195."
+          "explanation": "El aumento es $195 - 120 = 75$ unidades, y $\\frac{75}{120} = 0{,}625$, es decir, 62,5%, más del 50%. La opción «Sí, porque 195 es más que el doble de 120» falla porque el doble de 120 es 240, más que 195."
         },
         {
           "id": "s11-q4",

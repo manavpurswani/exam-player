@@ -55,7 +55,7 @@ def paes():
          "Hay 36 resultados igualmente probables y 6 dan suma 7: $(1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1)$. Entonces $P = \\tfrac{6}{36} = \\tfrac16$.")
     assert sum(1 for a in range(1, 7) for b in range(1, 7) if a + b == 7) == 6
     s.mc("En una urna hay 3 bolitas rojas y 5 azules. Se sacan dos, sin reposición. ¿Cuál es la probabilidad de que ambas sean rojas?", "$\\tfrac{3}{28}$", ["$\\tfrac{9}{64}$", "$\\tfrac{3}{8}$", "$\\tfrac{6}{64}$"],
-         "Sin reposición, la segunda extracción tiene una bolita roja y una bolita menos: $\\tfrac38 \\cdot \\tfrac27 = \\tfrac{6}{56} = \\tfrac{3}{28}$. $\\tfrac{9}{64} = \\tfrac38 \\cdot \\tfrac38$ correspondería a sacar con reposición.")
+         "Sin reposición, para la segunda extracción queda una bolita roja menos y una bolita menos en total: $\\tfrac38 \\cdot \\tfrac27 = \\tfrac{6}{56} = \\tfrac{3}{28}$. $\\tfrac{9}{64} = \\tfrac38 \\cdot \\tfrac38$ correspondería a sacar con reposición.")
     assert F(3, 8) * F(2, 7) == F(3, 28)
     return p
 
@@ -74,7 +74,7 @@ def saber():
          "Suma las ventas, $120 + 150 + 135 + 195 = 600$, y divide entre los 4 meses: $600 / 4 = 150$. 600 es el total, no el promedio.", stimulus="s11-tabla")
     assert (120 + 150 + 135 + 195) / 4 == 150
     s.mc("Un estudiante afirma: «Las ventas de abril fueron más del 50% mayores que las de enero». ¿Es correcta la afirmación?", "Sí, porque 195 es 62,5% mayor que 120", ["No, porque solo aumentaron 75 unidades", "No, porque el aumento fue del 37,5%", "Sí, porque 195 es más que el doble de 120"],
-         "El aumento es $195 - 120 = 75$ unidades, y $\\frac{75}{120} = 0{,}625$, es decir, 62,5%, más del 50%. La última opción falla porque el doble de 120 es 240, más que 195.", stimulus="s11-tabla")
+         "El aumento es $195 - 120 = 75$ unidades, y $\\frac{75}{120} = 0{,}625$, es decir, 62,5%, más del 50%. La opción «Sí, porque 195 es más que el doble de 120» falla porque el doble de 120 es 240, más que 195.", stimulus="s11-tabla")
     assert (195 - 120) / 120 == 0.625
     s.mc("Un taxi cobra \\$5000 de arranque más \\$1200 por kilómetro. ¿Qué expresión da el costo $C$ de un viaje de $k$ kilómetros?", "$C = 5000 + 1200k$", ["$C = 6200k$", "$C = 1200 + 5000k$", "$C = 5000k + 1200k$"],
          "El arranque se cobra una sola vez, así que es un término fijo, y los \\$1200 se multiplican por los kilómetros: $C = 5000 + 1200k$. $C = 6200k$ cobraría el arranque en cada kilómetro.")

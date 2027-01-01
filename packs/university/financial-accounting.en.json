@@ -60,7 +60,7 @@
           "options": [
             {
               "id": "a",
-              "text": "in the period the invoice is sent"
+              "text": "the period the invoice is sent"
             },
             {
               "id": "b",

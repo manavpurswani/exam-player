@@ -356,7 +356,7 @@
             "b"
           ],
           "points": 1,
-          "explanation": "A public good is nonexcludable and nonrival: no ship can be stopped from seeing the light, and one ship's use does not reduce another's. A cable subscription is nonrival but excludable, and the other options are both rival and excludable."
+          "explanation": "A public good is nonexcludable and nonrival: no ship can be stopped from seeing the light, and one ship's use does not reduce another's. A cable subscription is nonrival but excludable, a gym membership is excludable (a club good, nonrival until crowded), and a train seat and a sandwich are rival and excludable."
         },
         {
           "id": "mic-q11",

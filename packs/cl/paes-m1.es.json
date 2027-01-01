@@ -428,7 +428,7 @@
             "c"
           ],
           "points": 1,
-          "explanation": "Sin reposición, la segunda extracción tiene una bolita roja y una bolita menos: $\\tfrac38 \\cdot \\tfrac27 = \\tfrac{6}{56} = \\tfrac{3}{28}$. $\\tfrac{9}{64} = \\tfrac38 \\cdot \\tfrac38$ correspondería a sacar con reposición."
+          "explanation": "Sin reposición, para la segunda extracción queda una bolita roja menos y una bolita menos en total: $\\tfrac38 \\cdot \\tfrac27 = \\tfrac{6}{56} = \\tfrac{3}{28}$. $\\tfrac{9}{64} = \\tfrac38 \\cdot \\tfrac38$ correspondería a sacar con reposición."
         }
       ]
     }
