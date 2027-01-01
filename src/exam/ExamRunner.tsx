@@ -64,6 +64,7 @@ export function ExamRunner({ id }: { id: string }) {
   // disappears (the navigator closing, Next opening the review page).
   const mainRef = useRef<HTMLElement>(null);
   const reviewHeading = useRef<HTMLHeadingElement>(null);
+  const navToggle = useRef<HTMLButtonElement>(null);
   const shownDirections = useRef(new Set<string>());
   const warned = useRef(new Set<number>());
 
@@ -189,6 +190,16 @@ export function ExamRunner({ id }: { id: string }) {
     setReview(false);
     dispatch({ type: 'go', q: qid });
     if (moveFocus) requestAnimationFrame(() => mainRef.current?.focus({ preventScroll: true }));
+  };
+  // Closing the navigator removes the focused button; hand focus back to the
+  // toggle unless a pick or Review already moved it somewhere useful.
+  const closeNav = () => {
+    setNav(false);
+    requestAnimationFrame(() => {
+      // Still inside the navigator (it fades out for 150 ms) counts as lost too.
+      const a = document.activeElement;
+      if (!a || a === document.body || a.closest('[data-navigator]')) navToggle.current?.focus();
+    });
   };
   const openReview = () => {
     setReview(true);
@@ -362,6 +373,7 @@ export function ExamRunner({ id }: { id: string }) {
         <span className="truncate text-sm font-medium max-sm:sr-only">{attempt.studentName}</span>
         <button
           type="button"
+          ref={navToggle}
           onClick={() => setNav(!nav)}
           aria-expanded={nav}
           className="inline-flex h-10 pointer-coarse:h-11 items-center gap-2 whitespace-nowrap rounded-lg bg-ink px-4 text-sm font-semibold text-ground active:scale-[0.98] max-sm:px-3"
@@ -387,7 +399,7 @@ export function ExamRunner({ id }: { id: string }) {
         </div>
       </footer>
 
-      <NavigatorPopover open={nav} onClose={() => setNav(false)} attempt={attempt} section={section} offset={offset} onPick={(id) => goTo(id, true)} onReview={openReview} />
+      <NavigatorPopover open={nav} onClose={closeNav} attempt={attempt} section={section} offset={offset} onPick={(id) => goTo(id, true)} onReview={openReview} />
       {calc && section.calculator !== 'none' && <Calculator kind={section.calculator} onClose={() => setCalc(false)} />}
 
       <Dialog open={!!directions} onClose={() => setDirections(null)} title={t('directionsTitle', { s: section.title })} wide>

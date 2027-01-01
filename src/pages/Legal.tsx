@@ -68,6 +68,7 @@ export function Terms() {
 
 export function YourData() {
   const [done, setDone] = useState(false);
+  const [failed, setFailed] = useState(false);
   return (
     <Page>
       <h1 className="font-display text-4xl font-semibold tracking-tight">Your data</h1>
@@ -86,14 +87,26 @@ export function YourData() {
             className="mt-4"
             onClick={async () => {
               if (!confirm('Erase all Exam Player data in this browser? This cannot be undone.')) return;
-              await eraseEverything();
-              resetPrefs();
-              eraseLocal();
-              setDone(true);
+              // Names and settings go even if the database can't be opened.
+              try {
+                await eraseEverything();
+                setFailed(false);
+                setDone(true);
+              } catch {
+                setFailed(true);
+              } finally {
+                resetPrefs();
+                eraseLocal();
+              }
             }}
           >
             {done ? 'Erased' : 'Erase'}
           </Button>
+          {failed && (
+            <p role="alert" className="mt-3 text-sm text-bad">
+              Names and settings were erased, but this browser wouldn't open the saved exams. Clear this site's data in your browser settings to remove them.
+            </p>
+          )}
         </Card>
       </div>
     </Page>

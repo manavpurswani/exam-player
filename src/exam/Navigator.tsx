@@ -1,4 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion';
+import { useEffect, useRef } from 'react';
 import { isAnswered } from '../pack/marking';
 import type { Attempt, Section } from '../pack/types';
 import { Button } from '../ui/kit';
@@ -15,6 +16,7 @@ function Cell({ n, answered, flagged, current, onClick }: { n: number; answered:
     <button
       type="button"
       onClick={onClick}
+      aria-current={current ? 'step' : undefined}
       aria-label={`${t('question')} ${n}${answered ? t('cellAnswered') : t('cellNotAnswered')}${flagged ? t('markedSuffix') : ''}${current ? t('cellCurrent') : ''}`}
       className={`relative flex h-11 w-11 items-center justify-center rounded-md text-sm font-semibold num active:scale-[0.97] ${
         answered ? 'bg-accent text-accent-ink' : 'border-2 border-dashed border-[color-mix(in_srgb,var(--ink)_35%,var(--line))] text-ink'
@@ -76,12 +78,33 @@ export function NavigatorPopover({
   onReview: () => void;
 }) {
   const t = useT();
+  const box = useRef<HTMLDivElement>(null);
+  const close = useRef(onClose);
+  close.current = onClose;
+  // Opening moves focus to the current question; Escape closes from anywhere.
+  useEffect(() => {
+    if (!open) return;
+    const id = requestAnimationFrame(() => box.current?.querySelector<HTMLElement>('[aria-current]')?.focus());
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        close.current();
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      cancelAnimationFrame(id);
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [open]);
   return (
     <AnimatePresence>
       {open && (
         <>
           <div className="fixed inset-0 z-30" onClick={onClose} aria-hidden="true" />
           <motion.div
+            ref={box}
+            data-navigator=""
             role="dialog"
             aria-label={t('navigator')}
             initial={{ opacity: 0, y: 8, x: '-50%' }}

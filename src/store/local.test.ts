@@ -23,6 +23,10 @@ describe('local storage on the Your data page', () => {
     eraseLocal(s)
     expect([...s.m.keys()]).toEqual(['other'])
   })
+  it('keeps names as typed, even when they look like JSON', () => {
+    const s = fakeStore({ 'ep-name': '1e3', 'ep-teacher': '"Al"', 'ep-prefs': '{"text":"xl"}' })
+    expect(exportLocal(s)).toEqual({ 'ep-name': '1e3', 'ep-teacher': '"Al"', 'ep-prefs': { text: 'xl' } })
+  })
   it('lists every localStorage key the app writes', () => {
     const written = new Set<string>()
     for (const f of sources('src')) {

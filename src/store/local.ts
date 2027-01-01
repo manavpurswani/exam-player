@@ -12,6 +12,8 @@ export const LOCAL_KEYS = [
   'ep-text', // legacy display setting
 ] as const;
 
+const JSON_KEYS = new Set<string>(['ep-sitting', 'ep-prefs']);
+
 type Store = Pick<Storage, 'getItem' | 'removeItem'>;
 
 function storage(): Store | null {
@@ -28,6 +30,11 @@ export function exportLocal(store: Store | null = storage()): Record<string, unk
   for (const k of LOCAL_KEYS) {
     const v = store.getItem(k);
     if (v === null) continue;
+    // Names are plain strings ("1e3" is a name, not 1000); only settings are JSON.
+    if (!JSON_KEYS.has(k)) {
+      out[k] = v;
+      continue;
+    }
     try {
       out[k] = JSON.parse(v);
     } catch {
