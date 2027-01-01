@@ -1,5 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useEffect, useRef, type ReactNode } from 'react';
+import { useT } from '../lib/i18n';
 
 /**
  * A modal dialog: Escape closes it, focus moves in when it opens, stays inside
@@ -7,6 +8,7 @@ import { useEffect, useRef, type ReactNode } from 'react';
  */
 export function Dialog({ open, onClose, title, children, wide }: { open: boolean; onClose: () => void; title: string; children: ReactNode; wide?: boolean }) {
   const box = useRef<HTMLDivElement>(null);
+  const t = useT();
   // Callers pass a fresh onClose every render (the exam re-renders each second); keep the effect keyed on `open` only.
   const close = useRef(onClose);
   close.current = onClose;
@@ -59,7 +61,7 @@ export function Dialog({ open, onClose, title, children, wide }: { open: boolean
           >
             <div className="mb-3 flex items-start justify-between gap-4">
               <h2 className="font-display text-xl font-semibold">{title}</h2>
-              <button type="button" onClick={onClose} className="-mr-2 -mt-1 flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-muted hover:bg-sunk hover:text-ink" aria-label="Close">
+              <button type="button" onClick={onClose} className="-mr-2 -mt-1 flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-muted hover:bg-sunk hover:text-ink" aria-label={t('close')}>
                 <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
               </button>
             </div>

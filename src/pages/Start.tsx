@@ -6,7 +6,7 @@ import { renderMarkdown } from '../lib/md';
 import { go, href } from '../lib/router';
 import { listAttempts, saveAttempt } from '../store/db';
 import { Button, Card, Chip, DisplayButton, Empty, Field, inputCls, LinkButton, Page, Skeleton } from '../ui/kit';
-import { translator, uiLang, type T } from '../lib/i18n';
+import { translator, uiLang, UiLangContext, type T } from '../lib/i18n';
 
 const TIME_LABEL: Record<number, string> = { 1.25: '+25%', 1.5: '+50%' };
 
@@ -109,6 +109,7 @@ export function PackOverview({ pack, assignment }: { pack: Pack; assignment?: As
   const types = [...new Set(qs.map((q) => q.type))];
   const minutes = pack.sections.reduce((a, s) => a + s.minutes, 0);
   return (
+    <UiLangContext.Provider value={ui}>
     <div lang={ui} className="grid gap-8 md:grid-cols-[1.3fr_1fr]">
       <div>
         <div className="flex flex-wrap gap-1.5">
@@ -179,6 +180,7 @@ export function PackOverview({ pack, assignment }: { pack: Pack; assignment?: As
         </Card>
       </div>
     </div>
+    </UiLangContext.Provider>
   );
 }
 

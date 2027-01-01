@@ -4,6 +4,7 @@ import { prefsChanged, usePrefs } from '../lib/prefs';
 import { Dialog } from './Dialog';
 import { DisplaySettings } from './DisplaySettings';
 import { href } from '../lib/router';
+import { useT } from '../lib/i18n';
 
 type Variant = 'primary' | 'secondary' | 'ghost' | 'danger';
 
@@ -87,13 +88,14 @@ export function DisplayButton({ className = '' }: { className?: string }) {
   const [open, setOpen] = useState(false);
   const p = usePrefs();
   const n = prefsChanged(p);
+  const t = useT();
   return (
     <>
       <button type="button" onClick={() => setOpen(true)} className={`inline-flex min-h-10 pointer-coarse:min-h-11 items-center gap-1.5 rounded-md px-3 text-muted hover:bg-sunk hover:text-ink ${className}`} aria-haspopup="dialog">
         <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 16 8.5 4h1L15 16M5.3 11.5h6.4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /><path d="M14.5 9.5c1.6 0 2.5.8 2.5 2.3V16m0-2.7c-.4 1.7-1.5 2.9-3 2.9-1.2 0-2-.7-2-1.7 0-1.3 1.3-1.9 5-1.9" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" /></svg>
-        <span className="max-sm:sr-only">Display</span>{n ? <span className="num rounded bg-sunk px-1 text-[11px] text-ink">{n}</span> : null}
+        <span className="max-sm:sr-only">{t('ds_display')}</span>{n ? <span className="num rounded bg-sunk px-1 text-[11px] text-ink">{n}</span> : null}
       </button>
-      <Dialog open={open} onClose={() => setOpen(false)} title="Display and reading" wide>
+      <Dialog open={open} onClose={() => setOpen(false)} title={t('displayTitle')} wide>
         <DisplaySettings onDone={() => setOpen(false)} />
       </Dialog>
     </>

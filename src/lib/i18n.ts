@@ -182,6 +182,46 @@ const en = {
   wordMany: "{n} words",
   ofLimit: "of {n}",
   howItReads: "How it reads",
+  // Display and reading settings dialog
+  ds_display: "Display",
+  ds_textSize: "Text size",
+  ds_standard: "Standard",
+  ds_large: "Large",
+  ds_larger: "Larger",
+  ds_largest: "Largest",
+  ds_textHint: "Scales everything, buttons included. Browser zoom works too.",
+  ds_colours: "Colours",
+  ds_device: "Device",
+  ds_light: "Light",
+  ds_dark: "Dark",
+  ds_highContrast: "High contrast",
+  ds_yellowOnBlack: "Yellow on black",
+  ds_overlay: "Colour overlay",
+  ds_overlayHint: "Tints the whole screen, like a coloured reading sheet.",
+  ds_none: "None",
+  ds_cream: "Cream",
+  ds_yellow: "Yellow",
+  ds_blue: "Blue",
+  ds_green: "Green",
+  ds_pink: "Pink",
+  ds_grey: "Grey",
+  ds_typeface: "Typeface",
+  ds_sans: "Sans serif",
+  ds_fontHint: "Atkinson Hyperlegible keeps similar letters apart. Some readers with dyslexia prefer OpenDyslexic.",
+  ds_spacing: "Line and letter spacing",
+  ds_wide: "Wide",
+  ds_lineFocus: "Line focus",
+  ds_lineFocusHint: "Dims everything except a band that follows your pointer. With the keyboard, hold Alt and press the up or down arrow.",
+  ds_band: "Band height",
+  ds_oneLine: "One line",
+  ds_threeLines: "Three lines",
+  ds_fiveLines: "Five lines",
+  ds_readAloud: "Read aloud",
+  ds_readAloudHint: "Adds a button that reads each question and its choices with your device's voices.",
+  ds_reduceMotion: "Reduce motion",
+  ds_reduceMotionHint: "Turns off movement in the interface. Your device's own setting is always respected.",
+  ds_reset: "Reset to standard",
+  ds_done: "Done",
 };
 
 export type Key = keyof typeof en;
@@ -217,6 +257,7 @@ const es: Table = {
   minutesTotal: '{m} minutos en total.', minutesInstead: '{a} minutos en lugar de {m}.', teacherSees: 'Tu profesor lo verá en tu resultado.', breaksLabel: 'Pausas cuando las necesite', breaksHint: 'Un botón de Pausa detiene el reloj y oculta las preguntas hasta que vuelvas.',
   displayRow: 'Tamaño del texto, colores, guía de lectura, lectura en voz alta', yourName: 'Tu nombre', nameHint: 'Aparece en tus resultados. Se queda en este dispositivo.', startPractising: 'Empezar a practicar', startExam: 'Empezar el examen', continueAttempt: 'Seguir donde lo dejaste', assignedBy: 'Asignado por {t} a {c}', due: 'entrega: {d}',
   insertMaths: "Insertar matemáticas", tplFraction: "Fracción", tplPower: "Potencia", tplSqrt: "Raíz cuadrada", tplNroot: "Raíz n-ésima", tplPi: "Pi", tplAbs: "Valor absoluto", mathHint: "Escribe / para una fracción, ^ para una potencia, sqrt para una raíz. Las flechas te mueven entre las partes.", insertEquation: "Insertar ecuación", eqHint: "Las ecuaciones aparecen como $…$ en tu texto y se muestran compuestas debajo.", eqToInsert: "Ecuación para insertar", insert: "Insertar", cancel: "Cancelar", wordOne: "1 palabra", wordMany: "{n} palabras", ofLimit: "de {n}", howItReads: "Cómo se ve",
+  ds_display: "Pantalla", ds_textSize: "Tamaño del texto", ds_standard: "Normal", ds_large: "Grande", ds_larger: "Más grande", ds_largest: "Máximo", ds_textHint: "Agranda todo, también los botones. El zoom del navegador también sirve.", ds_colours: "Colores", ds_device: "Dispositivo", ds_light: "Claro", ds_dark: "Oscuro", ds_highContrast: "Alto contraste", ds_yellowOnBlack: "Amarillo sobre negro", ds_overlay: "Filtro de color", ds_overlayHint: "Tiñe toda la pantalla, como una lámina de lectura de color.", ds_none: "Ninguno", ds_cream: "Crema", ds_yellow: "Amarillo", ds_blue: "Azul", ds_green: "Verde", ds_pink: "Rosa", ds_grey: "Gris", ds_typeface: "Tipo de letra", ds_sans: "Sin serifa", ds_fontHint: "Atkinson Hyperlegible separa bien las letras parecidas. Algunas personas con dislexia prefieren OpenDyslexic.", ds_spacing: "Espaciado de líneas y letras", ds_wide: "Amplio", ds_lineFocus: "Guía de lectura", ds_lineFocusHint: "Oscurece todo menos una franja que sigue al puntero. Con el teclado, mantén Alt y pulsa la flecha arriba o abajo.", ds_band: "Altura de la franja", ds_oneLine: "Una línea", ds_threeLines: "Tres líneas", ds_fiveLines: "Cinco líneas", ds_readAloud: "Lectura en voz alta", ds_readAloudHint: "Añade un botón que lee cada pregunta y sus opciones con las voces de tu dispositivo.", ds_reduceMotion: "Reducir movimiento", ds_reduceMotionHint: "Quita el movimiento de la interfaz. Siempre se respeta el ajuste de tu dispositivo.", ds_reset: "Volver a lo normal", ds_done: "Listo",
 };
 
 const fr: Table = {
@@ -248,6 +289,7 @@ const fr: Table = {
   minutesTotal: '{m} minutes au total.', minutesInstead: '{a} minutes au lieu de {m}.', teacherSees: 'Votre enseignant le verra sur votre résultat.', breaksLabel: "Des pauses quand j'en ai besoin", breaksHint: 'Un bouton Pause arrête le chronomètre et masque les questions jusqu’à votre retour.',
   displayRow: 'Taille du texte, couleurs, guide de lecture, lecture à voix haute', yourName: 'Votre nom', nameHint: 'Affiché sur vos résultats. Reste sur cet appareil.', startPractising: "Commencer l'entraînement", startExam: "Commencer l'épreuve", continueAttempt: 'Reprendre où vous en étiez', assignedBy: 'Donné par {t} à {c}', due: 'à rendre le {d}',
   insertMaths: "Insérer des maths", tplFraction: "Fraction", tplPower: "Puissance", tplSqrt: "Racine carrée", tplNroot: "Racine n-ième", tplPi: "Pi", tplAbs: "Valeur absolue", mathHint: "Tapez / pour une fraction, ^ pour une puissance, sqrt pour une racine. Les flèches déplacent entre les parties.", insertEquation: "Insérer une équation", eqHint: "Les équations apparaissent entre $…$ dans votre texte et sont mises en forme dessous.", eqToInsert: "Équation à insérer", insert: "Insérer", cancel: "Annuler", wordOne: "1 mot", wordMany: "{n} mots", ofLimit: "sur {n}", howItReads: "Aperçu",
+  ds_display: "Affichage", ds_textSize: "Taille du texte", ds_standard: "Standard", ds_large: "Grand", ds_larger: "Plus grand", ds_largest: "Très grand", ds_textHint: "Agrandit tout, boutons compris. Le zoom du navigateur fonctionne aussi.", ds_colours: "Couleurs", ds_device: "Appareil", ds_light: "Clair", ds_dark: "Sombre", ds_highContrast: "Contraste élevé", ds_yellowOnBlack: "Jaune sur noir", ds_overlay: "Filtre coloré", ds_overlayHint: "Teinte tout l'écran, comme une réglette de lecture colorée.", ds_none: "Aucun", ds_cream: "Crème", ds_yellow: "Jaune", ds_blue: "Bleu", ds_green: "Vert", ds_pink: "Rose", ds_grey: "Gris", ds_typeface: "Police", ds_sans: "Sans empattement", ds_fontHint: "Atkinson Hyperlegible distingue bien les lettres proches. Certains lecteurs dyslexiques préfèrent OpenDyslexic.", ds_spacing: "Interlignage et espacement des lettres", ds_wide: "Large", ds_lineFocus: "Guide de lecture", ds_lineFocusHint: "Assombrit tout sauf une bande qui suit le pointeur. Au clavier, maintenez Alt et appuyez sur la flèche haut ou bas.", ds_band: "Hauteur de la bande", ds_oneLine: "Une ligne", ds_threeLines: "Trois lignes", ds_fiveLines: "Cinq lignes", ds_readAloud: "Lecture à voix haute", ds_readAloudHint: "Ajoute un bouton qui lit chaque question et ses réponses avec les voix de votre appareil.", ds_reduceMotion: "Réduire les animations", ds_reduceMotionHint: "Supprime les mouvements de l'interface. Le réglage de votre appareil est toujours respecté.", ds_reset: "Rétablir les réglages standard", ds_done: "Terminé",
 };
 
 const de: Table = {
@@ -279,6 +321,7 @@ const de: Table = {
   minutesTotal: 'Insgesamt {m} Minuten.', minutesInstead: '{a} statt {m} Minuten.', teacherSees: 'Deine Lehrkraft sieht das in deinem Ergebnis.', breaksLabel: 'Pausen, wenn ich sie brauche', breaksHint: 'Eine Pause-Taste hält die Uhr an und blendet die Aufgaben aus, bis du zurückkommst.',
   displayRow: 'Textgröße, Farben, Lesezeile, Vorlesen', yourName: 'Dein Name', nameHint: 'Steht auf deinen Ergebnissen. Bleibt auf diesem Gerät.', startPractising: 'Übung starten', startExam: 'Prüfung starten', continueAttempt: 'Dort weitermachen, wo du aufgehört hast', assignedBy: 'Gestellt von {t} für {c}', due: 'fällig am {d}',
   insertMaths: "Mathematik einfügen", tplFraction: "Bruch", tplPower: "Potenz", tplSqrt: "Quadratwurzel", tplNroot: "n-te Wurzel", tplPi: "Pi", tplAbs: "Betrag", mathHint: "Tippe / für einen Bruch, ^ für eine Potenz, sqrt für eine Wurzel. Mit den Pfeiltasten wechselst du zwischen den Teilen.", insertEquation: "Formel einfügen", eqHint: "Formeln stehen als $…$ im Text und werden darunter gesetzt.", eqToInsert: "Einzufügende Formel", insert: "Einfügen", cancel: "Abbrechen", wordOne: "1 Wort", wordMany: "{n} Wörter", ofLimit: "von {n}", howItReads: "Vorschau",
+  ds_display: "Anzeige", ds_textSize: "Textgröße", ds_standard: "Standard", ds_large: "Groß", ds_larger: "Größer", ds_largest: "Am größten", ds_textHint: "Vergrößert alles, auch die Schaltflächen. Der Browser-Zoom funktioniert ebenfalls.", ds_colours: "Farben", ds_device: "Gerät", ds_light: "Hell", ds_dark: "Dunkel", ds_highContrast: "Hoher Kontrast", ds_yellowOnBlack: "Gelb auf Schwarz", ds_overlay: "Farbfolie", ds_overlayHint: "Tönt den ganzen Bildschirm wie eine farbige Lesefolie.", ds_none: "Keine", ds_cream: "Creme", ds_yellow: "Gelb", ds_blue: "Blau", ds_green: "Grün", ds_pink: "Rosa", ds_grey: "Grau", ds_typeface: "Schriftart", ds_sans: "Serifenlos", ds_fontHint: "Atkinson Hyperlegible hält ähnliche Buchstaben gut auseinander. Manche Menschen mit Legasthenie bevorzugen OpenDyslexic.", ds_spacing: "Zeilen- und Buchstabenabstand", ds_wide: "Weit", ds_lineFocus: "Lesezeile", ds_lineFocusHint: "Dunkelt alles ab außer einem Streifen, der dem Zeiger folgt. Mit der Tastatur: Alt gedrückt halten und Pfeil nach oben oder unten drücken.", ds_band: "Streifenhöhe", ds_oneLine: "Eine Zeile", ds_threeLines: "Drei Zeilen", ds_fiveLines: "Fünf Zeilen", ds_readAloud: "Vorlesen", ds_readAloudHint: "Fügt eine Schaltfläche hinzu, die jede Aufgabe und ihre Antworten mit den Stimmen deines Geräts vorliest.", ds_reduceMotion: "Bewegung reduzieren", ds_reduceMotionHint: "Schaltet Bewegungen in der Oberfläche ab. Die Einstellung deines Geräts wird immer beachtet.", ds_reset: "Auf Standard zurücksetzen", ds_done: "Fertig",
 };
 
 const pt: Table = {
@@ -310,6 +353,7 @@ const pt: Table = {
   minutesTotal: '{m} minutos no total.', minutesInstead: '{a} minutos em vez de {m}.', teacherSees: 'Seu professor verá isso no seu resultado.', breaksLabel: 'Pausas quando eu precisar', breaksHint: 'Um botão Pausar para o relógio e esconde as questões até você voltar.',
   displayRow: 'Tamanho do texto, cores, guia de leitura, leitura em voz alta', yourName: 'Seu nome', nameHint: 'Aparece nos seus resultados. Fica neste aparelho.', startPractising: 'Começar a praticar', startExam: 'Começar a prova', continueAttempt: 'Continuar de onde parou', assignedBy: 'Passada por {t} para {c}', due: 'entrega: {d}',
   insertMaths: "Inserir matemática", tplFraction: "Fração", tplPower: "Potência", tplSqrt: "Raiz quadrada", tplNroot: "Raiz n-ésima", tplPi: "Pi", tplAbs: "Valor absoluto", mathHint: "Digite / para fração, ^ para potência, sqrt para raiz. As setas movem entre as partes.", insertEquation: "Inserir equação", eqHint: "As equações aparecem como $…$ no texto e são formatadas abaixo.", eqToInsert: "Equação a inserir", insert: "Inserir", cancel: "Cancelar", wordOne: "1 palavra", wordMany: "{n} palavras", ofLimit: "de {n}", howItReads: "Como fica",
+  ds_display: "Exibição", ds_textSize: "Tamanho do texto", ds_standard: "Padrão", ds_large: "Grande", ds_larger: "Maior", ds_largest: "Máximo", ds_textHint: "Aumenta tudo, inclusive os botões. O zoom do navegador também funciona.", ds_colours: "Cores", ds_device: "Dispositivo", ds_light: "Claro", ds_dark: "Escuro", ds_highContrast: "Alto contraste", ds_yellowOnBlack: "Amarelo no preto", ds_overlay: "Filtro de cor", ds_overlayHint: "Tinge a tela inteira, como uma lâmina de leitura colorida.", ds_none: "Nenhum", ds_cream: "Creme", ds_yellow: "Amarelo", ds_blue: "Azul", ds_green: "Verde", ds_pink: "Rosa", ds_grey: "Cinza", ds_typeface: "Fonte", ds_sans: "Sem serifa", ds_fontHint: "Atkinson Hyperlegible separa bem letras parecidas. Algumas pessoas com dislexia preferem OpenDyslexic.", ds_spacing: "Espaçamento de linhas e letras", ds_wide: "Amplo", ds_lineFocus: "Guia de leitura", ds_lineFocusHint: "Escurece tudo, menos uma faixa que acompanha o ponteiro. No teclado, segure Alt e pressione a seta para cima ou para baixo.", ds_band: "Altura da faixa", ds_oneLine: "Uma linha", ds_threeLines: "Três linhas", ds_fiveLines: "Cinco linhas", ds_readAloud: "Leitura em voz alta", ds_readAloudHint: "Adiciona um botão que lê cada questão e suas alternativas com as vozes do seu dispositivo.", ds_reduceMotion: "Reduzir movimento", ds_reduceMotionHint: "Desliga os movimentos da interface. A configuração do seu dispositivo é sempre respeitada.", ds_reset: "Voltar ao padrão", ds_done: "Pronto",
 };
 
 const zh: Table = {
@@ -341,6 +385,7 @@ const zh: Table = {
   minutesTotal: '共 {m} 分钟。', minutesInstead: '{a} 分钟（原为 {m} 分钟）。', teacherSees: '老师会在你的成绩中看到这一点。', breaksLabel: '需要时可以休息', breaksHint: '暂停按钮会停止计时并隐藏题目，直到你回来。',
   displayRow: '字号、颜色、阅读引导线、朗读', yourName: '你的名字', nameHint: '显示在成绩中，只保存在本设备上。', startPractising: '开始练习', startExam: '开始考试', continueAttempt: '从上次中断处继续', assignedBy: '{t} 布置给 {c}', due: '截止 {d}',
   insertMaths: "插入数学符号", tplFraction: "分数", tplPower: "幂", tplSqrt: "平方根", tplNroot: "n 次方根", tplPi: "圆周率", tplAbs: "绝对值", mathHint: "输入 / 表示分数，^ 表示幂，sqrt 表示根号。用方向键在各部分之间移动。", insertEquation: "插入公式", eqHint: "公式在文本中以 $…$ 表示，并在下方排版显示。", eqToInsert: "要插入的公式", insert: "插入", cancel: "取消", wordOne: "1 个词", wordMany: "{n} 个词", ofLimit: "/ {n}", howItReads: "预览",
+  ds_display: "显示", ds_textSize: "文字大小", ds_standard: "标准", ds_large: "大", ds_larger: "更大", ds_largest: "最大", ds_textHint: "放大所有内容，包括按钮。也可以使用浏览器缩放。", ds_colours: "颜色", ds_device: "跟随设备", ds_light: "浅色", ds_dark: "深色", ds_highContrast: "高对比度", ds_yellowOnBlack: "黑底黄字", ds_overlay: "彩色滤镜", ds_overlayHint: "为整个屏幕着色，就像彩色阅读膜。", ds_none: "无", ds_cream: "米色", ds_yellow: "黄色", ds_blue: "蓝色", ds_green: "绿色", ds_pink: "粉色", ds_grey: "灰色", ds_typeface: "字体", ds_sans: "无衬线", ds_fontHint: "Atkinson Hyperlegible 能清楚区分相似的字母。部分阅读障碍读者更喜欢 OpenDyslexic。", ds_spacing: "行距和字距", ds_wide: "宽松", ds_lineFocus: "阅读焦点线", ds_lineFocusHint: "除了跟随指针的一条区域外，其余部分变暗。使用键盘时，按住 Alt 再按上下方向键。", ds_band: "区域高度", ds_oneLine: "一行", ds_threeLines: "三行", ds_fiveLines: "五行", ds_readAloud: "朗读", ds_readAloudHint: "添加一个按钮，用设备上的语音朗读每道题及其选项。", ds_reduceMotion: "减少动态效果", ds_reduceMotionHint: "关闭界面中的动画。始终遵循设备本身的设置。", ds_reset: "恢复标准设置", ds_done: "完成",
 };
 
 const TABLES: Record<UiLang, Table> = { en, es, fr, de, pt, zh };
