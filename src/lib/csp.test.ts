@@ -20,4 +20,23 @@ describe('content security policy', () => {
   it('never allows unsafe-eval for scripts', () => {
     expect(config).not.toMatch(/'unsafe-eval'/)
   })
+  it('allows only the pinned Pyodide folder on the CDN, not all of jsDelivr', () => {
+    expect(config).toMatch(/https:\/\/cdn\.jsdelivr\.net\/pyodide\/v\$\{version\}\/full\//)
+    expect(config).not.toMatch(/https:\/\/cdn\.jsdelivr\.net[ '"`]/)
+  })
+})
+
+describe('markdown renderer', () => {
+  const md: string = readFileSync('src/lib/md.ts', 'utf8')
+  it('never returns raw pack text when KaTeX throws', () => {
+    const catchBlock = md.slice(md.indexOf('function renderMath'), md.indexOf('function escapeHtml'))
+    expect(catchBlock).toMatch(/catch \{[\s\S]*return escapeHtml\(src\)/)
+    expect(catchBlock).not.toMatch(/return src;/)
+  })
+  it('strips the maths placeholder from pack text before stashing', () => {
+    expect(md).toMatch(/src\.replaceAll\(MARK, ''\)/)
+  })
+  it('forbids attributes and tags that load remote media', () => {
+    for (const a of ['srcset', 'poster', 'background', 'video', 'audio', 'source', 'picture']) expect(md).toContain(`'${a}'`)
+  })
 })

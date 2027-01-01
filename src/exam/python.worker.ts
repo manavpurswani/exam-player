@@ -30,11 +30,15 @@ async function boot() {
  * without this it could read every saved attempt and result from IndexedDB
  * and send them anywhere. Once Python has loaded, remove storage, network and
  * new-context APIs from the worker and their prototypes, so they can't be
- * fetched back through a getter either.
+ * fetched back through a getter either. This is a denylist, so the worker
+ * also runs under the page's Content Security Policy (python.ts starts it from
+ * a blob: URL): dynamic import(), eval and any request outside our origin and
+ * the pinned Pyodide folder are refused by the browser as well.
  */
 export const LOCKED_GLOBALS = [
   'indexedDB', 'caches', 'fetch', 'XMLHttpRequest', 'WebSocket', 'WebTransport', 'EventSource',
   'importScripts', 'Worker', 'SharedWorker', 'BroadcastChannel', 'IDBFactory',
+  'FontFace', 'fonts', 'WebSocketStream',
 ] as const;
 
 function lockDown() {

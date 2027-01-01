@@ -24,7 +24,7 @@ export function Privacy() {
         <ul>
           <li>Nothing is sent automatically. A result only leaves your device when you download the file or copy the code and send it yourself.</li>
           <li>Share links contain the pack or assignment inside the link itself. Anyone with the link can read that pack.</li>
-          <li>Packs can't make your browser contact other servers when you open them: remote images are shown as links you can choose to open, and Python code in a pack has no access to the exams and results saved on your device.</li>
+          <li>Packs can't make your browser contact other servers when you open them: remote images are shown as links you can choose to open, and Python code in a pack can't read the exams and results saved on your device or contact other servers.</li>
           <li>Code questions download the Python runtime (Pyodide) once from cdn.jsdelivr.net. Your code runs on your device and is never uploaded. jsDelivr sees an ordinary download request (your IP address and browser).</li>
           <li>The site is served as static files by its host (for the public copy, GitHub Pages), which sees ordinary page requests.</li>
           <li>Read aloud is off unless you turn it on. It uses a voice installed on your device when there is one for the pack's language; otherwise your browser's default voice, which in some browsers is an online voice that sends the text being read to the browser's provider.</li>

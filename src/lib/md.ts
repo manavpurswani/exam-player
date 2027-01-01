@@ -42,9 +42,19 @@ function renderMath(src: string, display: boolean) {
   try {
     return katex.renderToString(src, { displayMode: display, throwOnError: false, output: 'htmlAndMathml', strict: 'ignore' });
   } catch {
-    return src;
+    // KaTeX only swallows parse errors; deep nesting throws a RangeError. This
+    // output is inserted after sanitising, so it must never be the raw source.
+    return escapeHtml(src);
   }
 }
+
+function escapeHtml(s: string) {
+  return s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+}
+
+// Private-use sentinel around stashed maths. Stripped from pack text first, so
+// a pack can't write the placeholder itself and splice KaTeX into an attribute.
+const MARK = '\uE000';
 
 const cache = new Map<string, string>();
 
@@ -56,20 +66,21 @@ export function renderMarkdown(src: string, inline = false): string {
   // The pack's own HTML is sanitised strictly; KaTeX output (trust: false,
   // input escaped by KaTeX) is inserted after sanitising so its layout styles survive.
   const math: string[] = [];
-  const stash = (html: string) => `KTXMATH${math.push(html) - 1}KTX`;
-  let text = replaceDelimited(src, '$$', '$$', (m) => stash(renderMath(m.trim(), true)));
+  const stash = (html: string) => `${MARK}${math.push(html) - 1}${MARK}`;
+  let text = replaceDelimited(src.replaceAll(MARK, ''), '$$', '$$', (m) => stash(renderMath(m.trim(), true)));
   text = replaceDelimited(text, '\\[', '\\]', (m) => stash(renderMath(m.trim(), true)));
   text = replaceDelimited(text, '\\(', '\\)', (m) => stash(renderMath(m.trim(), false)));
   text = text.replace(/(^|[^\\$])\$([^\s$](?:[^$\n]*?[^\s$])?)\$(?!\d)/g, (_, pre, m) => pre + stash(renderMath(m, false)));
   const html = (inline ? marked.parseInline(text) : marked.parse(text)) as string;
   const clean = DOMPurify.sanitize(html, {
     USE_PROFILES: { html: true },
-    FORBID_TAGS: ['style', 'iframe', 'form', 'input', 'button', 'textarea', 'select'],
-    FORBID_ATTR: ['style'],
+    // Media and responsive-image attributes could load remote files (tracking); only <img src> is handled above.
+    FORBID_TAGS: ['style', 'iframe', 'form', 'input', 'button', 'textarea', 'select', 'video', 'audio', 'source', 'picture', 'track'],
+    FORBID_ATTR: ['style', 'srcset', 'poster', 'background'],
     ALLOWED_URI_REGEXP: /^(?:https?:|mailto:|data:image\/(?:png|jpe?g|gif|webp);)/i,
     ADD_ATTR: ['target'],
   });
-  const withKatex = clean.replace(/KTXMATH(\d+)KTX/g, (_, i) => math[Number(i)] ?? '');
+  const withKatex = clean.replace(new RegExp(`${MARK}(\\d+)${MARK}`, 'g'), (_, i) => math[Number(i)] ?? '');
   cache.set(key, withKatex);
   return withKatex;
 }

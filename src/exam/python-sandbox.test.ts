@@ -14,9 +14,20 @@ describe('python worker sandbox', () => {
     expect(boot.indexOf('lockDown()')).toBeGreaterThan(boot.indexOf('loadPyodide'));
   });
   it('removes storage, network and new-context APIs', () => {
-    for (const name of ['indexedDB', 'caches', 'fetch', 'XMLHttpRequest', 'WebSocket', 'importScripts', 'Worker', 'BroadcastChannel']) {
+    for (const name of ['indexedDB', 'caches', 'fetch', 'XMLHttpRequest', 'WebSocket', 'importScripts', 'Worker', 'BroadcastChannel', 'FontFace']) {
       expect(src).toContain(`'${name}'`);
     }
     expect(src).toContain("strip(self.navigator, ['storage'");
+  });
+  it('starts the worker from a blob: URL so it inherits the page CSP', () => {
+    const host = readFileSync(new URL('./python.ts', import.meta.url), 'utf8') as string;
+    expect(host).toMatch(/new Worker\(blob, \{ type: 'module' \}\)/);
+    expect(host).not.toMatch(/new Worker\(new URL\(/);
+  });
+  it('gives each attempt a fresh Python', () => {
+    const host = readFileSync(new URL('./python.ts', import.meta.url), 'utf8') as string;
+    const runner = readFileSync(new URL('./ExamRunner.tsx', import.meta.url), 'utf8') as string;
+    expect(host).toMatch(/export function pythonScope/);
+    expect(runner).toMatch(/pythonScope\(attemptId\)/);
   });
 });

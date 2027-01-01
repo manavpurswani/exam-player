@@ -13,7 +13,7 @@ import { BreakScreen, BetweenSections, NotesPanel, SidePanel } from './Interlude
 import { Calculator } from './Calculator';
 import { Highlightable } from './Highlightable';
 import { Legend, NavigatorPopover, QuestionGrid, sectionOffset } from './Navigator';
-import { runPython } from './python';
+import { pythonScope, runPython } from './python';
 import { QuestionView } from './QuestionView';
 import { useAttempt, useOnline } from './useAttempt';
 import { translator, uiLang, UiLangContext, useT } from '../lib/i18n';
@@ -71,6 +71,12 @@ export function ExamRunner({ id }: { id: string }) {
   const t = translator(ui);
   const section = attempt ? currentSection(attempt) : null;
   const remaining = attempt ? attempt.sections[attempt.sectionIndex].remainingMs : 0;
+
+  // A fresh Python for each attempt, so one pack's code can't observe another's.
+  const attemptId = attempt?.id;
+  useEffect(() => {
+    if (attemptId) pythonScope(attemptId);
+  }, [attemptId]);
 
   // Section directions open by themselves once, at the start of each section.
   useEffect(() => {

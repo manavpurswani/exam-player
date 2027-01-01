@@ -1,14 +1,38 @@
 import type { CodeTest, CodeTestResult } from '../pack/types';
+import workerUrl from './python.worker.ts?worker&url';
 
 const TIMEOUT_MS = 10_000;
 
 let worker: Worker | null = null;
 let seq = 0;
 let warm = false;
+let scope = '';
 
+/**
+ * Started from a blob: URL that imports the real worker, because a blob:
+ * worker inherits this page's Content Security Policy while a same-origin
+ * script URL would take its (empty) policy from GitHub Pages' headers. Pack
+ * Python then can't import, eval or contact anything the page itself can't.
+ */
 function getWorker() {
-  worker ??= new Worker(new URL('./python.worker.ts', import.meta.url), { type: 'module' });
+  if (!worker) {
+    const blob = URL.createObjectURL(new Blob([`import ${JSON.stringify(new URL(workerUrl, location.href).href)};`], { type: 'text/javascript' }));
+    worker = new Worker(blob, { type: 'module' });
+    setTimeout(() => URL.revokeObjectURL(blob), 60_000);
+  }
   return worker;
+}
+
+/**
+ * One Python per attempt: Pyodide keeps state between runs, so code from one
+ * pack must not be able to watch the next pack's answers and hidden tests.
+ */
+export function pythonScope(key: string) {
+  if (key === scope) return;
+  scope = key;
+  worker?.terminate();
+  worker = null;
+  warm = false;
 }
 
 export interface RunResult {
