@@ -294,11 +294,11 @@
         {
           "id": "ex2-q12",
           "type": "choice",
-          "prompt": "La tabla muestra $x$: 0, 1, 2, 3 y $y$: 7, 10, 13, 16. ¿Qué valor tiene $y$ cuando $x = 10$?",
+          "prompt": "Los valores $x = 0, 1, 2, 3$ corresponden a $y = 7, 10, 13, 16$. ¿Qué valor tiene $y$ cuando $x = 10$?",
           "options": [
             {
               "id": "a",
-              "text": "34"
+              "text": "40"
             },
             {
               "id": "b",
@@ -306,7 +306,7 @@
             },
             {
               "id": "c",
-              "text": "40"
+              "text": "34"
             }
           ],
           "answer": [
@@ -317,7 +317,7 @@
         {
           "id": "ex2-q13",
           "type": "choice",
-          "prompt": "En los datos 1, 2, 3, …, 20, ¿qué valor ocupa el percentil 50 (la mediana)?",
+          "prompt": "En los datos 1, 2, 3, …, 20, ¿cuál es el percentil 50 (la mediana)?",
           "options": [
             {
               "id": "a",
@@ -325,11 +325,11 @@
             },
             {
               "id": "b",
-              "text": "11"
+              "text": "10"
             },
             {
               "id": "c",
-              "text": "10"
+              "text": "11"
             }
           ],
           "answer": [

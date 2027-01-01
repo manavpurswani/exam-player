@@ -58,7 +58,7 @@
           "options": [
             {
               "id": "a",
-              "text": "whenever the invoice is sent"
+              "text": "in the period the invoice is sent"
             },
             {
               "id": "b",

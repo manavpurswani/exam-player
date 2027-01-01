@@ -40,16 +40,16 @@
         {
           "id": "cm-q1",
           "type": "numeric",
-          "prompt": "A block slides down a 30° incline with $\\mu_k = 0.20$. Find its acceleration to 3 significant figures.",
+          "prompt": "A block slides down a 30° incline with $\\mu_k = 0.20$. Taking $g = 9.8$ m/s², find its acceleration to 3 significant figures.",
           "answer": 3.2,
-          "tolerance": 0.01,
+          "tolerance": 0.02,
           "unit": "m/s²",
           "points": 1
         },
         {
           "id": "cm-q2",
           "type": "numeric",
-          "prompt": "A solid cylinder rolls without slipping from rest down a height of 5.0 m. Find its speed at the bottom, to 3 significant figures.",
+          "prompt": "A solid cylinder rolls without slipping from rest down a height of 5.0 m. Taking $g = 9.8$ m/s², find its speed at the bottom, to 3 significant figures.",
           "answer": 8.08,
           "tolerance": 0.02,
           "unit": "m/s",

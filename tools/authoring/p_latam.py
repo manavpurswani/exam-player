@@ -37,7 +37,7 @@ def paes():
     s.mc("Un cilindro tiene radio 3 cm y altura 10 cm. ¿Cuál es su volumen?", "$90\\pi$ cm³", ["$30\\pi$ cm³", "$60\\pi$ cm³", "$900\\pi$ cm³"])
     s.mc("Se refleja el punto $(4, -1)$ respecto del eje $y$. ¿Qué punto se obtiene?", "$(-4, -1)$", ["$(4, 1)$", "$(-4, 1)$", "$(-1, 4)$"])
     data = [3, 5, 5, 6, 8, 9, 10, 12]
-    s.mc(f"Los datos {', '.join(map(str, data))} se ordenan de menor a mayor. ¿Cuál es su mediana?", "7", ["6", "8", "6,5"])
+    s.mc(f"Los datos, ordenados de menor a mayor, son {', '.join(map(str, data))}. ¿Cuál es su mediana?", "7", ["6", "8", "6,5"])
     assert statistics.median(data) == 7
     s.mc("Se lanzan dos dados comunes. ¿Cuál es la probabilidad de que la suma sea 7?", "$\\tfrac{1}{6}$", ["$\\tfrac{7}{36}$", "$\\tfrac{1}{12}$", "$\\tfrac{1}{36}$"])
     assert sum(1 for a in range(1, 7) for b in range(1, 7) if a + b == 7) == 6
@@ -105,10 +105,10 @@ def exani():
     s.mc("Resuelve el sistema $x + y + z = 6$, $2x - y + z = 3$, $x + 2y - z = 2$. ¿Cuánto vale $z$?", f"${sol[z]}$", [f"${sol[x]}$", f"${sol[y] + 2}$"])
     s.mc("¿Cuál es el eje de simetría de la parábola $y = 2x^2 + 8x - 1$?", "$x = -2$", ["$x = 2$", "$x = -4$"])
     tab = [(0, 7), (1, 10), (2, 13), (3, 16)]
-    s.mc("La tabla muestra $x$: 0, 1, 2, 3 y $y$: 7, 10, 13, 16. ¿Qué valor tiene $y$ cuando $x = 10$?", "37", ["40", "34"])
+    s.mc("Los valores $x = 0, 1, 2, 3$ corresponden a $y = 7, 10, 13, 16$. ¿Qué valor tiene $y$ cuando $x = 10$?", "37", ["40", "34"])
     assert all(yy == 3 * xx + 7 for xx, yy in tab) and 3 * 10 + 7 == 37
     vals = list(range(1, 21))
-    s.mc("En los datos 1, 2, 3, …, 20, ¿qué valor ocupa el percentil 50 (la mediana)?", "10,5", ["10", "11"])
+    s.mc("En los datos 1, 2, 3, …, 20, ¿cuál es el percentil 50 (la mediana)?", "10,5", ["10", "11"])
     assert statistics.median(vals) == 10.5
     return p
 

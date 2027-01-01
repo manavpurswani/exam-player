@@ -456,7 +456,7 @@
                 },
                 {
                   "points": 2,
-                  "descriptor": "MR = MC at $Q = 3$, so price \\$8."
+                  "descriptor": "MR = MC at $Q = 3$, so price \\$8. Also full credit: $Q = 2$ at \\$10, justified by equal profit of \\$12 at $Q = 2$ and $Q = 3$."
                 }
               ]
             },
@@ -497,7 +497,7 @@
               ]
             }
           ],
-          "modelAnswer": "(a) TR = 12, 20, 24, 24, 20; MR = 12, 8, 4, 0, −4. (b) MR = MC = 4 at $Q = 3$; price \\$8. (c) Allocative efficiency is where $P = MC$: $Q = 5$ at \\$4. The monopolist produces less because to sell more it must lower the price on all units, so MR falls below price. (d) Under perfect price discrimination MR equals the demand price, so it produces $Q = 5$.",
+          "modelAnswer": "(a) TR = 12, 20, 24, 24, 20; MR = 12, 8, 4, 0, −4. (b) MR = MC = 4 at $Q = 3$; price \\$8. (Profit is \\$12 at both $Q = 2$ and $Q = 3$, so $Q = 2$ at \\$10 is also accepted with that reasoning; the MR = MC rule picks $Q = 3$.) (c) Allocative efficiency is where $P = MC$: $Q = 5$ at \\$4. The monopolist produces less because to sell more it must lower the price on all units, so MR falls below price. (d) Under perfect price discrimination MR equals the demand price, so it produces $Q = 5$.",
           "points": 8
         }
       ]

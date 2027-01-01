@@ -34,7 +34,7 @@
   "stimuli": [
     {
       "id": "psy-study",
-      "body": "**Invented study summary.** Researchers recruited 120 university students and randomly assigned them to study a list of 40 words either while silent music played (control) or while instrumental music played. One week later, students recalled as many words as they could. The music group recalled a mean of 14.2 words (SD 3.1) and the silent group 16.8 words (SD 3.4); the difference was statistically significant ($p < .01$). All students gave informed consent and were debriefed.",
+      "body": "**Invented study summary.** Researchers recruited 120 university students and randomly assigned them to study a list of 40 words either in silence (control) or while instrumental music played. One week later, all students recalled as many words as they could in a quiet room. The music group recalled a mean of 14.2 words (SD 3.1) and the silent group 16.8 words (SD 3.4); the difference was statistically significant ($p < .01$). All students gave informed consent and were debriefed.",
       "title": "Study"
     }
   ],

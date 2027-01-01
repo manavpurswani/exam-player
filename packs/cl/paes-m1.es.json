@@ -340,11 +340,11 @@
         {
           "id": "m1-q12",
           "type": "choice",
-          "prompt": "Los datos 3, 5, 5, 6, 8, 9, 10, 12 se ordenan de menor a mayor. ¿Cuál es su mediana?",
+          "prompt": "Los datos, ordenados de menor a mayor, son 3, 5, 5, 6, 8, 9, 10, 12. ¿Cuál es su mediana?",
           "options": [
             {
               "id": "a",
-              "text": "8"
+              "text": "6,5"
             },
             {
               "id": "b",
@@ -352,15 +352,15 @@
             },
             {
               "id": "c",
-              "text": "6,5"
+              "text": "7"
             },
             {
               "id": "d",
-              "text": "7"
+              "text": "8"
             }
           ],
           "answer": [
-            "d"
+            "c"
           ],
           "points": 1
         },

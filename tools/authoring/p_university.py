@@ -196,9 +196,9 @@ def mechanics():
              "Kinematics, Newton's laws, work and energy, momentum, rotation, angular momentum, gravitation and oscillations.", "Use $g = 9.8$ m/s². A calculator is allowed.", ["Newton's laws", "energy", "momentum", "rotation", "oscillations"], "cm")
     s = p.section("ex", "Exam", 50, "scientific")
     a = 9.8 * (math.sin(math.radians(30)) - 0.2 * math.cos(math.radians(30)))
-    s.num("A block slides down a 30° incline with $\\mu_k = 0.20$. Find its acceleration to 3 significant figures.", round(a, 2), tolerance=0.01, unit="m/s²")
+    s.num("A block slides down a 30° incline with $\\mu_k = 0.20$. Taking $g = 9.8$ m/s², find its acceleration to 3 significant figures.", round(a, 2), tolerance=0.02, unit="m/s²")
     v = math.sqrt(2 * 9.8 * 5 * (1 / (1 + 0.5)))
-    s.num("A solid cylinder rolls without slipping from rest down a height of 5.0 m. Find its speed at the bottom, to 3 significant figures.", round(v, 2), tolerance=0.02, unit="m/s",
+    s.num("A solid cylinder rolls without slipping from rest down a height of 5.0 m. Taking $g = 9.8$ m/s², find its speed at the bottom, to 3 significant figures.", round(v, 2), tolerance=0.02, unit="m/s",
           explanation=f"$mgh = \\tfrac12mv^2 + \\tfrac12\\cdot\\tfrac12mR^2\\cdot\\frac{{v^2}}{{R^2}}$, so $v = \\sqrt{{4gh/3}} \\approx {v:.2f}$ m/s.")
     s.num("A 0.20 kg ball moving at 10 m/s bounces straight back at 8 m/s. Find the magnitude of the impulse.", 0.2 * 18, tolerance=0.01, unit="N·s")
     T = 2 * math.pi * math.sqrt((6.37e6 + 3.6e5)**3 / (6.67e-11 * 5.97e24))
@@ -241,8 +241,8 @@ def quantum():
     s.num("For the ground state of an infinite well on $[0, L]$, find the probability of finding the particle in $[0, L/4]$, to 4 decimal places.", round(float(pr), 4), tolerance=0.0002,
           explanation=f"$\\int_0^{{L/4}} \\frac2L\\sin^2\\frac{{\\pi x}}{{L}}dx = \\frac14 - \\frac{{1}}{{2\\pi}} \\approx {float(pr):.4f}$.")
     s.mc("A state is $\\psi = \\frac{1}{\\sqrt3}\\phi_1 + \\sqrt{\\frac23}\\phi_2$ in terms of normalised energy eigenstates. The probability of measuring $E_2$ is", "$\\frac23$", ["$\\frac13$", "$\\sqrt{\\frac23}$", "$\\frac12$"])
-    E1 = (6.63e-34)**2 / (8 * 9.11e-31 * (1e-9)**2) / 1.6e-19
-    s.num("Find the ground-state energy of an electron in a 1.0 nm infinite well, in eV, to 3 significant figures. ($h = 6.63\\times10^{-34}$ J s, $m_e = 9.11\\times10^{-31}$ kg)", round(E1, 3), tolerance=0.002, unit="eV")
+    E1 = (6.63e-34)**2 / (8 * 9.11e-31 * (1e-9)**2) / 1.602e-19
+    s.num("Find the ground-state energy of an electron in a 1.0 nm infinite well, in eV, to 3 significant figures. ($h = 6.63\\times10^{-34}$ J s, $m_e = 9.11\\times10^{-31}$ kg, $e = 1.602\\times10^{-19}$ C)", round(E1, 3), tolerance=0.002, unit="eV")
     return p
 
 
@@ -411,7 +411,7 @@ def accounting():
     s = p.section("ex", "Exam", 40, "scientific")
     s.num("A company has assets of \\$500 000 and liabilities of \\$320 000. What is its equity, in dollars?", 180000)
     s.num("Equipment costs \\$50 000, has a 5-year life and a \\$5000 salvage value. What is the annual straight-line depreciation?", (50000 - 5000) / 5)
-    s.mc("A firm delivers services in December but is paid in January. Under accrual accounting, the revenue is recorded in", "December", ["January", "whenever the invoice is sent", "the next fiscal year only"])
+    s.mc("A firm delivers services in December but is paid in January. Under accrual accounting, the revenue is recorded in", "December", ["January", "in the period the invoice is sent", "the next fiscal year only"])
     s.num("Current assets are \\$240 000 and current liabilities \\$160 000. Find the current ratio.", 1.5, tolerance=1e-9)
     npv = -1000 + sum(400 / 1.1**k for k in range(1, 4))
     s.num("A project costs \\$1000 now and returns \\$400 at the end of each of the next 3 years. At a 10% discount rate, find its NPV to the nearest cent.", round(npv, 2), tolerance=0.01)
@@ -456,7 +456,7 @@ def biology():
     s.mc("During PCR, the step at about 95 °C", "separates the DNA strands", ["lets primers anneal", "extends new strands", "ligates fragments"])
     s.mc("A loss-of-function mutation in a tumour suppressor gene usually has to occur", "in both copies to cause loss of control", ["in one copy only, acting dominantly", "only in mitochondria", "only in germ cells"])
     s.mc("Which molecule carries amino acids to the ribosome?", "tRNA", ["mRNA", "rRNA", "snRNA"])
-    s.mc("A cross of two heterozygotes for an X-linked recessive trait ($X^AX^a \\times X^aY$) gives affected offspring in the proportion", "1/2", ["1/4", "3/4", "0"], "Half of daughters ($X^aX^a$) and half of sons ($X^aY$).")
+    s.mc("A cross between a carrier female and an affected male for an X-linked recessive trait ($X^AX^a \\times X^aY$) gives affected offspring in the proportion", "1/2", ["1/4", "3/4", "0"], "Half of daughters ($X^aX^a$) and half of sons ($X^aY$).")
     return p
 
 

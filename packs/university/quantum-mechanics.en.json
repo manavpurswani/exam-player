@@ -156,8 +156,8 @@
         {
           "id": "qm-q6",
           "type": "numeric",
-          "prompt": "Find the ground-state energy of an electron in a 1.0 nm infinite well, in eV, to 3 significant figures. ($h = 6.63\\times10^{-34}$ J s, $m_e = 9.11\\times10^{-31}$ kg)",
-          "answer": 0.377,
+          "prompt": "Find the ground-state energy of an electron in a 1.0 nm infinite well, in eV, to 3 significant figures. ($h = 6.63\\times10^{-34}$ J s, $m_e = 9.11\\times10^{-31}$ kg, $e = 1.602\\times10^{-19}$ C)",
+          "answer": 0.376,
           "tolerance": 0.002,
           "unit": "eV",
           "points": 1
