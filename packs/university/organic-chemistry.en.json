@@ -118,7 +118,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The bulky tert-butoxide removes the more accessible hydrogen on the CH₃ group, giving 2-methylbut-1-ene. A small base such as ethoxide would favour the more substituted (Zaitsev) alkene, and a tertiary substrate does not undergo SN2."
         },
         {
           "id": "oc-q4",
@@ -173,7 +174,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Carbonyl stretches fall near 1700 cm⁻¹, and a simple ketone absorbs at about 1715 cm⁻¹. O–H appears at about 3200 to 3600 cm⁻¹, C≡N near 2250 cm⁻¹ and aromatic C–H just above 3000 cm⁻¹."
         },
         {
           "id": "oc-q6",
@@ -200,7 +202,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "H⁺ adds to the CH₂ end to give the more stable secondary carbocation, which Br⁻ then attacks at C2. 1-Bromopropane is the anti-Markovnikov product, formed from HBr with peroxides."
         },
         {
           "id": "oc-q7",
@@ -227,7 +230,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "NaBH₄ is a mild hydride donor that reduces aldehydes and ketones but not esters under ordinary conditions. LiAlH₄ is strong enough to reduce both, and H₂O₂ and KMnO₄ are oxidants."
         },
         {
           "id": "oc-q8",

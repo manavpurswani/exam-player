@@ -48,7 +48,8 @@
             "x",
             "y"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Treat $y$ as a constant: $\\partial_x(x^2y) = 2xy$ and, by the chain rule, $\\partial_x \\sin(xy) = y\\cos(xy)$."
         },
         {
           "id": "mv-q2",
@@ -65,7 +66,8 @@
           "prompt": "Evaluate $\\displaystyle\\int_0^2\\int_0^x xy\\,dy\\,dx$.",
           "answer": 2.0,
           "tolerance": 1e-09,
-          "points": 1
+          "points": 1,
+          "explanation": "The inner integral is $\\int_0^x xy\\,dy = \\frac{x^3}{2}$. Then $\\int_0^2 \\frac{x^3}{2}\\,dx = \\left[\\frac{x^4}{8}\\right]_0^2 = 2$."
         },
         {
           "id": "mv-q4",
@@ -75,7 +77,8 @@
             "\\pi"
           ],
           "variables": [],
-          "points": 1
+          "points": 1,
+          "explanation": "In polar coordinates $dA = r\\,dr\\,d\\theta$, so the integral is $\\int_0^{2\\pi}\\int_0^\\infty e^{-r^2}r\\,dr\\,d\\theta = 2\\pi \\cdot \\frac12 = \\pi$. The extra factor $r$ is what makes the inner integral elementary."
         },
         {
           "id": "mv-q5",
@@ -92,7 +95,8 @@
           "accept": [
             "3x+1"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\nabla\\cdot\\mathbf F = \\partial_x(x^2) + \\partial_y(xy) + \\partial_z(z) = 2x + x + 1 = 3x + 1$."
         },
         {
           "id": "mv-q7",
@@ -102,7 +106,8 @@
             "2\\pi"
           ],
           "variables": [],
-          "points": 1
+          "points": 1,
+          "explanation": "With $x = \\cos t$, $y = \\sin t$ the integrand is $(\\sin^2 t + \\cos^2 t)\\,dt = dt$, so the integral is $2\\pi$. Green's theorem agrees: it is twice the area of the unit disc."
         },
         {
           "id": "mv-q8",
@@ -129,7 +134,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\oint_C P\\,dx + Q\\,dy = \\iint_D \\left(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\right)dA$, where $D$ is the region inside $C$. Surface integrals belong to Stokes' theorem and triple integrals to the divergence theorem."
         }
       ]
     }

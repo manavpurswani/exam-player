@@ -62,14 +62,16 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Expand: $3 - 6i + 4i - 8i^2$. Since $i^2 = -1$, $-8i^2 = +8$, giving $11 - 2i$. Taking $i^2$ as $+1$ gives the wrong answer $-5 - 2i$."
         },
         {
           "id": "aahl-q2",
           "type": "numeric",
           "prompt": "Find the modulus of $z = 5 - 12i$.",
           "answer": 13,
-          "points": 1
+          "points": 1,
+          "explanation": "$|a + bi| = \\sqrt{a^2 + b^2}$, so $|5 - 12i| = \\sqrt{25 + 144} = \\sqrt{169} = 13$."
         },
         {
           "id": "aahl-q3",
@@ -105,7 +107,8 @@
             "xe^x-e^x",
             "(x-1)e^x"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Take $u = x$ (it becomes simpler when differentiated) and $\\frac{dv}{dx} = e^x$: $\\int xe^x\\,dx = xe^x - \\int e^x\\,dx = xe^x - e^x = (x - 1)e^x$."
         },
         {
           "id": "aahl-q7",

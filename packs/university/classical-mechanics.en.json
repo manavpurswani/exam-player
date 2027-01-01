@@ -44,7 +44,8 @@
           "answer": 3.2,
           "tolerance": 0.02,
           "unit": "m/s²",
-          "points": 1
+          "points": 1,
+          "explanation": "Along the slope, $a = g(\\sin 30^\\circ - \\mu_k\\cos 30^\\circ) = 9.8(0.5 - 0.20 \\times 0.866) \\approx 3.20$ m/s². Friction acts up the slope, so it subtracts."
         },
         {
           "id": "cm-q2",
@@ -63,7 +64,8 @@
           "answer": 3.6,
           "tolerance": 0.01,
           "unit": "N·s",
-          "points": 1
+          "points": 1,
+          "explanation": "Impulse is the change in momentum. Taking the rebound direction as positive, $0.20 \\times 8 - 0.20 \\times (-10) = 3.6$ N·s; subtracting the speeds (giving 0.4) ignores the reversal."
         },
         {
           "id": "cm-q4",
@@ -72,7 +74,8 @@
           "answer": 91.6,
           "tolerance": 0.3,
           "unit": "min",
-          "points": 1
+          "points": 1,
+          "explanation": "$T = 2\\pi\\sqrt{r^3/(GM_E)}$ with $r = R_E + h = 6.73\\times10^6$ m, measured from Earth's centre, giving $T \\approx 91.6$ min."
         },
         {
           "id": "cm-q5",
@@ -136,7 +139,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The star's gravity is a central force, so it exerts no torque about the star and angular momentum stays constant. The planet speeds up near the star, so its speed and kinetic energy vary, and its momentum changes direction."
         }
       ]
     }

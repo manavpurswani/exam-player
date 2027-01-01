@@ -62,7 +62,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$x^2 - 3x + 2 < 0$ 即 $(x - 1)(x - 2) < 0$，得 $A = (1, 2)$。再与 $B$ 取交集，只保留 $x > 1.5$ 的部分，得 $(1.5, 2)$；$(1, 2)$ 是集合 $A$ 本身。"
         },
         {
           "id": "gk-q2",
@@ -89,14 +90,16 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "分母实数化：$z = \\dfrac{2(1 - i)}{(1 + i)(1 - i)} = \\dfrac{2(1 - i)}{2} = 1 - i$，所以虚部是 $-1$。虚部是实数，不带 $i$，所以不选 $-i$。"
         },
         {
           "id": "gk-q3",
           "type": "numeric",
           "prompt": "等差数列 $\\{a_n\\}$ 中，$a_2 = 5$，$a_5 = 14$，求 $a_{10}$。",
           "answer": 29,
-          "points": 1
+          "points": 1,
+          "explanation": "公差 $d = \\dfrac{a_5 - a_2}{5 - 2} = \\dfrac{14 - 5}{3} = 3$，所以 $a_{10} = a_2 + 8d = 5 + 24 = 29$。"
         },
         {
           "id": "gk-q4",
@@ -123,7 +126,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$y = \\sin(\\omega x + \\varphi)$ 的最小正周期是 $T = \\dfrac{2\\pi}{|\\omega|}$，这里 $\\omega = 2$，所以 $T = \\pi$。初相 $\\dfrac{\\pi}{3}$ 只平移图像，不改变周期。"
         },
         {
           "id": "gk-q5",
@@ -161,14 +165,16 @@
           "prompt": "一个袋中有 3 个红球、2 个白球，从中不放回地任取 2 个，求恰好取到 1 个红球的概率（填小数）。",
           "answer": 0.6,
           "tolerance": 1e-09,
-          "points": 1
+          "points": 1,
+          "explanation": "从 5 个球中任取 2 个共有 $\\mathrm{C}_5^2 = 10$ 种取法，恰好 1 红 1 白有 $\\mathrm{C}_3^1 \\mathrm{C}_2^1 = 6$ 种，所以 $P = \\dfrac{6}{10} = 0.6$。"
         },
         {
           "id": "gk-q7",
           "type": "numeric",
           "prompt": "已知向量 $\\vec a = (1, 2)$，$\\vec b = (m, -1)$，若 $\\vec a \\perp \\vec b$，求 $m$。",
           "answer": 2,
-          "points": 1
+          "points": 1,
+          "explanation": "$\\vec a \\perp \\vec b \\iff \\vec a \\cdot \\vec b = 1 \\cdot m + 2 \\cdot (-1) = m - 2 = 0$，所以 $m = 2$。"
         }
       ]
     },

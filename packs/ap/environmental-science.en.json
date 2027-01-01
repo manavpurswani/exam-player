@@ -63,7 +63,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "On average only about 10% of the energy in one trophic level is stored in the next; the rest is used for metabolism and lost as heat. 90% is roughly the share that is lost."
         },
         {
           "id": "es-q2",
@@ -81,7 +82,8 @@
           "answer": 20.0,
           "tolerance": 0.01,
           "unit": "years",
-          "points": 1
+          "points": 1,
+          "explanation": "Divide 70 by the percentage growth rate: $70 / 3.5 = 20$ years."
         },
         {
           "id": "es-q4",
@@ -108,7 +110,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Many offspring, little parental care and early maturity are traits of r-selected species, which do well in unstable environments. K-selected species have few offspring and invest heavily in each."
         },
         {
           "id": "es-q5",
@@ -135,7 +138,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Nitrogen fixation, mostly by bacteria such as *Rhizobium* in root nodules, converts N₂ into ammonia. Nitrification turns ammonia into nitrite and nitrate, and denitrification returns nitrate to N₂."
         },
         {
           "id": "es-q6",
@@ -162,7 +166,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "In stage 2, better food supply, sanitation and medicine lower death rates while birth rates stay high, so the population grows quickly. In stage 3 birth rates start to fall as well."
         },
         {
           "id": "es-q7",
@@ -189,7 +194,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Sulfur dioxide, mainly from burning coal, reacts in the atmosphere to form sulfuric acid; nitrogen oxides add nitric acid. Carbon monoxide, methane and ozone do not form strong acids in rain."
         },
         {
           "id": "es-q8",
@@ -216,7 +222,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The extra nutrients feed algal blooms. When the algae die, decomposers use up the dissolved oxygen, which can kill fish: this is eutrophication."
         },
         {
           "id": "es-q9",
@@ -243,7 +250,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Fission releases energy without combustion, so a reactor emits no CO₂ while it runs, but its spent fuel stays radioactive for thousands of years. Natural gas, coal and biomass are all burned and emit CO₂ directly."
         },
         {
           "id": "es-q10",
@@ -252,7 +260,8 @@
           "answer": 109.5,
           "tolerance": 0.1,
           "unit": "kWh",
-          "points": 1
+          "points": 1,
+          "explanation": "$60 \\text{ W} \\times 5 \\text{ h/day} \\times 365 \\text{ days} = 109{,}500$ Wh, and dividing by 1000 gives 109.5 kWh."
         },
         {
           "id": "es-q11",
@@ -260,7 +269,8 @@
           "prompt": "At \\$0.15 per kWh, what does that cost per year, in dollars?",
           "answer": 16.43,
           "tolerance": 0.02,
-          "points": 1
+          "points": 1,
+          "explanation": "Multiply energy by price: $109.5 \\times 0.15 = 16.425$, about \\$16.43 a year."
         }
       ]
     },

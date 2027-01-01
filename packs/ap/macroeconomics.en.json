@@ -68,7 +68,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "GDP counts the market value of final goods and services produced this year. A used car was counted when it was made, transfer payments and stock purchases are not production, and unpaid household work is not a market transaction."
         },
         {
           "id": "mac-q2",
@@ -99,7 +100,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Real GDP $= \\frac{\\text{nominal GDP}}{\\text{GDP deflator}} \\times 100 = \\frac{1200}{120} \\times 100 = 1000$ billion dollars. Multiplying by 1.2 instead (\\$1440 billion) inflates rather than deflates."
         },
         {
           "id": "mac-q3",
@@ -130,7 +132,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Losing a job because technology changed which skills employers need is structural unemployment. Cyclical unemployment comes from a recession, and frictional unemployment is the time spent moving between jobs."
         },
         {
           "id": "mac-q4",
@@ -225,7 +228,8 @@
           "answer": [
             "e"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "With ample reserves, the central bank steers short-term rates mainly with administered rates such as interest on reserves; lowering them pulls the federal funds rate down and encourages borrowing and spending. Selling bonds and raising rates are contractionary, and taxes are fiscal policy."
         },
         {
           "id": "mac-q7",
@@ -256,7 +260,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Higher input costs shift short-run aggregate supply to the left, so the new equilibrium has a higher price level and lower real output (stagflation)."
         },
         {
           "id": "mac-q8",
@@ -287,7 +292,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "In the long run, nominal wages and other input prices rise, shifting short-run aggregate supply left until output returns to potential. Only the price level stays higher, because long-run aggregate supply is vertical."
         },
         {
           "id": "mac-q9",
@@ -318,7 +324,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Government borrowing raises the demand for loanable funds, which pushes up the real interest rate; some private investment that would have happened at the lower rate no longer pays, so it is crowded out."
         },
         {
           "id": "mac-q10",
@@ -349,7 +356,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Higher real interest rates attract foreign financial investment, and foreigners must buy the currency to invest, so demand for it rises and it appreciates."
         },
         {
           "id": "mac-q11",
@@ -380,7 +388,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The long-run Phillips curve is vertical at the natural rate of unemployment: once expectations adjust, a higher inflation rate does not lower unemployment. The inverse relationship holds only along a short-run Phillips curve."
         },
         {
           "id": "mac-q12",
@@ -411,7 +420,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Real interest rate $\\approx$ nominal rate $-$ expected inflation $= 7\\% - 3\\% = 4\\%$. Adding them (10%) goes the wrong way."
         }
       ]
     },

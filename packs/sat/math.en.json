@@ -112,7 +112,8 @@
           "type": "numeric",
           "prompt": "The mean of $12$, $15$, $x$ and $20$ is $16$. What is $x$?",
           "answer": 17,
-          "points": 1
+          "points": 1,
+          "explanation": "Four values with mean 16 add up to $16 \\times 4 = 64$, so $x = 64 - 12 - 15 - 20 = 17$."
         },
         {
           "id": "satm-q7",
@@ -139,7 +140,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "In $(x - h)^2 + (y - k)^2 = r^2$ the right side is $r^2$, so $r = \\sqrt{49} = 7$. 49 is $r^2$, and 14 is the diameter."
         },
         {
           "id": "satm-q8",
@@ -182,7 +184,8 @@
           "type": "numeric",
           "prompt": "A right triangle has legs of length $9$ and $12$. How long is the hypotenuse?",
           "answer": 15.0,
-          "points": 1
+          "points": 1,
+          "explanation": "By the Pythagorean theorem, $\\sqrt{9^2 + 12^2} = \\sqrt{225} = 15$."
         }
       ]
     },

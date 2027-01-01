@@ -43,7 +43,8 @@
           "prompt": "If the marginal propensity to consume is 0.8, what is the simple spending multiplier?",
           "answer": 5.000000000000001,
           "tolerance": 1e-09,
-          "points": 1
+          "points": 1,
+          "explanation": "Multiplier $= \\frac{1}{1 - MPC} = \\frac{1}{0.2} = 5$: each round of spending is 80% re-spent, and $1 + 0.8 + 0.8^2 + \\dots = 5$."
         },
         {
           "id": "ma-q2",
@@ -70,7 +71,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Higher $G$ shifts the IS curve right along an unchanged LM curve. Higher income raises money demand, and with the money supply fixed the interest rate must rise, which partly crowds out investment."
         },
         {
           "id": "ma-q3",
@@ -97,7 +99,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "At the steady state, investment $sf(k)$ just covers depreciation and dilution, $(\\delta + n)k$, so $k$ and $y = f(k)$ stop changing. Total output still grows at the population growth rate $n$."
         },
         {
           "id": "ma-q4",
@@ -133,7 +136,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Higher domestic rates make domestic assets more attractive, raising demand for the currency, so it appreciates (uncovered interest parity)."
         },
         {
           "id": "ma-q6",
@@ -160,7 +164,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "With $\\pi_t = \\pi_{t-1} - \\alpha(u_t - u_n)$, holding $u_t < u_n$ raises inflation every period as expectations catch up. Inflation is stable only at the natural rate."
         }
       ]
     }

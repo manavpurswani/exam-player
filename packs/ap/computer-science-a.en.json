@@ -343,7 +343,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A private field can only be read from outside the class through a method, and a public accessor keeps the field encapsulated. Making `x` public breaks encapsulation, `static` would make one `x` shared by every `Point`, and `Point.x` does not compile because `x` is neither public nor static."
         },
         {
           "id": "csa-q12",

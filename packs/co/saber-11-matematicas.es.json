@@ -100,7 +100,8 @@
             "a"
           ],
           "points": 1,
-          "stimulus": "s11-tabla"
+          "stimulus": "s11-tabla",
+          "explanation": "Suma las ventas, $120 + 150 + 135 + 195 = 600$, y divide entre los 4 meses: $600 / 4 = 150$. 600 es el total, no el promedio."
         },
         {
           "id": "s11-q3",
@@ -128,7 +129,8 @@
             "d"
           ],
           "points": 1,
-          "stimulus": "s11-tabla"
+          "stimulus": "s11-tabla",
+          "explanation": "El aumento es $195 - 120 = 75$ unidades, y $\\frac{75}{120} = 0{,}625$, es decir, 62,5%, más del 50%. La última opción falla porque el doble de 120 es 240, más que 195."
         },
         {
           "id": "s11-q4",
@@ -155,7 +157,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "El arranque se cobra una sola vez, así que es un término fijo, y los \\$1200 se multiplican por los kilómetros: $C = 5000 + 1200k$. $C = 6200k$ cobraría el arranque en cada kilómetro."
         },
         {
           "id": "s11-q5",
@@ -182,7 +185,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Plantea $5000 + 1200k = 23\\,000$: entonces $1200k = 18\\,000$ y $k = 15$. Si olvidas restar el arranque obtienes $23\\,000 / 1200 \\approx 19$."
         },
         {
           "id": "s11-q6",
@@ -209,7 +213,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Una vuelta es el perímetro, $2(40 + 25) = 130$ m, y tres vueltas son $3 \\cdot 130 = 390$ m. 3000 m resulta de usar el área ($40 \\cdot 25 = 1000$ m²) en lugar del perímetro."
         },
         {
           "id": "s11-q7",
@@ -264,7 +269,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Al sumar $24 + 18$ los 8 que practican ambos se cuentan dos veces, así que practican al menos uno $24 + 18 - 8 = 34$. No practican ninguno $40 - 34 = 6$."
         },
         {
           "id": "s11-q9",
@@ -319,7 +325,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Hay 6 múltiplos de 3 (3, 6, …, 18) y 4 de 5 (5, 10, 15, 20); el 15 está en los dos grupos, así que son $6 + 4 - 1 = 9$ números y $P = \\tfrac{9}{20}$. $\\tfrac{10}{20}$ cuenta el 15 dos veces."
         },
         {
           "id": "s11-q11",

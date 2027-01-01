@@ -53,7 +53,8 @@
           "type": "numeric",
           "prompt": "Write $0.000\\,0472$ in the form $a \\times 10^k$, where $1 \\le a < 10$. Give $k$.",
           "answer": -5,
-          "points": 1
+          "points": 1,
+          "explanation": "Move the decimal point 5 places to the right to get $4.72$, so $0.000\\,0472 = 4.72 \\times 10^{-5}$ and $k = -5$. The power is negative because the number is less than 1."
         },
         {
           "id": "aisl-q2",
@@ -70,7 +71,8 @@
           "prompt": "A car bought for \\$25 000 loses 15% of its value each year. Find its value after 4 years, to the nearest dollar.",
           "answer": 13050,
           "tolerance": 1,
-          "points": 1
+          "points": 1,
+          "explanation": "Each year the value is multiplied by $1 - 0.15 = 0.85$: $25\\,000 \\times 0.85^4 \\approx 13050.16$. Subtracting $4 \\times 15\\% = 60\\%$ of the price would ignore that each year's loss is taken from a smaller value."
         },
         {
           "id": "aisl-q4",
@@ -89,7 +91,8 @@
           "answer": 1.0,
           "tolerance": 0.001,
           "points": 1,
-          "stimulus": "reg"
+          "stimulus": "reg",
+          "explanation": "By calculator, $r \\approx 0.9997$, which is $1.000$ to three decimal places. This shows a very strong positive linear correlation, though not an exact straight line."
         },
         {
           "id": "aisl-q6",
@@ -127,7 +130,8 @@
             "a"
           ],
           "points": 1,
-          "stimulus": "chi"
+          "stimulus": "chi",
+          "explanation": "$\\chi^2 = 4.00$ is greater than the critical value 3.841 (equivalently the $p$-value, about 0.046, is below 0.05), so reject the null hypothesis of independence. Every expected count is 25, so the test is valid, and a test gives evidence, never certainty."
         },
         {
           "id": "aisl-q8",
@@ -144,7 +148,8 @@
           "prompt": "From a point 40 m from the base of a tower, the angle of elevation to the top is 32°. Find the tower's height to one decimal place.",
           "answer": 25.0,
           "tolerance": 0.1,
-          "points": 1
+          "points": 1,
+          "explanation": "The height is opposite the 32° angle and the 40 m distance is adjacent, so $\\tan 32° = \\frac{h}{40}$ and $h = 40\\tan 32° \\approx 25.0$ m."
         },
         {
           "id": "aisl-q10",

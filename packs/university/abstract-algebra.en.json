@@ -41,14 +41,16 @@
           "type": "numeric",
           "prompt": "What is the order of the element 6 in the additive group $\\mathbb{Z}_{15}$?",
           "answer": 5,
-          "points": 1
+          "points": 1,
+          "explanation": "In $\\mathbb{Z}_n$ the element $k$ has order $\\frac{n}{\\gcd(k, n)} = \\frac{15}{3} = 5$; check: $5 \\times 6 = 30 \\equiv 0$."
         },
         {
           "id": "aa-q2",
           "type": "numeric",
           "prompt": "How many elements does the symmetric group $S_5$ have?",
           "answer": 120,
-          "points": 1
+          "points": 1,
+          "explanation": "$S_n$ contains every permutation of $n$ objects, so $|S_5| = 5! = 120$."
         },
         {
           "id": "aa-q3",
@@ -83,7 +85,8 @@
           "type": "numeric",
           "prompt": "How many generators does the cyclic group $\\mathbb{Z}_{12}$ have?",
           "answer": 4,
-          "points": 1
+          "points": 1,
+          "explanation": "$k$ generates $\\mathbb{Z}_{12}$ exactly when $\\gcd(k, 12) = 1$, that is $k = 1, 5, 7, 11$, so there are $\\varphi(12) = 4$ generators."
         },
         {
           "id": "aa-q5",
@@ -110,7 +113,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "If $\\phi(k) = e$ then $\\phi(gkg^{-1}) = \\phi(g)\\phi(g)^{-1} = e$, so the kernel is closed under conjugation and hence normal."
         },
         {
           "id": "aa-q6",
@@ -165,7 +169,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\mathbb{Z}_n$ is a field exactly when $n$ is prime. In $\\mathbb{Z}_8$, $2 \\cdot 4 \\equiv 0$ and in $\\mathbb{Z}_{12}$, $3 \\cdot 4 \\equiv 0$, so those rings have zero divisors; in $\\mathbb{Z}$ the element 2 has no inverse."
         },
         {
           "id": "aa-q8",

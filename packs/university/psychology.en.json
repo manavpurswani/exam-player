@@ -61,7 +61,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The dependent variable is the outcome that is measured. Caffeine versus placebo is the independent variable, the one the researchers manipulate."
         },
         {
           "id": "psy-q2",
@@ -88,7 +89,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The sign gives the direction and $|r| = 0.8$ is close to 1, so the linear relationship is strong and negative. Correlation alone does not show that sleep loss causes the low scores."
         },
         {
           "id": "psy-q3",
@@ -115,7 +117,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The tone starts neutral and gains its effect only through pairing with food, the unconditioned stimulus, so it becomes a conditioned stimulus. Salivation to the tone is the conditioned response."
         },
         {
           "id": "psy-q4",
@@ -142,7 +145,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Retroactive interference works backward: new learning disrupts recall of older material. Proactive interference is the reverse, old learning disrupting new."
         },
         {
           "id": "psy-q5",
@@ -169,7 +173,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Conservation, knowing that an amount stays the same when its shape changes, is mastered around age 7 in the concrete operational stage. Preoperational children are typically fooled by appearance."
         },
         {
           "id": "psy-q6",
@@ -196,7 +201,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "With others present, responsibility is spread across the group (diffusion of responsibility), so each person is less likely to step in."
         },
         {
           "id": "psy-q7",
@@ -223,7 +229,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Blinding both sides stops the participants' expectations (placebo effects) and the experimenters' expectations from biasing the results. In a single-blind study only the participants are unaware."
         }
       ]
     }

@@ -109,7 +109,7 @@
               ]
             }
           ],
-          "modelAnswer": "A strong response takes a qualified position: libraries often deliver broader benefits (free access to information, internet and study space for people who lack it at home, programmes across all ages), but the claim fails where a community's pressing problem is health or social isolation that sports facilities address, or where libraries already exist and are underused. It might argue that the better question is which investment fills an unmet need, using examples such as a rural town without broadband (library) and a dense neighborhood without safe outdoor space (sports facility).",
+          "modelAnswer": "A strong response takes a qualified position: libraries often deliver broader benefits (free access to information, internet and study space for people who lack it at home, programs across all ages), but the claim fails where a community's pressing problem is health or social isolation that sports facilities address, or where libraries already exist and are underused. It might argue that the better question is which investment fills an unmet need, using examples such as a rural town without broadband (library) and a dense neighborhood without safe outdoor space (sports facility).",
           "wordLimit": 700,
           "points": 6
         }
@@ -217,7 +217,8 @@
             "c"
           ],
           "points": 1,
-          "stimulus": "gre-rc"
+          "stimulus": "gre-rc",
+          "explanation": "The passage states an old assumption (losing a predator simply helps its prey), shows how the kelp-forest studies complicated it, and ends by naming the idea that replaced it. It never argues for reintroducing otters, and grasslands and lakes get only a passing mention."
         },
         {
           "id": "gre-q5",
@@ -245,7 +246,8 @@
             "a"
           ],
           "points": 1,
-          "stimulus": "gre-rc"
+          "stimulus": "gre-rc",
+          "explanation": "The fish lose their shelter when the kelp goes, so they show the otters' effect reaching past the urchins to the whole forest, which sets up the claim that the otter 'mattered less for the urchins it ate than for the forest.' Otters eat urchins, not fish, and the urchins, not the fish, destroyed the kelp."
         },
         {
           "id": "gre-q6",
@@ -374,21 +376,24 @@
           "prompt": "A shirt's price is reduced by 20%, and the sale price is then reduced by a further 25%. The final price is what percent of the original?",
           "answer": 60.00000000000001,
           "unit": "%",
-          "points": 1
+          "points": 1,
+          "explanation": "Successive discounts multiply: $0.80 \\times 0.75 = 0.60$, so 60%. Adding the two discounts (45% off, giving 55%) ignores that the second one applies to the already reduced price."
         },
         {
           "id": "gre-q11",
           "type": "numeric",
           "prompt": "The average of five numbers is 12. When one number is removed, the average of the remaining four is 10. What number was removed?",
           "answer": 20,
-          "points": 1
+          "points": 1,
+          "explanation": "The five numbers sum to $5 \\times 12 = 60$ and the remaining four to $4 \\times 10 = 40$, so the removed number is $60 - 40 = 20$."
         },
         {
           "id": "gre-q12",
           "type": "numeric",
           "prompt": "Working alone, pump A fills a tank in 6 hours and pump B in 3 hours. How many hours do they take together?",
           "answer": 2.0,
-          "points": 1
+          "points": 1,
+          "explanation": "Rates add, not times: $\\frac16 + \\frac13 = \\frac12$ tank per hour, so together they take 2 hours."
         },
         {
           "id": "gre-q13",

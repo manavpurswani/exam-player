@@ -61,7 +61,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Magnetic flux $\\Phi = BA$ is measured in webers ($1$ Wb $= 1$ T m²). The tesla is the unit of the field $B$ itself, the henry is the unit of inductance, and the gauss is not an SI unit."
         },
         {
           "id": "neet-q2",
@@ -116,7 +117,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Violet has the shortest wavelength in the visible spectrum, and since $f = c/\\lambda$ it has the largest frequency. Red is at the other end, with the lowest frequency."
         }
       ]
     },
@@ -151,7 +153,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The molar mass of CO₂ is $12 + 2 \\times 16 = 44$ g mol⁻¹, so $n = \\frac{22}{44} = 0.5$ mol."
         },
         {
           "id": "neet-q5",
@@ -178,7 +181,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "An acidic buffer is a weak acid mixed with a salt of its conjugate base, here acetic acid and sodium acetate. HCl, NaOH and H₂SO₄ are strong and ionise completely, so their mixtures with salts cannot resist pH changes."
         },
         {
           "id": "neet-q6",
@@ -205,7 +209,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The chain has three carbons with a C=O group on the middle one, so it is a ketone: propanone (propan-2-one). Propanal has the C=O at the end of the chain (an aldehyde), and propan-2-ol is an alcohol."
         }
       ]
     },
@@ -240,7 +245,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Mitochondria carry out the Krebs cycle and oxidative phosphorylation of aerobic respiration, which make most of the cell's ATP. The Golgi body packages proteins, lysosomes digest material and ribosomes make proteins."
         },
         {
           "id": "neet-q8",
@@ -267,7 +273,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Homologous chromosomes pair during zygotene, and non-sister chromatids exchange segments at pachytene. The chiasmata that result become visible later, at diplotene."
         },
         {
           "id": "neet-q9",
@@ -294,7 +301,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "In mesophyll cells, PEP carboxylase fixes CO₂ onto phosphoenolpyruvate, giving the four-carbon oxaloacetate that names the pathway. 3-phosphoglycerate is the first stable product of the C₃ (Calvin) cycle."
         },
         {
           "id": "neet-q10",
@@ -321,7 +329,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "O negative red cells carry none of the A, B or Rh(D) antigens, so the recipient's antibodies have nothing to attack. AB positive is the universal recipient, not donor."
         },
         {
           "id": "neet-q11",
@@ -376,7 +385,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$Tt \\times Tt$ gives $TT : Tt : tt = 1 : 2 : 1$. Tall is dominant, so $TT$ and $Tt$ are both tall: 3 tall to 1 dwarf. The ratio 1 : 2 : 1 is for genotypes, not phenotypes."
         }
       ]
     }

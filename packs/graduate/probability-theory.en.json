@@ -62,7 +62,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\sum 1/n^2 = \\pi^2/6 < \\infty$, and the first Borel-Cantelli lemma needs only a finite sum, not independence. The second lemma applies only when the sum diverges."
         },
         {
           "id": "pt-q2",
@@ -117,7 +118,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "If $X_n \\to X$ almost surely, then $\\mathbb 1\\{|X_n - X| > \\varepsilon\\} \\to 0$ almost surely and dominated convergence gives $P(|X_n - X| > \\varepsilon) \\to 0$. The converse fails: indicators of ever-shorter intervals sweeping repeatedly across $[0,1]$ converge to 0 in probability but at no point."
         },
         {
           "id": "pt-q4",
@@ -144,7 +146,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Completing the square in $\\int e^{itx}e^{-x^2/2}\\,dx/\\sqrt{2\\pi}$ gives $e^{-t^2/2}$. $e^{-t^2}$ belongs to $N(0, 2)$, $e^{-|t|}$ to the standard Cauchy and $\\frac{1}{1+t^2}$ to the Laplace distribution."
         },
         {
           "id": "pt-q5",
@@ -197,7 +200,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$E[S_{n+1}^2 \\mid \\mathcal F_n] = S_n^2 + 1$, so subtracting $n$ removes the drift. $S_n^2$ and $|S_n|$ (by Jensen) are submartingales, and $S_n + n$ rises by 1 per step on average."
         },
         {
           "id": "pt-q9",

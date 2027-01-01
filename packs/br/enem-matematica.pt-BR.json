@@ -98,7 +98,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Com o aumento, o preço vai a $200 \\times 1{,}1 = 220$ reais; o desconto de 10% incide sobre esse novo valor: $220 \\times 0{,}9 = 198$ reais. Os dois percentuais não se anulam porque são calculados sobre bases diferentes."
         },
         {
           "id": "enem-q3",
@@ -161,7 +162,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Os R\\$ 30,00 fixos são pagos uma vez, qualquer que seja o uso, e cada minuto acrescenta R\\$ 0,50, ou seja, $0{,}5m$ reais. Assim, $V = 30 + 0{,}5m$. Em $V = 30m + 0{,}5$, os papéis do valor fixo e do preço por minuto estão trocados."
         },
         {
           "id": "enem-q5",
@@ -192,7 +194,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Com 8 valores em ordem, a mediana é a média do 4º e do 5º: $\\frac{7 + 8}{2} = 7{,}5$. O valor 7,125 é a média aritmética das notas, não a mediana."
         },
         {
           "id": "enem-q6",
@@ -223,7 +226,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "São 10 bolas ao todo, das quais 4 são azuis: $\\frac{4}{10} = 0{,}4 = 40\\%$. A alternativa 60% é a probabilidade de sair uma bola vermelha."
         },
         {
           "id": "enem-q7",
@@ -286,7 +290,8 @@
           "answer": [
             "e"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A inclinação é a razão entre a subida e o avanço horizontal: $\\frac{1}{12} \\approx 0{,}083$, que em porcentagem é cerca de 8,3%. A alternativa 12% usa o comprimento horizontal, 12 m, como se fosse a porcentagem."
         }
       ]
     }

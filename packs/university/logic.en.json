@@ -69,7 +69,8 @@
           "type": "numeric",
           "prompt": "How many rows does the truth table for a formula with 4 distinct sentence letters have?",
           "answer": 16,
-          "points": 1
+          "points": 1,
+          "explanation": "Each letter can be true or false independently, so there are $2^4 = 16$ rows."
         },
         {
           "id": "lg-q3",
@@ -96,7 +97,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$P \\vee \\neg P$ is true on both rows of its truth table. $(P \\to Q) \\to P$ is false when $P$ is false, since $P \\to Q$ is then true, and $P \\wedge \\neg P$ is a contradiction."
         },
         {
           "id": "lg-q4",
@@ -123,7 +125,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The sentence negates 'every student passed', which is $\\forall x\\,(Sx \\to Px)$. $\\forall x\\,(Sx \\to \\neg Px)$ says no student passed, which is stronger."
         },
         {
           "id": "lg-q5",
@@ -150,7 +153,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "'Nothing is $F$' means 'everything is not $F$': moving $\\neg$ across a quantifier swaps $\\exists$ and $\\forall$. $\\neg\\forall x\\,Fx$ matches $\\exists x\\,\\neg Fx$ instead."
         },
         {
           "id": "lg-q6",
@@ -177,7 +181,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Consistency needs only one row of the joint truth table on which every sentence is true. The sentences need not be tautologies."
         }
       ]
     }

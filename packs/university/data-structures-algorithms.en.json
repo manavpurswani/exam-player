@@ -62,7 +62,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "On already sorted input the first element is always the smallest, so each partition removes only one element and the work is $n + (n - 1) + \\dots + 1 = \\Theta(n^2)$. $\\Theta(n\\log n)$ is the average case."
         },
         {
           "id": "dsa-q2",
@@ -89,7 +90,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Master theorem: $a = 2$, $b = 2$, so $n^{\\log_2 2} = n$ matches $f(n) = n$, giving $\\Theta(n\\log n)$. The recursion tree has $\\log n$ levels that each cost $n$, as in merge sort."
         },
         {
           "id": "dsa-q3",
@@ -116,7 +118,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A binary heap has height $\\log n$, and both operations move one element up or down a single path. A sorted array needs $O(n)$ insertion, an unsorted list needs $O(n)$ extract-min, and a hash table keeps no order."
         },
         {
           "id": "dsa-q4",
@@ -143,7 +146,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Dijkstra finalises the closest unvisited vertex, assuming no later path to it can be shorter. A negative edge found afterwards can break that assumption; Bellman-Ford handles negative weights."
         }
       ]
     },

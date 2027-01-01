@@ -129,7 +129,8 @@
           "prompt": "Two heterozygous parents ($Aa \\times Aa$) have offspring. What fraction is expected to be $aa$? Give a decimal.",
           "answer": 0.25,
           "tolerance": 0.001,
-          "points": 1
+          "points": 1,
+          "explanation": "Each parent passes on $a$ with probability $\\frac12$, so $P(aa) = \\frac12 \\times \\frac12 = 0.25$. A Punnett square shows the same thing: 1 of its 4 boxes is $aa$."
         },
         {
           "id": "bio-q5",
@@ -154,7 +155,8 @@
           "type": "numeric",
           "prompt": "A cross produces four phenotype classes. How many degrees of freedom does the chi-square test have?",
           "answer": 3,
-          "points": 1
+          "points": 1,
+          "explanation": "Degrees of freedom are the number of classes minus one: $4 - 1 = 3$."
         },
         {
           "id": "bio-q8",
@@ -284,7 +286,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "When a signal binds a receptor, adenylyl cyclase makes cAMP, which carries the signal inside the cell, for example by activating protein kinase A. DNA polymerase copies DNA, glycogen stores glucose and tRNA brings amino acids to the ribosome."
         }
       ]
     },

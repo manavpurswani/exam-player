@@ -61,7 +61,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The well must hold a whole number of half-wavelengths, so $k = n\\pi/L$ and $E_n = \\frac{n^2\\pi^2\\hbar^2}{2mL^2}$. Levels going as $1/n^2$ belong to the hydrogen atom."
         },
         {
           "id": "qm-q2",
@@ -88,7 +89,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The levels are equally spaced by $\\hbar\\omega$, starting from the zero-point energy $\\frac12\\hbar\\omega$ at $n = 0$. Dropping the $\\frac12$ would allow zero energy, which the uncertainty principle forbids."
         },
         {
           "id": "qm-q3",
@@ -115,7 +117,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "With $\\hat p = -i\\hbar\\frac{d}{dx}$: $[\\hat x, \\hat p]f = -i\\hbar xf' + i\\hbar(f + xf') = i\\hbar f$. The sign flips to $-i\\hbar$ for $[\\hat p, \\hat x]$."
         },
         {
           "id": "qm-q4",
@@ -151,7 +154,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The probability is the squared magnitude of the coefficient: $\\left|\\sqrt{\\frac23}\\right|^2 = \\frac23$. $\\sqrt{\\frac23}$ itself is the amplitude, not the probability."
         },
         {
           "id": "qm-q6",
@@ -160,7 +164,8 @@
           "answer": 0.376,
           "tolerance": 0.002,
           "unit": "eV",
-          "points": 1
+          "points": 1,
+          "explanation": "$E_1 = \\frac{h^2}{8mL^2} = \\frac{(6.63\\times10^{-34})^2}{8 \\times 9.11\\times10^{-31} \\times (1.0\\times10^{-9})^2}$ J; dividing by $1.602\\times10^{-19}$ J/eV gives $0.376$ eV."
         }
       ]
     }

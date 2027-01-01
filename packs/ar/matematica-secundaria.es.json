@@ -42,7 +42,8 @@
           "type": "numeric",
           "prompt": "Resuelve la ecuación $3(x - 2) = 2x + 5$.",
           "answer": 11,
-          "points": 1
+          "points": 1,
+          "explanation": "Aplica la distributiva: $3x - 6 = 2x + 5$. Restando $2x$ y sumando 6 en ambos miembros queda $x = 11$."
         },
         {
           "id": "ar-q2",
@@ -69,7 +70,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$m = \\frac{11 - 2}{4 - 1} = \\frac{9}{3} = 3$. La opción $\\frac13$ sale de dividir al revés, la variación de $x$ entre la de $y$."
         },
         {
           "id": "ar-q3",
@@ -96,14 +98,16 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$x_v = -\\frac{b}{2a} = \\frac{6}{2} = 3$, y sustituyendo, $y_v = 3^2 - 6 \\cdot 3 + 5 = -4$. El punto $(-3, 32)$ aparece si olvidas el signo menos de $-\\frac{b}{2a}$."
         },
         {
           "id": "ar-q4",
           "type": "numeric",
           "prompt": "Resuelve $2^{x+1} = 32$.",
           "answer": 4,
-          "points": 1
+          "points": 1,
+          "explanation": "Escribe $32 = 2^5$. Con la misma base, los exponentes son iguales: $x + 1 = 5$, así que $x = 4$."
         },
         {
           "id": "ar-q5",
@@ -111,14 +115,16 @@
           "prompt": "En un triángulo rectángulo, la hipotenusa mide 10 cm y un ángulo agudo mide 30°. ¿Cuánto mide el cateto opuesto a ese ángulo?",
           "answer": 5,
           "unit": "cm",
-          "points": 1
+          "points": 1,
+          "explanation": "$\\operatorname{sen} 30° = \\frac{\\text{opuesto}}{\\text{hipotenusa}}$, así que el cateto opuesto mide $10 \\cdot \\frac12 = 5$ cm."
         },
         {
           "id": "ar-q6",
           "type": "numeric",
           "prompt": "Un celular cuesta \\$240 000 y tiene un 15 % de descuento. ¿Cuánto se paga, en pesos?",
           "answer": 204000.0,
-          "points": 1
+          "points": 1,
+          "explanation": "Con un 15 % de descuento pagas el 85 % del precio: $240\\,000 \\cdot 0{,}85 = 204\\,000$ pesos."
         },
         {
           "id": "ar-q7",
@@ -126,7 +132,8 @@
           "prompt": "Las notas de un grupo son 6, 7, 7, 8, 9, 10, 10, 10. ¿Cuál es el promedio? Da dos decimales.",
           "answer": 8.38,
           "tolerance": 0.005,
-          "points": 1
+          "points": 1,
+          "explanation": "Las notas suman 67 y son 8: $\\frac{67}{8} = 8{,}375 \\approx 8{,}38$."
         },
         {
           "id": "ar-q8",
@@ -153,7 +160,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "La moda es el valor que más se repite: el 10 aparece tres veces. $8{,}375$ es el promedio y $8{,}5$ la mediana."
         },
         {
           "id": "ar-q9",
@@ -161,7 +169,8 @@
           "prompt": "Se tiran dos dados comunes. ¿Cuál es la probabilidad de que la suma sea 7? Da tres decimales.",
           "answer": 0.167,
           "tolerance": 0.001,
-          "points": 1
+          "points": 1,
+          "explanation": "Hay 6 casos favorables, $(1, 6), (2, 5), \\ldots, (6, 1)$, entre 36 igualmente probables: $\\frac{6}{36} \\approx 0{,}167$."
         },
         {
           "id": "ar-q10",

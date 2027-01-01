@@ -52,7 +52,8 @@
           "accept": [
             "\\frac{2x}{1+x^4}"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Chain rule: $\\frac{d}{dx}\\arctan u = \\frac{u'}{1 + u^2}$ with $u = x^2$ and $u' = 2x$, giving $\\frac{2x}{1 + x^4}$."
         },
         {
           "id": "c1-q3",
@@ -62,7 +63,8 @@
             "x^x(\\ln x+1)",
             "x^{x}(\\ln(x)+1)"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Take logs: $\\ln y = x\\ln x$, so $\\frac{y'}{y} = \\ln x + 1$ and $y' = x^x(\\ln x + 1)$. The power rule does not apply because the exponent varies."
         },
         {
           "id": "c1-q4",
@@ -72,7 +74,8 @@
             "(x^2-2x+2)e^x",
             "e^x(x^2-2x+2)"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Integrate by parts twice: $\\int x^2e^x\\,dx = x^2e^x - 2\\int xe^x\\,dx$ and $\\int xe^x\\,dx = (x - 1)e^x$, so the result is $(x^2 - 2x + 2)e^x$."
         },
         {
           "id": "c1-q5",
@@ -82,7 +85,8 @@
             "\\frac{\\pi}{4}"
           ],
           "variables": [],
-          "points": 1
+          "points": 1,
+          "explanation": "Use $\\sin^2 x = \\frac{1 - \\cos 2x}{2}$: the integral is $\\left[\\frac{x}{2} - \\frac{\\sin 2x}{4}\\right]_0^{\\pi/2} = \\frac{\\pi}{4}$."
         },
         {
           "id": "c1-q6",
@@ -119,7 +123,8 @@
           "accept": [
             "1+\\frac{x}{2}-\\frac{x^2}{8}"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "For $f(x) = (1 + x)^{1/2}$: $f(0) = 1$, $f'(0) = \\frac12$ and $f''(0) = -\\frac14$, so the $x^2$ coefficient is $\\frac{f''(0)}{2!} = -\\frac18$."
         },
         {
           "id": "c1-q8",

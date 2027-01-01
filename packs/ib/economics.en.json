@@ -71,7 +71,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A positive YED means demand rises as income rises, so the good is normal; a value below 1 means demand rises less than proportionally, which marks a necessity. A luxury has YED above 1, and an inferior good has a negative YED."
         },
         {
           "id": "ibecon-q3",
@@ -98,7 +99,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Producers ignore the external cost, so the market supply curve (marginal private cost) lies below marginal social cost. The market settles where MPC meets demand, at a higher output and lower price than the social optimum where MSC meets demand."
         },
         {
           "id": "ibecon-q4",
@@ -125,7 +127,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Fiscal policy uses government spending and taxation; cutting income tax raises disposable income, consumption and aggregate demand. Raising interest rates and selling bonds are contractionary monetary policy, and reducing government spending is contractionary fiscal policy."
         },
         {
           "id": "ibecon-q5",
@@ -133,14 +136,16 @@
           "prompt": "Nominal GDP is \\$1210 billion and the GDP deflator is 110 (base year = 100). Find real GDP in billions.",
           "answer": 1100,
           "tolerance": 0.5,
-          "points": 1
+          "points": 1,
+          "explanation": "Real GDP $= \\frac{\\text{nominal GDP}}{\\text{deflator}} \\times 100 = \\frac{1210}{110} \\times 100 = 1100$ billion. Prices are 10% above the base year, so real GDP is below nominal GDP."
         },
         {
           "id": "ibecon-q6",
           "type": "numeric",
           "prompt": "A price index rises from 100 to 106 in a year. What is the inflation rate, in percent?",
           "answer": 6.0,
-          "points": 1
+          "points": 1,
+          "explanation": "Inflation is the percentage change in the index: $\\frac{106 - 100}{100} \\times 100\\% = 6\\%$."
         },
         {
           "id": "ibecon-q7",
@@ -183,7 +188,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Comparative advantage is about opportunity cost: the country gives up less of other goods to produce this one. Being able to produce more of it outright is absolute advantage, which is not needed for gains from trade."
         }
       ]
     },

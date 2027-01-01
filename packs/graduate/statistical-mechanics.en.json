@@ -78,7 +78,8 @@
           "type": "numeric",
           "prompt": "Four distinguishable spin-½ particles have exactly two spins up. How many microstates is that?",
           "answer": 6,
-          "points": 1
+          "points": 1,
+          "explanation": "A microstate is a choice of which 2 of the 4 labelled particles point up: $\\binom42 = 6$."
         },
         {
           "id": "sm-q4",
@@ -105,7 +106,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\langle n\\rangle = \\frac{1}{e^{(\\varepsilon - \\mu)/k_BT} + 1}$, and at $\\varepsilon = \\mu$ the exponential is 1 whatever the temperature, giving $\\tfrac12$."
         },
         {
           "id": "sm-q5",
@@ -132,7 +134,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Condensation happens when the excited states can hold only a bounded number of particles at $\\mu = 0$, that is when $\\int g(\\varepsilon)\\,d\\varepsilon/(e^{\\beta\\varepsilon} - 1)$ converges. In 3D $g \\propto \\sqrt\\varepsilon$ and it converges; in 2D $g$ is constant and the integral diverges logarithmically, so no condensate forms at $T > 0$."
         },
         {
           "id": "sm-q6",
@@ -159,7 +162,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Each spin feels an effective field $zJm$ from its $z$ neighbours, so $m = \\tanh(\\beta zJm)$. A nonzero solution appears once the slope at the origin, $\\beta zJ$, exceeds 1, so $k_BT_c = zJ$."
         },
         {
           "id": "sm-q7",
@@ -186,7 +190,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Equipartition gives $\\tfrac12 k_BT$ per quadratic term, and $H = \\frac{p^2}{2m} + \\tfrac12 m\\omega^2x^2$ has two. $\\tfrac12 k_BT$ counts only the kinetic term, and $\\hbar\\omega/2$ is the quantum zero-point energy."
         },
         {
           "id": "sm-q8",

@@ -62,42 +62,48 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$p \\to q$ is false only when $p$ is true and $q$ is false, so its negation is $p \\wedge \\neg q$. $\\neg p \\to \\neg q$ is the inverse, another conditional, not a negation."
         },
         {
           "id": "dm-q2",
           "type": "numeric",
           "prompt": "Find $7^{100} \\bmod 5$.",
           "answer": 1,
-          "points": 1
+          "points": 1,
+          "explanation": "$7 \\equiv 2 \\pmod 5$ and $2^4 = 16 \\equiv 1$, so $7^{100} \\equiv (2^4)^{25} \\equiv 1$."
         },
         {
           "id": "dm-q3",
           "type": "numeric",
           "prompt": "Find $\\gcd(462, 1071)$.",
           "answer": 21,
-          "points": 1
+          "points": 1,
+          "explanation": "Euclid's algorithm: $1071 = 2 \\cdot 462 + 147$, $462 = 3 \\cdot 147 + 21$, $147 = 7 \\cdot 21$, so the gcd is 21."
         },
         {
           "id": "dm-q4",
           "type": "numeric",
           "prompt": "Find the inverse of 3 modulo 11 (a number between 0 and 10).",
           "answer": 4,
-          "points": 1
+          "points": 1,
+          "explanation": "$3 \\times 4 = 12 \\equiv 1 \\pmod{11}$."
         },
         {
           "id": "dm-q5",
           "type": "numeric",
           "prompt": "How many bit strings of length 8 contain exactly three 1s?",
           "answer": 56,
-          "points": 1
+          "points": 1,
+          "explanation": "Choose which 3 of the 8 positions hold the 1s: $\\binom{8}{3} = 56$."
         },
         {
           "id": "dm-q6",
           "type": "numeric",
           "prompt": "How many edges does the complete graph $K_7$ have?",
           "answer": 21,
-          "points": 1
+          "points": 1,
+          "explanation": "Each pair of the 7 vertices is joined by one edge: $\\binom{7}{2} = 21$."
         },
         {
           "id": "dm-q7",
@@ -124,7 +130,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Each visit to a vertex uses one edge in and one edge out, so a closed trail needs every degree even, and Euler's theorem gives the converse for connected graphs. Exactly two odd vertices gives an Euler path that is not closed."
         },
         {
           "id": "dm-q8",

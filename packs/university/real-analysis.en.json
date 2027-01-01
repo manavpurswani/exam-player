@@ -62,7 +62,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The terms $0, \\frac12, \\frac23, \\dots$ are all below 1, and for any $\\varepsilon > 0$ some $1 - \\frac1n$ exceeds $1 - \\varepsilon$. So 1 is the least upper bound even though no term equals it; 0 is the infimum."
         },
         {
           "id": "ra-q2",
@@ -145,7 +146,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$x^2$ extends continuously to the closed interval $[0, 1]$, so it is uniformly continuous there and on $(0, 1)$. $\\frac1x$ and $\\ln x$ are unbounded near 0, and $\\sin\\frac1x$ oscillates ever faster, so none of them is."
         },
         {
           "id": "ra-q5",
@@ -172,7 +174,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Bolzano-Weierstrass is about subsequences of bounded sequences. 'Every Cauchy sequence is bounded' is a true but different lemma, the statement about $[a, b]$ is the boundedness theorem, and a monotone sequence converges only if it is bounded."
         },
         {
           "id": "ra-q6",

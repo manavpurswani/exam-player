@@ -40,7 +40,7 @@
     },
     {
       "id": "cars",
-      "body": "Museums are often praised for preserving objects, but preservation is only half of what they do. The other half is selection. Every collection reflects choices about what was worth keeping, and those choices tell us as much about the collectors as about the past. A gallery of medieval armour, for instance, may say little about how most medieval people lived, since most of them never owned armour; it says a great deal about which objects later collectors found glamorous. To read a museum well, then, a visitor must look not only at what is displayed but at what is missing.",
+      "body": "Museums are often praised for preserving objects, but preservation is only half of what they do. The other half is selection. Every collection reflects choices about what was worth keeping, and those choices tell us as much about the collectors as about the past. A gallery of medieval armor, for instance, may say little about how most medieval people lived, since most of them never owned armor; it says a great deal about which objects later collectors found glamorous. To read a museum well, then, a visitor must look not only at what is displayed but at what is missing.",
       "title": "Passage 2"
     }
   ],
@@ -77,7 +77,8 @@
             "d"
           ],
           "points": 1,
-          "stimulus": "cp"
+          "stimulus": "cp",
+          "explanation": "With equal amounts of HA and A$^-$, Henderson-Hasselbalch gives pH $= pK_a + \\log 1 = pK_a = 4.8$. A buffer of a weak acid is acidic, so 7.0 and 9.2 are out, and 2.4 comes from wrongly halving $pK_a$."
         },
         {
           "id": "mcat-q2",
@@ -161,7 +162,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A catalyst lowers the activation energy of the forward and reverse reactions equally, so it speeds both without moving the equilibrium. Raising the temperature also speeds the reaction but changes $K$ for any reaction with nonzero $\\Delta H^\\circ$."
         }
       ]
     },
@@ -186,46 +188,48 @@
             },
             {
               "id": "c",
-              "text": "armour was common in medieval life"
+              "text": "armor was common in medieval life"
             },
             {
               "id": "d",
-              "text": "museums should stop collecting armour"
+              "text": "museums should stop collecting armor"
             }
           ],
           "answer": [
             "b"
           ],
           "points": 1,
-          "stimulus": "cars"
+          "stimulus": "cars",
+          "explanation": "The author says selection is 'the other half' of what museums do and that collections reveal 'as much about the collectors as about the past.' The medieval gallery is an example supporting that point, and the passage argues the opposite of 'armor was common.'"
         },
         {
           "id": "mcat-q6",
           "type": "choice",
-          "prompt": "The example of medieval armour is used to show that",
+          "prompt": "The example of medieval armor is used to show that",
           "options": [
             {
               "id": "a",
-              "text": "armour is hard to preserve"
+              "text": "armor is hard to preserve"
             },
             {
               "id": "b",
-              "text": "most visitors dislike armour"
+              "text": "most visitors dislike armor"
             },
             {
               "id": "c",
-              "text": "collectors always choose fairly"
+              "text": "displayed objects can give a skewed picture of ordinary life"
             },
             {
               "id": "d",
-              "text": "displayed objects can give a skewed picture of ordinary life"
+              "text": "collectors always choose fairly"
             }
           ],
           "answer": [
-            "d"
+            "c"
           ],
           "points": 1,
-          "stimulus": "cars"
+          "stimulus": "cars",
+          "explanation": "Most medieval people never owned what that gallery displays, so it reflects what later collectors found glamorous rather than how people lived. The passage says nothing about preservation difficulty or visitors' tastes."
         },
         {
           "id": "mcat-q7",
@@ -242,7 +246,7 @@
             },
             {
               "id": "c",
-              "text": "A gallery adds more armour"
+              "text": "A gallery adds more armor"
             },
             {
               "id": "d",
@@ -253,7 +257,8 @@
             "d"
           ],
           "points": 1,
-          "stimulus": "cars"
+          "stimulus": "cars",
+          "explanation": "The author claims that selection skews collections toward collectors' tastes. A collection that closely matches what ordinary people actually owned would show that selection need not distort the picture. Adding more of a glamorous type of object would, if anything, support the author."
         }
       ]
     },
@@ -288,7 +293,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Lysine's side-chain amino group has a $pK_a$ near 10.5, so it is protonated ($-\\text{NH}_3^+$) at pH 7.4. Aspartate's carboxylate is negative, serine is polar but uncharged, and leucine is nonpolar."
         },
         {
           "id": "mcat-q9",
@@ -315,7 +321,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The inhibitor competes with substrate for the active site, so more substrate is needed for half-maximal rate (higher apparent $K_m$), but enough substrate outcompetes it, so $V_{max}$ is unchanged. Lower $V_{max}$ with unchanged $K_m$ describes noncompetitive inhibition."
         },
         {
           "id": "mcat-q10",
@@ -342,7 +349,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The cycle's enzymes sit in the matrix; the one exception, succinate dehydrogenase, is bound to the inner membrane, where the electron transport chain runs. Glycolysis, not the citric acid cycle, takes place in the cytosol."
         },
         {
           "id": "mcat-q11",
@@ -405,7 +413,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Praise is added (positive) and the studying increases (reinforcement). Negative reinforcement would increase the behavior by removing something unpleasant, and punishment would decrease it."
         },
         {
           "id": "mcat-q13",
@@ -432,7 +441,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Crediting your own success to an internal trait like skill while writing off others' success as luck protects self-esteem, which is the self-serving bias. Cognitive dissonance is the discomfort of holding conflicting beliefs, a different idea."
         },
         {
           "id": "mcat-q14",
@@ -459,7 +469,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The hippocampus consolidates new declarative (episodic and semantic) memories, which is why damage to it, as in patient H.M., prevents forming new ones. The cerebellum supports motor and procedural learning instead."
         }
       ]
     }

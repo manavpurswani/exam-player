@@ -63,7 +63,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "`y` becomes $3 + 2 = 5$, then `x` is replaced by $5 \\times 2 = 10$. The answer 6 would use the old value of `x` instead of `y`."
         },
         {
           "id": "csp-q2",
@@ -90,7 +91,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The loop body runs four times and adds 3 each time: $0 + 3 + 3 + 3 + 3 = 12$."
         },
         {
           "id": "csp-q3",
@@ -173,7 +175,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Each extra bit doubles the number of patterns, so 6 bits give $2^6 = 64$ values. 32 is $2^5$ and 36 is $6^2$."
         },
         {
           "id": "csp-q6",
@@ -200,7 +203,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "From the right, the place values are 1, 2, 4, 8, 16 and 32. Adding those under a 1 gives $32 + 8 + 4 + 1 = 45$."
         },
         {
           "id": "csp-q7",
@@ -229,7 +233,8 @@
             "d"
           ],
           "multiple": true,
-          "points": 1
+          "points": 1,
+          "explanation": "Run-length encoding and ZIP both let the original data be rebuilt exactly. Lowering a resolution or a bit rate throws information away for good, which is lossy compression."
         },
         {
           "id": "csp-q8",
@@ -284,7 +289,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Routers forward each packet independently, so packets of one message can take different paths and arrive out of order; the receiving computer puts them back together using their sequence information."
         },
         {
           "id": "csp-q10",
@@ -311,7 +317,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Fault tolerance comes from redundancy: when a device or link fails, data can take another path. No real network is free of failures, and a single path between devices is the opposite of fault tolerance."
         },
         {
           "id": "csp-q11",
@@ -338,7 +345,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The halting problem is undecidable: it has been proved that no algorithm can give the right answer for every program and input. The other three tasks have simple algorithms that always finish."
         },
         {
           "id": "csp-q12",
@@ -365,7 +373,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "When some groups are underrepresented in the training data, the model learns patterns that fit the majority and does worse on everyone else. The bias comes from the data, not from the hardware or an attack."
         }
       ]
     }

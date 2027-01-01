@@ -43,7 +43,8 @@
           "type": "numeric",
           "prompt": "Find the determinant of $\\begin{pmatrix}2 & 1\\\\5 & 3\\end{pmatrix}$.",
           "answer": 1,
-          "points": 1
+          "points": 1,
+          "explanation": "$\\det\\begin{pmatrix}a & b\\\\c & d\\end{pmatrix} = ad - bc = 2 \\times 3 - 1 \\times 5 = 1$."
         },
         {
           "id": "alfm-q2",
@@ -70,7 +71,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The inverse of $\\begin{pmatrix}a & b\\\\c & d\\end{pmatrix}$ is $\\frac{1}{ad - bc}\\begin{pmatrix}d & -b\\\\-c & a\\end{pmatrix}$. Here $ad - bc = 1$, so swap the 2 and 3 on the leading diagonal and change the signs of the 1 and 5."
         },
         {
           "id": "alfm-q3",
@@ -97,7 +99,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$(1 + i)^2 = 1 + 2i + i^2 = 2i$, so $(1 + i)^8 = (2i)^4 = 16i^4 = 16$. In modulus-argument form, $(\\sqrt2)^8 = 16$ and the argument $8 \\times \\frac{\\pi}{4} = 2\\pi$ points along the positive real axis."
         },
         {
           "id": "alfm-q4",
@@ -124,7 +127,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Write $8 = 8e^{2k\\pi i}$, so $z = 2e^{2k\\pi i/3}$ for $k = 0, 1, -1$: three roots of modulus 2, spaced $\\frac{2\\pi}{3}$ apart. Arguments of $\\pm\\frac{\\pi}{3}$ give cube roots of $-8$, not $8$."
         },
         {
           "id": "alfm-q5",
@@ -136,7 +140,8 @@
           "variables": [
             "n"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Split the sum: $\\sum r^2 + 2\\sum r = \\frac{n(n+1)(2n+1)}{6} + n(n+1)$. Take out the common factor $\\frac{n(n+1)}{6}$: $\\frac{n(n+1)}{6}(2n + 1 + 6) = \\frac{n(n+1)(2n+7)}{6}$."
         },
         {
           "id": "alfm-q6",
@@ -146,7 +151,8 @@
             "2\\cosh(2x)",
             "2\\cosh 2x"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\frac{d}{dx}\\sinh u = \\cosh u \\cdot \\frac{du}{dx}$, so by the chain rule with $u = 2x$ the derivative is $2\\cosh 2x$."
         },
         {
           "id": "alfm-q7",
@@ -156,7 +162,8 @@
             "6\\pi"
           ],
           "variables": [],
-          "points": 1
+          "points": 1,
+          "explanation": "Area $= \\frac12\\int_0^{2\\pi} r^2\\,d\\theta = 2\\int_0^{2\\pi} (1 + 2\\cos\\theta + \\cos^2\\theta)\\,d\\theta$. Over a full turn, $\\int \\cos\\theta\\,d\\theta = 0$ and $\\int \\cos^2\\theta\\,d\\theta = \\pi$, so the area is $2(2\\pi + 0 + \\pi) = 6\\pi$."
         },
         {
           "id": "alfm-q8",
@@ -183,7 +190,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The auxiliary equation $m^2 + 4 = 0$ has roots $m = \\pm 2i$, so $y = A\\cos 2x + B\\sin 2x$. Real roots $\\pm 2$, giving $Ae^{2x} + Be^{-2x}$, would come from $y'' - 4y = 0$."
         },
         {
           "id": "alfm-q9",
@@ -193,7 +201,8 @@
             "\\frac{\\pi}{6}"
           ],
           "variables": [],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\int \\frac{1}{\\sqrt{a^2 - x^2}}\\,dx = \\arcsin\\frac{x}{a}$, here with $a = 2$. So the value is $\\arcsin\\frac12 - \\arcsin 0 = \\frac{\\pi}{6}$."
         }
       ]
     }

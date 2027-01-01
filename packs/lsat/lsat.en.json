@@ -54,7 +54,7 @@
             },
             {
               "id": "b",
-              "text": "generalises from a single case"
+              "text": "generalizes from a single case"
             },
             {
               "id": "c",
@@ -209,7 +209,8 @@
             "d"
           ],
           "points": 1,
-          "stimulus": "ls-rc"
+          "stimulus": "ls-rc",
+          "explanation": "The passage sets the familiar view of the jury against its early form as a body of neighbors who already knew the facts, then traces how it became a panel of impartial strangers. The other choices restate the view the author qualifies, make claims about bias or modern courts that the passage never makes, or reverse the cause (growing communities changed the jury, not the other way around)."
         },
         {
           "id": "lsat-q6",
@@ -241,7 +242,8 @@
             "d"
           ],
           "points": 1,
-          "stimulus": "ls-rc"
+          "stimulus": "ls-rc",
+          "explanation": "The author opens with 'Yet,' so does not fully agree, but never calls the description false either: the point is that it overlooks the jury's origins as a body of witnesses. That is a qualification, not outright rejection."
         },
         {
           "id": "lsat-q7",
@@ -273,7 +275,8 @@
             "e"
           ],
           "points": 1,
-          "stimulus": "ls-rc"
+          "stimulus": "ls-rc",
+          "explanation": "The passage says the change came 'as communities grew and fewer jurors had personal knowledge of disputes.' None of the other developments is mentioned."
         }
       ]
     }

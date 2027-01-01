@@ -32,7 +32,7 @@
   "stimuli": [
     {
       "id": "gm-rc",
-      "body": "Economists long treated a firm's decision to automate as a simple trade between the cost of machines and the cost of labour. Recent field studies suggest the decision is often driven by something else: reliability. Managers interviewed in several industries said they automated tasks not because machines were cheaper but because human output varied from shift to shift, and that variation disrupted the steps that came after. On this view, rising wages may matter less to automation than the growing complexity of production chains, where one unreliable step can stall many others.",
+      "body": "Economists long treated a firm's decision to automate as a simple trade between the cost of machines and the cost of labor. Recent field studies suggest the decision is often driven by something else: reliability. Managers interviewed in several industries said they automated tasks not because machines were cheaper but because human output varied from shift to shift, and that variation disrupted the steps that came after. On this view, rising wages may matter less to automation than the growing complexity of production chains, where one unreliable step can stall many others.",
       "title": "Passage"
     },
     {
@@ -187,31 +187,31 @@
         {
           "id": "gmat-q5",
           "type": "choice",
-          "prompt": "A city replaced its overnight bus routes with an on-demand shuttle. In the first year, late-night ridership rose 30%. The transport director concluded that the shuttle serves late-night travellers better than the buses did.\n\nWhich of the following, if true, most weakens the director's conclusion?",
+          "prompt": "A city replaced its overnight bus routes with an on-demand shuttle. In the first year, late-night ridership rose 30%. The transport director concluded that the shuttle serves late-night travelers better than the buses did.\n\nWhich of the following, if true, most weakens the director's conclusion?",
           "options": [
             {
               "id": "a",
-              "text": "The shuttle uses electric vehicles."
-            },
-            {
-              "id": "b",
               "text": "Shuttle drivers earn slightly more than bus drivers."
             },
             {
+              "id": "b",
+              "text": "The shuttle uses electric vehicles."
+            },
+            {
               "id": "c",
-              "text": "Some riders prefer fixed routes because they are predictable."
+              "text": "In the same year, the city's main late-night employer added a new shift, and overnight ridership on every transit mode rose about 30%."
             },
             {
               "id": "d",
-              "text": "The shuttle costs more per rider than the buses did."
+              "text": "Some riders prefer fixed routes because they are predictable."
             },
             {
               "id": "e",
-              "text": "In the same year, the city's main late-night employer added a new shift, and overnight ridership on every transit mode rose about 30%."
+              "text": "The shuttle costs more per rider than the buses did."
             }
           ],
           "answer": [
-            "e"
+            "c"
           ],
           "points": 1,
           "explanation": "If ridership rose equally everywhere, the shuttle itself may not explain the rise."
@@ -278,7 +278,8 @@
             "a"
           ],
           "points": 1,
-          "stimulus": "gm-rc"
+          "stimulus": "gm-rc",
+          "explanation": "The managers said they automated 'not because machines were cheaper but because human output varied from shift to shift,' and that variation disrupted later steps. Cutting wage costs is the motive the studies say was not the main one."
         },
         {
           "id": "gmat-q8",
@@ -310,7 +311,8 @@
             "e"
           ],
           "points": 1,
-          "stimulus": "gm-rc"
+          "stimulus": "gm-rc",
+          "explanation": "The author presents reliability as 'something else' driving automation beyond the trade between machine and labor costs, so the cost model misses a factor. 'Wages have no effect' goes too far: the passage says only that rising wages 'may matter less.'"
         }
       ]
     },

@@ -89,7 +89,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\frac{2\\pi}{3}$ lies in the second quadrant, where cosine is negative, with reference angle $\\frac{\\pi}{3}$. So $\\cos\\frac{2\\pi}{3} = -\\cos\\frac{\\pi}{3} = -\\frac12$; $-\\frac{\\sqrt3}{2}$ is $\\cos\\frac{5\\pi}{6}$."
         },
         {
           "id": "aasl-q5",
@@ -98,7 +99,8 @@
           "accept": [
             "2x^3-2x^2+x"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Integrate term by term, adding 1 to each power and dividing by the new power: $\\frac{6x^3}{3} - \\frac{4x^2}{2} + x = 2x^3 - 2x^2 + x$."
         },
         {
           "id": "aasl-q6",
@@ -108,7 +110,8 @@
             "2x\\sin x+x^2\\cos x",
             "2x\\sin(x)+x^2\\cos(x)"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Product rule with $u = x^2$ and $v = \\sin x$: $\\frac{dy}{dx} = u'v + uv' = 2x\\sin x + x^2\\cos x$."
         },
         {
           "id": "aasl-q7",
@@ -144,7 +147,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Factorise: $2x^2 - 5x - 3 = (2x + 1)(x - 3)$, so $x = -\\frac12$ or $x = 3$. Check: $2(3)^2 - 5(3) - 3 = 18 - 15 - 3 = 0$."
         },
         {
           "id": "aasl-q9",
@@ -249,10 +253,10 @@
           "id": "aasl-q13",
           "type": "numeric",
           "prompt": "Find the area of the region enclosed by $y = e^x$, $y = x^2$, $x = 0$ and $x = 1$. Give three significant figures.",
-          "answer": 1.385,
-          "tolerance": 0.002,
+          "answer": 1.38,
+          "tolerance": 0.005,
           "points": 1,
-          "explanation": "$\\int_0^1 (e^x - x^2)\\,dx = e - 1 - \\tfrac13 \\approx 1.385$."
+          "explanation": "$\\int_0^1 (e^x - x^2)\\,dx = e - 1 - \\tfrac13 \\approx 1.3849$, which is 1.38 to three significant figures."
         },
         {
           "id": "aasl-q14",

@@ -182,7 +182,8 @@ def statistics():
     s = p.section("mcq", "Multiple choice and numeric", 35, "graphing",
                   reference="**Standard normal:** $P(Z<1.645)=0.95$, $P(Z<1.96)=0.975$, $P(Z<2.576)=0.995$\n\n**Proportion interval:** $\\hat p \\pm z^*\\sqrt{\\hat p(1-\\hat p)/n}$\n\n**Mean of a binomial:** $np$, **SD:** $\\sqrt{np(1-p)}$")
     data = [4, 7, 7, 8, 10, 12, 15]
-    s.num(f"Find the median of {', '.join(map(str, data))}.", stats.median(data))
+    s.num(f"Find the median of {', '.join(map(str, data))}.", stats.median(data),
+          explanation=f"The {len(data)} values are already in order, so the median is the middle (4th) value: {stats.median(data)}.")
     s.mc("A distribution has mean 52 and median 45. Which shape is most likely?", "Skewed right", ["Skewed left", "Symmetric", "Uniform"],
          "A long right tail pulls the mean above the median.")
     s.mc("A researcher randomly assigns 60 volunteers to a new or standard sleep routine and compares test scores. What kind of study is this?", "A randomized experiment",

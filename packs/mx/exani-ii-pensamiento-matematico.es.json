@@ -59,7 +59,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "9 tazas de harina son el triple de 3, así que el azúcar también se triplica: $3 \\cdot 2 = 6$ tazas. 13,5 sale de invertir la razón ($9 \\cdot \\frac32$)."
         },
         {
           "id": "ex2-q2",
@@ -82,7 +83,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Al dividir potencias de la misma base se restan los exponentes: $a^{5-2} = a^3$ y $b^{-2-3} = b^{-5} = \\frac{1}{b^5}$. La opción $a^3 b$ sale de restar al revés los exponentes de $b$: $b^{3-2}$."
         },
         {
           "id": "ex2-q3",
@@ -105,7 +107,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Tras subir, el precio es $8000 \\cdot 1{,}15 = 9200$, y el 15% de baja se calcula sobre 9200: $9200 \\cdot 0{,}85 = 7820$. No vuelve a \\$8000 porque los dos porcentajes se aplican a cantidades distintas."
         },
         {
           "id": "ex2-q4",
@@ -128,7 +131,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Suma 7 en ambos lados: $2x > 10$. Divide entre 2; como es positivo, el sentido de la desigualdad no cambia: $x > 5$."
         },
         {
           "id": "ex2-q5",
@@ -151,7 +155,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Por Pitágoras, el cateto adyacente mide $\\sqrt{13^2 - 5^2} = \\sqrt{144} = 12$, y $\\cos\\theta = \\frac{\\text{adyacente}}{\\text{hipotenusa}} = \\frac{12}{13}$. $\\frac{5}{13}$ es $\\operatorname{sen}\\theta$ y $\\frac{5}{12}$ es $\\tan\\theta$."
         },
         {
           "id": "ex2-q6",
@@ -174,7 +179,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\frac{4 + 7 + 7 + 10 + 12}{5} = \\frac{40}{5} = 8$. El 7 es la moda (y la mediana), no la media."
         },
         {
           "id": "ex2-q7",
@@ -197,7 +203,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "La media es 5. Las desviaciones al cuadrado suman $9 + 1 + 1 + 1 + 0 + 0 + 4 + 16 = 32$, así que la varianza es $\\frac{32}{8} = 4$ y la desviación estándar es $\\sqrt4 = 2$. 4 es la varianza, no la desviación."
         },
         {
           "id": "ex2-q8",
@@ -220,7 +227,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Cada lanzamiento tiene 2 resultados posibles (águila o sol), así que hay $2 \\cdot 2 \\cdot 2 = 2^3 = 8$ secuencias. 6 sale de multiplicar $2 \\cdot 3$ en lugar de elevar."
         },
         {
           "id": "ex2-q9",
@@ -243,7 +251,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Primero $-2Q = 2x^2 - 10x + 8$: el $-2$ multiplica los tres términos de $Q$ y cambia sus signos. Luego $P - 2Q = (2x^2 - 3x + 1) + (2x^2 - 10x + 8) = 4x^2 - 13x + 9$."
         },
         {
           "id": "ex2-q10",
@@ -266,7 +275,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Sumando la primera y la tercera ecuación se elimina $z$: $2x + 3y = 8$; sumando la segunda y la tercera: $3x + y = 5$. De ahí $x = 1$, $y = 2$ y $z = 6 - 1 - 2 = 3$."
         },
         {
           "id": "ex2-q11",
@@ -289,7 +299,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "El eje de simetría pasa por el vértice: $x = -\\frac{b}{2a} = -\\frac{8}{2 \\cdot 2} = -2$. $x = 2$ olvida el signo menos y $x = -4$ olvida el 2 del denominador."
         },
         {
           "id": "ex2-q12",
@@ -312,7 +323,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Cada vez que $x$ aumenta 1, $y$ aumenta 3, y en $x = 0$ vale 7, así que $y = 3x + 7$. Para $x = 10$: $3 \\cdot 10 + 7 = 37$."
         },
         {
           "id": "ex2-q13",
@@ -335,7 +347,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Con 20 datos no hay un único dato central: la mediana es el promedio de los lugares 10 y 11, $\\frac{10 + 11}{2} = 10{,}5$."
         }
       ]
     }

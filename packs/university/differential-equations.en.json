@@ -43,7 +43,8 @@
           "accept": [
             "\\frac{e^x}{3}+\\frac{2}{3}e^{-2x}"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Try $y_p = Ae^x$: $A + 2A = 1$, so $A = \\frac13$. Add the homogeneous solution $Ce^{-2x}$ and use $y(0) = 1$ to get $C = \\frac23$."
         },
         {
           "id": "ode-q2",
@@ -52,7 +53,8 @@
           "accept": [
             "e^{2x}-e^x"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The characteristic equation $r^2 - 3r + 2 = 0$ has roots 1 and 2, so $y = Ae^x + Be^{2x}$. Then $A + B = 0$ and $A + 2B = 1$ give $B = 1$, $A = -1$."
         },
         {
           "id": "ode-q3",
@@ -92,7 +94,8 @@
           "variables": [
             "s"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\mathcal L\\{t\\} = \\frac{1}{s^2}$, and multiplying by $e^{2t}$ shifts $s$ to $s - 2$, giving $\\frac{1}{(s - 2)^2}$."
         },
         {
           "id": "ode-q5",
@@ -119,7 +122,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The eigenvalues $-1$ and $-3$ are real, distinct and both negative, so every solution decays into the origin. A saddle needs eigenvalues of opposite sign, and a centre needs purely imaginary ones."
         },
         {
           "id": "ode-q6",
@@ -154,7 +158,8 @@
           "type": "numeric",
           "prompt": "A population follows the logistic equation $P' = 0.5P\\left(1 - \\frac{P}{100}\\right)$. What value does $P$ approach for any positive starting value?",
           "answer": 100,
-          "points": 1
+          "points": 1,
+          "explanation": "The equilibria are $P = 0$ and $P = 100$. $P' > 0$ for $0 < P < 100$ and $P' < 0$ for $P > 100$, so every positive solution tends to the carrying capacity 100."
         }
       ]
     }

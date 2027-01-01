@@ -45,7 +45,8 @@
             "3e^{3x}\\cos x-e^{3x}\\sin x",
             "e^{3x}(3\\cos x-\\sin x)"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Product rule with $u = e^{3x}$ and $v = \\cos x$: $u' = 3e^{3x}$ by the chain rule and $v' = -\\sin x$, so $\\frac{dy}{dx} = 3e^{3x}\\cos x - e^{3x}\\sin x = e^{3x}(3\\cos x - \\sin x)$."
         },
         {
           "id": "alm-q2",
@@ -54,7 +55,8 @@
           "accept": [
             "\\ln(x^2+1)"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The numerator $2x$ is the derivative of the denominator $x^2 + 1$, and $\\int \\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)|$. Since $x^2 + 1 > 0$, the answer is $\\ln(x^2 + 1)$."
         },
         {
           "id": "alm-q3",
@@ -64,14 +66,16 @@
             "\\pi"
           ],
           "variables": [],
-          "points": 1
+          "points": 1,
+          "explanation": "By parts with $u = x$ and $\\frac{dv}{dx} = \\sin x$: $\\int x\\sin x\\,dx = -x\\cos x + \\sin x$. Between the limits, $(-\\pi\\cos\\pi + \\sin\\pi) - (0 + 0) = \\pi$."
         },
         {
           "id": "alm-q4",
           "type": "numeric",
           "prompt": "A geometric series has first term 3 and common ratio $\\frac12$. Find the sum to infinity.",
           "answer": 6,
-          "points": 1
+          "points": 1,
+          "explanation": "$S_\\infty = \\frac{a}{1 - r} = \\frac{3}{1 - \\frac12} = 6$. The formula applies because $|r| < 1$."
         },
         {
           "id": "alm-q5",
@@ -79,7 +83,8 @@
           "prompt": "Solve $2^{x} = 20$, giving $x$ to 3 significant figures.",
           "answer": 4.32,
           "tolerance": 0.005,
-          "points": 1
+          "points": 1,
+          "explanation": "Take logarithms of both sides: $x\\ln 2 = \\ln 20$, so $x = \\frac{\\ln 20}{\\ln 2} \\approx 4.32$."
         },
         {
           "id": "alm-q6",
@@ -106,7 +111,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Expanding gives $R\\cos\\alpha = 3$ and $R\\sin\\alpha = 4$. Squaring and adding, $R^2 = 3^2 + 4^2 = 25$, so $R = 5$. Adding the coefficients to get 7 ignores that they combine like perpendicular sides of a triangle."
         },
         {
           "id": "alm-q7",
@@ -115,7 +121,8 @@
           "accept": [
             "\\frac{1}{x-1}-\\frac{1}{x+4}"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Write $\\frac{5}{(x-1)(x+4)} = \\frac{A}{x-1} + \\frac{B}{x+4}$, so $5 = A(x + 4) + B(x - 1)$. Putting $x = 1$ gives $5 = 5A$, so $A = 1$; putting $x = -4$ gives $5 = -5B$, so $B = -1$."
         },
         {
           "id": "alm-q8",
@@ -140,7 +147,8 @@
           "prompt": "$X \\sim B(20, 0.25)$. Find $P(X \\le 2)$ to 4 decimal places.",
           "answer": 0.0913,
           "tolerance": 0.0001,
-          "points": 1
+          "points": 1,
+          "explanation": "$P(X \\le 2) = P(X = 0) + P(X = 1) + P(X = 2) = 0.75^{20} + 20(0.25)(0.75)^{19} + \\binom{20}{2}(0.25)^2(0.75)^{18} \\approx 0.0913$. Include $X = 0$: $\\le 2$ means 0, 1 or 2."
         },
         {
           "id": "alm-q10",
@@ -156,7 +164,8 @@
           "prompt": "$Y \\sim N(50, 4^2)$. Find $P(45 < Y < 55)$ to 4 decimal places.",
           "answer": 0.7887,
           "tolerance": 0.0002,
-          "points": 1
+          "points": 1,
+          "explanation": "The standard deviation is 4 (the variance is 16). Standardising, $P(45 < Y < 55) = P(-1.25 < Z < 1.25) = 2\\Phi(1.25) - 1 \\approx 0.7887$."
         },
         {
           "id": "alm-q12",
@@ -183,7 +192,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A systematic sample takes every $k$th item from an ordered list, starting at a randomly chosen point. Representing subgroups in proportion is stratified sampling, asking whoever is available is opportunity sampling, and picking with random numbers is simple random sampling."
         }
       ]
     },
@@ -199,7 +209,8 @@
           "prompt": "A particle starts from rest and accelerates uniformly at 2 m s⁻² for 5 s. How far does it travel?",
           "answer": 25.0,
           "unit": "m",
-          "points": 1
+          "points": 1,
+          "explanation": "Use $s = ut + \\frac12 at^2$ with $u = 0$: $s = \\frac12 \\times 2 \\times 5^2 = 25$ m."
         },
         {
           "id": "alm-q14",
@@ -236,7 +247,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The particle is at rest when the velocity is zero: $v = \\frac{ds}{dt} = 3t^2 - 12t + 9 = 3(t - 1)(t - 3) = 0$, so $t = 1$ and $t = 3$. The times $t = 0$ and $t = 3$ are where the displacement, not the velocity, is zero."
         },
         {
           "id": "alm-q16",

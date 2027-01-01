@@ -37,13 +37,16 @@ def sat_math():
     final = 80 * 1.15 * 0.85
     m1.num("A jacket costs \\$80. Its price rises by 15%, then the new price falls by 15%. What is the final price in dollars?", round(final, 2), tolerance=0.005,
            explanation=f"$80 \\times 1.15 \\times 0.85 = {final:.2f}$. The two changes don't cancel because the second applies to a larger amount.")
-    m1.num("The mean of $12$, $15$, $x$ and $20$ is $16$. What is $x$?", 16 * 4 - 12 - 15 - 20)
-    m1.mc("A circle in the $xy$-plane has equation $(x-2)^2 + (y+3)^2 = 49$. What is its radius?", "$7$", ["$49$", "$\\sqrt{7}$", "$14$"])
+    m1.num("The mean of $12$, $15$, $x$ and $20$ is $16$. What is $x$?", 16 * 4 - 12 - 15 - 20,
+           explanation=f"Four values with mean 16 add up to $16 \\times 4 = 64$, so $x = 64 - 12 - 15 - 20 = {16 * 4 - 12 - 15 - 20}$.")
+    m1.mc("A circle in the $xy$-plane has equation $(x-2)^2 + (y+3)^2 = 49$. What is its radius?", "$7$", ["$49$", "$\\sqrt{7}$", "$14$"],
+          "In $(x - h)^2 + (y - k)^2 = r^2$ the right side is $r^2$, so $r = \\sqrt{49} = 7$. 49 is $r^2$, and 14 is the diameter.")
     roots = sp.solve(x**2 - 5 * x + 6, x)
     m1.num("What is the sum of the solutions of $x^2 - 5x + 6 = 0$?", int(sum(roots)), explanation="The solutions are $2$ and $3$.")
     m1.mc("A town has 2,000 residents and its population grows by 3% each year. Which expression gives the population after $t$ years?",
           "$2000(1.03)^t$", ["$2000(0.03)^t$", "$2000 + 0.03t$", "$2000(1.3)^t$"], "Growing by 3% means multiplying by $1.03$ each year.")
-    m1.num("A right triangle has legs of length $9$ and $12$. How long is the hypotenuse?", math.hypot(9, 12))
+    m1.num("A right triangle has legs of length $9$ and $12$. How long is the hypotenuse?", math.hypot(9, 12),
+           explanation=f"By the Pythagorean theorem, $\\sqrt{{9^2 + 12^2}} = \\sqrt{{225}} = {math.hypot(9, 12):g}$.")
     m2 = p.section("m2", "Module 2", 16, "graphing", reference=ref, instructions="The second module is harder, as it would be after a strong first module.")
     k = sp.symbols("k")
     # 2x+3y=5 and 4x+ky=11 have no solution when the lines are parallel but distinct.
@@ -143,15 +146,21 @@ def act():
          "The original pages are fading, and some are already hard to read.", ["The library opens at nine every morning.", "Lighthouses were once common along the coast.", "Leather was a popular binding material."],
          "Fading pages give a reason to make a copy now.", stimulus="eng")
     mth = p.section("math", "Math", 9, "scientific")
-    mth.num("What is the value of $2x^2 - 3x$ when $x = -2$?", 2 * 4 + 6)
-    mth.mc("A shirt is on sale for 30% off its original price of \\$40. What is the sale price?", "\\$28", ["\\$12", "\\$30", "\\$37"])
+    mth.num("What is the value of $2x^2 - 3x$ when $x = -2$?", 2 * 4 + 6,
+             explanation=f"$2(-2)^2 - 3(-2) = 2(4) + 6 = {2 * 4 + 6}$. Square first, so $(-2)^2 = 4$ is positive, and $-3 \\times (-2) = +6$.")
+    mth.mc("A shirt is on sale for 30% off its original price of \\$40. What is the sale price?", "\\$28", ["\\$12", "\\$30", "\\$37"],
+             "30% off leaves 70% of the price: $0.70 \\times 40 = 28$. The choice \\$12 is the discount itself, not the sale price.")
     sl = F(7 - 1, 5 - 2)
-    mth.num("What is the slope of the line through $(2, 1)$ and $(5, 7)$?", int(sl))
+    mth.num("What is the slope of the line through $(2, 1)$ and $(5, 7)$?", int(sl),
+             explanation=f"Slope $= \\frac{{7 - 1}}{{5 - 2}} = \\frac{{6}}{{3}} = {int(sl)}$.")
     xr = sp.symbols("xr", real=True); sol = sp.solve(sp.Abs(xr - 3) - 5, xr)
-    mth.mc("Which values of $x$ satisfy $|x - 3| = 5$?", "$x = -2$ or $x = 8$", ["$x = 8$ only", "$x = -8$ or $x = 2$", "$x = 2$ or $x = 8$"])
+    mth.mc("Which values of $x$ satisfy $|x - 3| = 5$?", "$x = -2$ or $x = 8$", ["$x = 8$ only", "$x = -8$ or $x = 2$", "$x = 2$ or $x = 8$"],
+             "$|x - 3| = 5$ means $x - 3 = 5$ or $x - 3 = -5$, so $x = 8$ or $x = -2$. Both check, so \"8 only\" misses the negative case.")
     assert sorted(sol) == [-2, 8]
-    mth.num("A rectangle has perimeter 30 and length 9. What is its area?", 9 * (15 - 9))
-    mth.mc("What is $\\log_2 32$?", "$5$", ["$4$", "$16$", "$6$"])
+    mth.num("A rectangle has perimeter 30 and length 9. What is its area?", 9 * (15 - 9),
+             explanation=f"Length plus width is half the perimeter, 15, so the width is $15 - 9 = 6$ and the area is $9 \\times 6 = {9 * (15 - 9)}$.")
+    mth.mc("What is $\\log_2 32$?", "$5$", ["$4$", "$16$", "$6$"],
+             "$\\log_2 32$ asks which power of 2 gives 32; $2^5 = 32$, so it is 5. The choice 16 is $32 \\div 2$.")
     deg = math.degrees(math.acos(0.5))
     mth.num("For $0° \\le \\theta \\le 90°$, $\\cos\\theta = 0.5$. What is $\\theta$ in degrees?", round(deg), explanation="$\\cos 60° = \\tfrac12$.")
     mth.mc("The number of possible 3-letter codes using the letters A to E, if no letter may repeat, is", "60", ["125", "10", "15"], "$5 \\times 4 \\times 3 = 60$.")
@@ -159,20 +168,28 @@ def act():
     p.stimulus("read", "Most people picture a seed bank as a vault of frozen seeds kept safe for the distant future. That picture is accurate but incomplete. Seeds kept too long, even in cold storage, slowly lose the ability to sprout, so curators must regularly test samples and grow fresh plants to renew the stock.\n\nThis work is slow. A single variety of bean may need a full season in a field, protected from cross-pollination, before it yields seed worth storing again. Curators also keep records of where each sample was collected and what the farmers who grew it said about it: which varieties resisted drought, which tasted best, which were used for festivals.\n\nThose records can matter as much as the seeds. A drought-tolerant wheat is only useful if someone knows it is drought-tolerant. For that reason, some curators describe their job less as storing objects than as keeping a conversation going between past growers and future ones.",
                "Passage for Reading")
     rd = p.section("reading", "Reading", 5, "none")
-    rd.mc("The main purpose of the passage is to", "show that seed banks require ongoing work and record keeping", ["argue that seed banks are a waste of money", "explain how seeds are frozen", "describe a festival that uses beans"], stimulus="read")
-    rd.mc("According to the passage, why must curators grow fresh plants?", "Stored seeds gradually lose the ability to sprout", ["Frozen seeds become poisonous", "Farmers demand new varieties every year", "Records are lost unless plants are grown"], stimulus="read")
-    rd.mc("The example of drought-tolerant wheat mainly supports the idea that", "information about a sample adds to its value", ["wheat is the most important crop", "droughts are becoming more common", "curators prefer wheat to beans"], stimulus="read")
-    rd.mc("As used in the last paragraph, 'keeping a conversation going' most nearly means", "passing knowledge between generations of growers", ["talking with visitors to the seed bank", "arguing about which seeds to store", "recording interviews for broadcast"], stimulus="read")
+    rd.mc("The main purpose of the passage is to", "show that seed banks require ongoing work and record keeping", ["argue that seed banks are a waste of money", "explain how seeds are frozen", "describe a festival that uses beans"],
+           "The passage corrects the picture of a seed bank as a freezer: it describes the regular testing and regrowing of seeds and the records kept about each sample. Freezing and festivals are only mentioned in passing.", stimulus="read")
+    rd.mc("According to the passage, why must curators grow fresh plants?", "Stored seeds gradually lose the ability to sprout", ["Frozen seeds become poisonous", "Farmers demand new varieties every year", "Records are lost unless plants are grown"],
+           "The first paragraph says seeds kept too long, even in cold storage, \"slowly lose the ability to sprout,\" so curators grow fresh plants to renew the stock.", stimulus="read")
+    rd.mc("The example of drought-tolerant wheat mainly supports the idea that", "information about a sample adds to its value", ["wheat is the most important crop", "droughts are becoming more common", "curators prefer wheat to beans"],
+           "The passage says the wheat \"is only useful if someone knows it is drought-tolerant,\" right after claiming the records \"can matter as much as the seeds.\" The example shows that information about a sample adds to its value.", stimulus="read")
+    rd.mc("As used in the last paragraph, 'keeping a conversation going' most nearly means", "passing knowledge between generations of growers", ["talking with visitors to the seed bank", "arguing about which seeds to store", "recording interviews for broadcast"],
+           "The \"conversation\" is between \"past growers and future ones\": the curators pass on what earlier farmers knew about each seed. It is a figure of speech, not literal talk.", stimulus="read")
     temps = [20, 30, 40, 50, 60]
     rate = [12, 21, 30, 24, 8]
     p.stimulus("sci", "A student measured how much oxygen gas (mL per 5 min) an enzyme released from hydrogen peroxide at five temperatures.\n\n| Temperature (°C) | Oxygen released (mL) |\n|---|---|\n" + "\n".join(f"| {t} | {r} |" for t, r in zip(temps, rate)), "Experiment for Science")
     sc = p.section("science", "Science", 4, "none")
     best = temps[rate.index(max(rate))]
-    sc.num("At which temperature, in °C, did the enzyme release the most oxygen?", best, stimulus="sci")
-    sc.mc("Based on the data, as temperature rose from 40 °C to 60 °C, the amount of oxygen released", "decreased", ["increased", "stayed the same", "first decreased, then increased"], stimulus="sci")
+    sc.num("At which temperature, in °C, did the enzyme release the most oxygen?", best, stimulus="sci",
+           explanation=f"The largest reading in the table is {max(rate)} mL, recorded at {best} °C.")
+    sc.mc("Based on the data, as temperature rose from 40 °C to 60 °C, the amount of oxygen released", "decreased", ["increased", "stayed the same", "first decreased, then increased"],
+           f"From 40 °C to 60 °C the readings go {rate[2]}, {rate[3]}, {rate[4]} mL, falling at each step.", stimulus="sci")
+    assert rate[2] > rate[3] > rate[4]
     sc.mc("If the student had tested 35 °C, the oxygen released would most likely have been", "between 21 and 30 mL", ["less than 12 mL", "between 12 and 21 mL", "more than 30 mL"],
           "35 °C lies between 30 °C (21 mL) and 40 °C (30 mL), where the trend is rising.", stimulus="sci")
-    sc.mc("Which variable did the student change on purpose?", "Temperature", ["Oxygen released", "Type of enzyme", "Time of each trial"], stimulus="sci")
+    sc.mc("Which variable did the student change on purpose?", "Temperature", ["Oxygen released", "Type of enzyme", "Time of each trial"],
+           "The student set the temperature to five chosen values, so it is the independent variable. The oxygen released is what was measured (the dependent variable), and the enzyme and trial time were kept the same.", stimulus="sci")
     return p
 
 

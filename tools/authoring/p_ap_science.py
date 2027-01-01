@@ -182,13 +182,15 @@ def biology():
          "Electron transport pumps H⁺ into the intermembrane space; H⁺ flowing back through ATP synthase drives ATP formation.")
     s.mc("In photosynthesis, where do the oxygen atoms in released O₂ come from?", "Water", ["Carbon dioxide", "Glucose", "Both water and carbon dioxide equally"],
          "O₂ is released when water is split at photosystem II.")
-    s.num("Two heterozygous parents ($Aa \\times Aa$) have offspring. What fraction is expected to be $aa$? Give a decimal.", 0.25, tolerance=0.001)
+    s.num("Two heterozygous parents ($Aa \\times Aa$) have offspring. What fraction is expected to be $aa$? Give a decimal.", 0.25, tolerance=0.001,
+          explanation="Each parent passes on $a$ with probability $\\frac12$, so $P(aa) = \\frac12 \\times \\frac12 = 0.25$. A Punnett square shows the same thing: 1 of its 4 boxes is $aa$.")
     s.num("For $AaBb \\times AaBb$ with independent assortment and complete dominance, what fraction of offspring is expected to show both dominant traits? Give a decimal.", 9 / 16, tolerance=0.001,
           explanation="$\\frac34 \\times \\frac34 = \\frac{9}{16} = 0.5625$.")
     q = math.sqrt(0.09)
     s.num("In a population in Hardy-Weinberg equilibrium, 9% of individuals show the recessive phenotype. What fraction are heterozygous? Give a decimal.", round(2 * q * (1 - q), 2), tolerance=0.002,
           explanation="$q^2 = 0.09$, so $q = 0.3$, $p = 0.7$ and $2pq = 0.42$.")
-    s.num("A cross produces four phenotype classes. How many degrees of freedom does the chi-square test have?", 3)
+    s.num("A cross produces four phenotype classes. How many degrees of freedom does the chi-square test have?", 3,
+          explanation="Degrees of freedom are the number of classes minus one: $4 - 1 = 3$.")
     s.mc("When does crossing over occur?", "Prophase I of meiosis", ["Prophase of mitosis", "Anaphase II of meiosis", "Interphase"], "Homologous chromosomes pair and exchange segments in prophase I.")
     s.mc("In *E. coli*, lactose is present and glucose is absent. What is the state of the *lac* operon?", "Transcribed at a high rate",
          ["Not transcribed", "Transcribed at a low rate", "Transcribed only if tryptophan is present"],
@@ -201,7 +203,8 @@ def biology():
     s.mc("The forelimbs of a bat, a whale and a human share the same bone layout. These are", "homologous structures, evidence of common ancestry",
          ["analogous structures, evidence of convergent evolution", "vestigial structures with no function", "the result of acquired characteristics"],
          "Same underlying structure with different functions points to inheritance from a common ancestor.")
-    s.mc("Which molecule often acts as a second messenger in signal transduction?", "cAMP", ["DNA polymerase", "Glycogen", "tRNA"])
+    s.mc("Which molecule often acts as a second messenger in signal transduction?", "cAMP", ["DNA polymerase", "Glycogen", "tRNA"],
+         "When a signal binds a receptor, adenylyl cyclase makes cAMP, which carries the signal inside the cell, for example by activating protein kinase A. DNA polymerase copies DNA, glycogen stores glucose and tRNA brings amino acids to the ribosome.")
     w = p.section("frq", "Free response", 15, "scientific")
     w.long(
         "A student thinks a plant fertilizer increases the growth of bean seedlings.\n\n**(a)** State a null hypothesis for an experiment testing this.\n\n**(b)** Identify the independent and dependent variables, and two variables that should be held constant.\n\n**(c)** Describe the control group.",

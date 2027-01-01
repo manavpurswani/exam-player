@@ -61,7 +61,8 @@
           "prompt": "Find the Cramér-Rao lower bound for the variance of an unbiased estimator of $p$ from 50 Bernoulli($0.2$) observations.",
           "answer": 0.0032000000000000006,
           "tolerance": 1e-09,
-          "points": 1
+          "points": 1,
+          "explanation": "The bound is $\\frac{1}{nI(p)} = \\frac{p(1-p)}{n} = \\frac{0.16}{50} = 0.0032$. The sample proportion has exactly this variance, so it attains the bound."
         },
         {
           "id": "ms-q4",
@@ -88,7 +89,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The likelihood $\\lambda^{\\sum x_i}e^{-n\\lambda}/\\prod x_i!$ depends on $\\lambda$ only through $\\sum x_i$, so the factorisation theorem makes it sufficient. $X_1$, the maximum and the median each throw away information the likelihood uses."
         },
         {
           "id": "ms-q5",
@@ -143,7 +145,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The Neyman-Pearson lemma: rejecting when $L(\\theta_1)/L(\\theta_0) > k$, with $k$ chosen so the size is $\\alpha$, gives the most powerful test (randomising at the boundary if needed). A large sample mean is the same test only in particular families, such as a normal mean with $\\theta_1 > \\theta_0$."
         },
         {
           "id": "ms-q7",
@@ -151,7 +154,8 @@
           "prompt": "With a Beta(2, 2) prior on $p$ and 7 successes in 10 Bernoulli trials, find the posterior mean of $p$, to 4 decimal places.",
           "answer": 0.6429,
           "tolerance": 0.0002,
-          "points": 1
+          "points": 1,
+          "explanation": "The beta prior is conjugate: the posterior is $\\mathrm{Beta}(2 + 7,\\, 2 + 3) = \\mathrm{Beta}(9, 5)$, with mean $\\frac{9}{14} \\approx 0.6429$."
         },
         {
           "id": "ms-q8",

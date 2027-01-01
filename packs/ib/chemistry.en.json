@@ -45,7 +45,8 @@
           "answer": 180.16,
           "tolerance": 0.02,
           "unit": "g mol⁻¹",
-          "points": 1
+          "points": 1,
+          "explanation": "Multiply each atomic mass by the number of atoms and add: $6(12.01) + 12(1.008) + 6(16.00) = 72.06 + 12.096 + 96.00 \\approx 180.16$ g mol⁻¹."
         },
         {
           "id": "ibch-q2",
@@ -54,7 +55,8 @@
           "answer": 18.75,
           "tolerance": 0.05,
           "unit": "cm³",
-          "points": 1
+          "points": 1,
+          "explanation": "HCl and NaOH react 1 : 1. Amount of HCl $= 0.0250 \\times 0.150 = 3.75\\times10^{-3}$ mol, so the volume of NaOH is $\\frac{3.75\\times10^{-3}}{0.200} = 0.01875$ dm³ $= 18.75$ cm³."
         },
         {
           "id": "ibch-q3",
@@ -109,7 +111,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Each carbon forms three σ bonds (two to H and one to the other C), so it needs three hybrid orbitals: sp². The remaining unhybridised p orbital on each carbon overlaps sideways to form the π bond of C=C."
         },
         {
           "id": "ibch-q5",
@@ -146,7 +149,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A catalyst lowers the activation energy of the forward and reverse reactions by the same amount, so both rates increase equally. Equilibrium is reached sooner, but its position and the value of $K$ do not change."
         },
         {
           "id": "ibch-q7",
@@ -182,7 +186,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "K is $+1$ and each O is $-2$, and the oxidation states in a neutral compound add to zero: $+1 + x + 4(-2) = 0$, so $x = +7$."
         },
         {
           "id": "ibch-q9",

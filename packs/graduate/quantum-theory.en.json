@@ -61,7 +61,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Multiplying gives $\\begin{pmatrix} i & 0 \\\\ 0 & -i \\end{pmatrix} = i\\sigma_z$. In general $\\sigma_j\\sigma_k = \\delta_{jk}I + i\\varepsilon_{jkl}\\sigma_l$, and the order matters: $\\sigma_y\\sigma_x = -i\\sigma_z$."
         },
         {
           "id": "qt-q2",
@@ -88,7 +89,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Expanding $\\hat L = \\hat{\\mathbf r} \\times \\hat{\\mathbf p}$ with $[\\hat x_j, \\hat p_k] = i\\hbar\\delta_{jk}$ gives $[\\hat L_x, \\hat L_y] = i\\hbar\\hat L_z$ and its cyclic permutations. $-i\\hbar\\hat L_z$ is $[\\hat L_y, \\hat L_x]$, the reversed order."
         },
         {
           "id": "qt-q3",
@@ -115,14 +117,16 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$j$ runs from $j_1 + j_2 = \\tfrac32$ down to $|j_1 - j_2| = \\tfrac12$ in integer steps. Adding an integer and a half-integer can only give half-integer totals, which rules out $1$ and $0$."
         },
         {
           "id": "qt-q4",
           "type": "numeric",
           "prompt": "How many states does the combined system of $j_1 = 1$ and $j_2 = \\tfrac12$ have in total?",
           "answer": 6,
-          "points": 1
+          "points": 1,
+          "explanation": "$(2j_1 + 1)(2j_2 + 1) = 3 \\times 2 = 6$, which matches the $4 + 2$ states of the $j = \\tfrac32$ and $j = \\tfrac12$ multiplets."
         },
         {
           "id": "qt-q5",
@@ -177,14 +181,16 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "By the virial theorem $\\langle V\\rangle = \\tfrac12 E_0 = \\tfrac14\\hbar\\omega$, and $\\langle V\\rangle = \\tfrac12 m\\omega^2\\langle x^2\\rangle$, so $\\langle x^2\\rangle = \\frac{\\hbar}{2m\\omega}$. $\\frac{\\hbar\\omega}{2}$ is an energy, not a squared length."
         },
         {
           "id": "qt-q7",
           "type": "numeric",
           "prompt": "Including electron spin, how many states does the $n = 3$ level of hydrogen have (no fine structure)?",
           "answer": 18,
-          "points": 1
+          "points": 1,
+          "explanation": "The orbital states number $\\sum_{l=0}^{2}(2l+1) = 1 + 3 + 5 = 9 = n^2$, and the two spin states double that to 18."
         },
         {
           "id": "qt-q8",

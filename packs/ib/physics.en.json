@@ -63,7 +63,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "With no air resistance the only force is the ball's weight, which is constant, so the acceleration stays at $g$. Velocity, kinetic energy and momentum all increase as the ball speeds up."
         },
         {
           "id": "ibph-q2",
@@ -72,7 +73,8 @@
           "answer": 126.0,
           "tolerance": 0.5,
           "unit": "kJ",
-          "points": 1
+          "points": 1,
+          "explanation": "$Q = mc\\Delta T$ with $\\Delta T = 80 - 20 = 60$ K: $Q = 0.50 \\times 4200 \\times 60 = 126000$ J, which is $126$ kJ."
         },
         {
           "id": "ibph-q3",
@@ -81,7 +83,8 @@
           "answer": 340.0,
           "tolerance": 0.5,
           "unit": "m s⁻¹",
-          "points": 1
+          "points": 1,
+          "explanation": "$v = f\\lambda = 250 \\times 1.36 = 340$ m s⁻¹."
         },
         {
           "id": "ibph-q4",
@@ -108,7 +111,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Coulomb's law is an inverse-square law, $F = \\frac{kq_1q_2}{r^2}$, so doubling $r$ divides the force by $2^2 = 4$. Half as large would be true only if $F$ fell as $\\frac{1}{r}$."
         },
         {
           "id": "ibph-q5",
@@ -135,7 +139,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "24 hours is $24 \\div 6 = 4$ half-lives, and the amount halves each time: $\\left(\\frac12\\right)^4 = \\frac{1}{16}$. $\\frac14$ comes from dividing by the number of half-lives instead of halving four times."
         },
         {
           "id": "ibph-q6",
@@ -172,7 +177,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Higher intensity means more photons arrive each second, and each photon can release at most one electron, so more electrons are emitted per second. The maximum kinetic energy, $E_{k,\\max} = hf - \\Phi$, depends on the frequency, not the intensity."
         }
       ]
     },
@@ -200,7 +206,8 @@
           "answer": 7.67,
           "tolerance": 0.02,
           "unit": "km s⁻¹",
-          "points": 1
+          "points": 1,
+          "explanation": "Gravity provides the centripetal force: $\\frac{GMm}{r^2} = \\frac{mv^2}{r}$, so $v = \\sqrt{\\frac{GM}{r}}$. The orbital radius is measured from Earth's centre, $r = 6.37\\times10^6 + 4.0\\times10^5 = 6.77\\times10^6$ m, giving $v \\approx 7.67$ km s⁻¹."
         },
         {
           "id": "ibph-q10",

@@ -44,7 +44,8 @@
           "accept": [
             "6"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "`sort()` sorts the list in place, giving `[1, 2, 3]`. `xs[-1]` is the last item, 3, and $3 \\times 2 = 6$."
         },
         {
           "id": "ip-q2",
@@ -53,7 +54,8 @@
           "accept": [
             "120"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "`f` is the recursive factorial with base case $f(1) = 1$, so $f(5) = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$."
         },
         {
           "id": "ip-q3",
@@ -80,7 +82,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "`'an'` occurs starting at index 1 and at index 3 of `'banana'`, and `count` counts non-overlapping occurrences, so the result is 2."
         }
       ]
     },

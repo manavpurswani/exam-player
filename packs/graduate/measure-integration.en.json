@@ -144,7 +144,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Fubini needs $g \\in L^1$. In polar coordinates near the origin $|g| = |\\cos 2\\theta|/r^2$ and $dA = r\\,dr\\,d\\theta$, so $\\iint |g|\\,dA$ contains $\\int_0 dr/r = \\infty$. $g$ is continuous, hence measurable, and Tonelli covers only nonnegative functions."
         },
         {
           "id": "mi-q7",
@@ -171,7 +172,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Apply monotone convergence to $g_k = \\inf_{n\\ge k} f_n$, which increase to $\\liminf f_n$ and satisfy $\\int g_k \\le \\int f_n$ for every $n \\ge k$. The inequality can be strict, so $\\ge$ fails: $f_n = n\\mathbb 1_{(0,1/n)}$ has $\\liminf f_n = 0$ but $\\int f_n = 1$."
         },
         {
           "id": "mi-q8",

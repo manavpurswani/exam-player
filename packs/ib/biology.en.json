@@ -62,7 +62,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Prokaryotes have no nucleus: their main DNA is a circular molecule in the nucleoid region of the cytoplasm. Mitochondria, a nuclear membrane and 80S ribosomes are eukaryotic features (prokaryotes have 70S ribosomes)."
         },
         {
           "id": "ibbio-q2",
@@ -89,7 +90,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Each original strand acts as a template for a new complementary strand, so every daughter molecule keeps one parent strand. The other two patterns describe the conservative and dispersive models, which Meselson and Stahl's experiment ruled out."
         },
         {
           "id": "ibbio-q3",
@@ -124,7 +126,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Reduced NAD and FAD from the earlier stages pass electrons along the electron transport chain, and chemiosmosis through ATP synthase makes most of the cell's ATP. Glycolysis and the Krebs cycle each make only 2 ATP per glucose directly, and the link reaction makes none."
         },
         {
           "id": "ibbio-q5",
@@ -160,7 +163,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Insulin, secreted by β cells in the pancreas, makes body cells take up glucose and the liver and muscles store it as glycogen. Glucagon and adrenaline have the opposite effect and raise blood glucose."
         },
         {
           "id": "ibbio-q7",
@@ -187,7 +191,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A non-competitive inhibitor binds at an allosteric site, changing the shape of the active site so the substrate binds less well. Adding more substrate cannot overcome it; blocking the active site itself describes competitive inhibition."
         },
         {
           "id": "ibbio-q8",
@@ -214,7 +219,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Eating producers makes it a primary consumer (second trophic level), and eating primary consumers makes it a secondary consumer (third trophic level). So it occupies both levels at once."
         },
         {
           "id": "ibbio-q9",

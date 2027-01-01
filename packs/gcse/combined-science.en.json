@@ -61,7 +61,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Chloroplasts contain chlorophyll, which absorbs the light energy used in photosynthesis. Mitochondria are where aerobic respiration happens, and ribosomes make proteins."
         },
         {
           "id": "gcsci-q2",
@@ -88,7 +89,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Arteries carry blood away from the heart under high pressure, so they have thick muscular walls. Veins return blood to the heart, and capillaries exchange substances with the tissues."
         },
         {
           "id": "gcsci-q3",
@@ -115,7 +117,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Meiosis halves the chromosome number and produces four genetically different cells, which is what gametes need. Mitosis makes genetically identical body cells for growth and repair."
         },
         {
           "id": "gcsci-q4",
@@ -142,14 +145,16 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The mass number is the number of protons plus neutrons: $11 + 12 = 23$. The atomic number, 11, counts the protons only."
         },
         {
           "id": "gcsci-q5",
           "type": "numeric",
           "prompt": "Find the relative formula mass of CaCO₃ (Ca = 40, C = 12, O = 16).",
           "answer": 100,
-          "points": 1
+          "points": 1,
+          "explanation": "Add the relative atomic masses, counting three oxygen atoms: $40 + 12 + 3 \\times 16 = 100$."
         },
         {
           "id": "gcsci-q6",
@@ -176,7 +181,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Acids release hydrogen ions, H⁺, in water, and the more H⁺ there is the lower the pH. Hydroxide ions, OH⁻, make a solution alkaline."
         },
         {
           "id": "gcsci-q7",
@@ -203,7 +209,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Going down the group, atoms have more electron shells, so the single outer electron is further from the nucleus and more shielded by inner electrons. It is attracted less strongly, so it is lost more easily in reactions."
         },
         {
           "id": "gcsci-q8",
@@ -211,7 +218,8 @@
           "prompt": "A car of mass 900 kg travels at 20 m/s. Find its kinetic energy in kJ.",
           "answer": 180.0,
           "unit": "kJ",
-          "points": 1
+          "points": 1,
+          "explanation": "$E_k = \\frac12 mv^2 = \\frac12 \\times 900 \\times 20^2 = 180\\,000$ J, which is $180$ kJ. Remember to square the speed."
         },
         {
           "id": "gcsci-q9",
@@ -219,7 +227,8 @@
           "prompt": "A 12 V supply drives a current of 0.5 A through a resistor. Find the resistance.",
           "answer": 24,
           "unit": "Ω",
-          "points": 1
+          "points": 1,
+          "explanation": "$V = IR$, so $R = \\frac{V}{I} = \\frac{12}{0.5} = 24$ Ω."
         },
         {
           "id": "gcsci-q10",
@@ -227,7 +236,8 @@
           "prompt": "A kettle of power 2.2 kW is on for 3 minutes. How much energy does it transfer, in kJ?",
           "answer": 396.00000000000006,
           "unit": "kJ",
-          "points": 1
+          "points": 1,
+          "explanation": "$E = Pt$ with the time in seconds: 3 minutes is 180 s, so $E = 2.2 \\text{ kW} \\times 180 \\text{ s} = 396$ kJ. Using $t = 3$ would give an answer 60 times too small."
         },
         {
           "id": "gcsci-q11",
@@ -254,7 +264,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Alpha particles are large and strongly ionising, so they lose their energy quickly and are absorbed by paper or a few centimetres of air. Beta needs a few millimetres of aluminium, and gamma rays are only reduced by thick lead or concrete."
         },
         {
           "id": "gcsci-q12",

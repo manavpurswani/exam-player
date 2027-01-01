@@ -70,7 +70,8 @@
           "prompt": "Two genes are 12 map units apart. What percent of offspring from a test cross are expected to be recombinant?",
           "answer": 12,
           "unit": "%",
-          "points": 1
+          "points": 1,
+          "explanation": "One map unit (centimorgan) is defined as 1% recombinant offspring, so genes 12 map units apart give about 12% recombinants."
         },
         {
           "id": "bio-q3",
@@ -97,7 +98,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Heating to about 95 °C breaks the hydrogen bonds between the strands (denaturation). Primers anneal at about 50 to 65 °C and the polymerase extends at about 72 °C; PCR has no ligation step."
         },
         {
           "id": "bio-q4",
@@ -124,7 +126,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Tumour suppressors are usually recessive in the cell: one working copy still makes enough protein, so both copies must be lost (the two-hit hypothesis). A single dominant mutation is typical of an oncogene."
         },
         {
           "id": "bio-q5",
@@ -151,7 +154,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Each tRNA carries an amino acid and has an anticodon that pairs with a codon on the mRNA. mRNA carries the code, rRNA forms the ribosome's core and snRNA works in splicing."
         },
         {
           "id": "bio-q6",

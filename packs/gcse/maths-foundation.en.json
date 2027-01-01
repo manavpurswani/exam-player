@@ -52,7 +52,8 @@
           "type": "numeric",
           "prompt": "Work out $15\\%$ of 240.",
           "answer": 36.0,
-          "points": 1
+          "points": 1,
+          "explanation": "$10\\%$ of 240 is 24 and $5\\%$ is half of that, 12, so $15\\%$ is $24 + 12 = 36$."
         },
         {
           "id": "gcf-q3",
@@ -67,14 +68,16 @@
           "type": "numeric",
           "prompt": "Solve $4x - 7 = 21$.",
           "answer": 7,
-          "points": 1
+          "points": 1,
+          "explanation": "Add 7 to both sides to get $4x = 28$, then divide both sides by 4: $x = 7$."
         },
         {
           "id": "gcf-q5",
           "type": "numeric",
           "prompt": "Write 3.6 hours in minutes.",
           "answer": 216.0,
-          "points": 1
+          "points": 1,
+          "explanation": "There are 60 minutes in an hour, so $3.6 \\times 60 = 216$ minutes. 3.6 hours is 3 hours 36 minutes, not 3 hours 6 minutes."
         },
         {
           "id": "gcf-q6",
@@ -101,21 +104,24 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The terms go up by 4 each time, so the next term is $17 + 4 = 21$."
         },
         {
           "id": "gcf-q7",
           "type": "numeric",
           "prompt": "A bag holds 3 red, 5 blue and 2 green counters. One is taken at random. Find the probability it is blue, as a decimal.",
           "answer": 0.5,
-          "points": 1
+          "points": 1,
+          "explanation": "There are $3 + 5 + 2 = 10$ counters and 5 of them are blue, so $P(\\text{blue}) = \\frac{5}{10} = 0.5$."
         },
         {
           "id": "gcf-q8",
           "type": "numeric",
           "prompt": "Find the size of each interior angle of a regular hexagon, in degrees.",
           "answer": 120.0,
-          "points": 1
+          "points": 1,
+          "explanation": "The interior angles of a hexagon add up to $(6 - 2) \\times 180° = 720°$. In a regular hexagon they are equal, so each is $720° \\div 6 = 120°$."
         }
       ]
     },
@@ -130,7 +136,8 @@
           "type": "numeric",
           "prompt": "A laptop costs £480 plus VAT at 20%. Find the total cost in pounds.",
           "answer": 576.0,
-          "points": 1
+          "points": 1,
+          "explanation": "$20\\%$ of £480 is £96, so the total is $480 + 96 = £576$. In one step: $480 \\times 1.2 = 576$."
         },
         {
           "id": "gcf-q10",
@@ -139,14 +146,16 @@
           "answer": 63.6,
           "tolerance": 0.05,
           "unit": "cm²",
-          "points": 1
+          "points": 1,
+          "explanation": "$A = \\pi r^2 = \\pi \\times 4.5^2 = 20.25\\pi \\approx 63.6$ cm². Use the radius, not the diameter, and square it before multiplying by $\\pi$."
         },
         {
           "id": "gcf-q11",
           "type": "numeric",
           "prompt": "A car travels 156 miles in 2 hours 24 minutes. Find its average speed in miles per hour.",
           "answer": 65.0,
-          "points": 1
+          "points": 1,
+          "explanation": "24 minutes is $\\frac{24}{60} = 0.4$ hours, so the time is 2.4 hours (not 2.24) and the speed is $156 \\div 2.4 = 65$ mph."
         },
         {
           "id": "gcf-q12",
@@ -154,21 +163,24 @@
           "prompt": "A right-angled triangle has shorter sides 6 cm and 8 cm. Find the length of the longest side.",
           "answer": 10.0,
           "unit": "cm",
-          "points": 1
+          "points": 1,
+          "explanation": "Pythagoras: $c^2 = 6^2 + 8^2 = 36 + 64 = 100$, so $c = \\sqrt{100} = 10$ cm."
         },
         {
           "id": "gcf-q13",
           "type": "numeric",
           "prompt": "Find the mean of 4, 7, 7, 9, 12, 15.",
           "answer": 9.0,
-          "points": 1
+          "points": 1,
+          "explanation": "The six values add up to 54, and $54 \\div 6 = 9$."
         },
         {
           "id": "gcf-q14",
           "type": "numeric",
           "prompt": "Find the median of 4, 7, 7, 9, 12, 15.",
           "answer": 8.0,
-          "points": 1
+          "points": 1,
+          "explanation": "The values are already in order. With six values the median is halfway between the 3rd and 4th: $\\frac{7 + 9}{2} = 8$."
         }
       ]
     }

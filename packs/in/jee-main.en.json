@@ -125,7 +125,8 @@
           "type": "numeric",
           "prompt": "**Section B.** A 2 kg block is pulled by a 20 N horizontal force on a surface with $\\mu_k = 0.5$ ($g = 10$). Find its acceleration in m s⁻².",
           "answer": 5,
-          "points": 1
+          "points": 1,
+          "explanation": "Kinetic friction is $\\mu_k mg = 0.5 \\times 2 \\times 10 = 10$ N, so $a = \\frac{20 - 10}{2} = 5$ m s⁻²."
         },
         {
           "id": "jee-q5",
@@ -196,7 +197,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "S forms six bonds and has no lone pair, so it needs six hybrid orbitals: one s, three p and two d, which is sp³d² (octahedral). sp³d gives only five."
         },
         {
           "id": "jee-q8",
@@ -231,7 +233,8 @@
           "type": "numeric",
           "prompt": "**Section B.** How many moles of electrons are needed to reduce 1 mol of MnO₄⁻ to Mn²⁺?",
           "answer": 5,
-          "points": 1
+          "points": 1,
+          "explanation": "Mn goes from oxidation state +7 in MnO₄⁻ to +2 in Mn²⁺, so each ion gains 5 electrons: $\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\to \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$."
         },
         {
           "id": "jee-q10",
@@ -274,7 +277,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "By Vieta, $\\alpha + \\beta = 5$ and $\\alpha\\beta = 6$, so $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = 25 - 12 = 13$. The option 25 forgets the $-2\\alpha\\beta$ term."
         },
         {
           "id": "jee-q12",
@@ -301,7 +305,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Use $1 - \\cos 2x = 2\\sin^2 x$: the limit is $2\\left(\\frac{\\sin x}{x}\\right)^2 \\to 2 \\times 1 = 2$."
         },
         {
           "id": "jee-q13",
@@ -336,14 +341,16 @@
           "type": "numeric",
           "prompt": "**Section B.** Find the coefficient of $x^3$ in $(1 + x)^{8}$.",
           "answer": 56,
-          "points": 1
+          "points": 1,
+          "explanation": "By the binomial theorem the $x^3$ term is $\\binom{8}{3}x^3$, and $\\binom{8}{3} = \\frac{8 \\cdot 7 \\cdot 6}{3!} = 56$."
         },
         {
           "id": "jee-q15",
           "type": "numeric",
           "prompt": "**Section B.** If $\\displaystyle\\int_0^{a} 3x^2\\,dx = 64$, find $a$.",
           "answer": 4,
-          "points": 1
+          "points": 1,
+          "explanation": "$\\int_0^a 3x^2\\,dx = \\left[x^3\\right]_0^a = a^3$, and $a^3 = 64$ gives $a = 4$."
         }
       ]
     }

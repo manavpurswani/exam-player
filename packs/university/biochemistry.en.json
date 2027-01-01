@@ -43,7 +43,8 @@
           "answer": 28.6,
           "tolerance": 0.1,
           "unit": "µmol/min",
-          "points": 1
+          "points": 1,
+          "explanation": "Michaelis-Menten: $v = \\frac{V_{max}[S]}{K_m + [S]} = \\frac{100 \\times 2}{5 + 2} \\approx 28.6$ µmol/min."
         },
         {
           "id": "bc-q2",
@@ -70,7 +71,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Put $[S] = K_m$ in $v = \\frac{V_{max}[S]}{K_m + [S]}$: $v = \\frac{V_{max}K_m}{2K_m} = \\frac12V_{max}$. This is the usual working definition of $K_m$."
         },
         {
           "id": "bc-q3",
@@ -97,14 +99,16 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The C=O of residue $i$ hydrogen-bonds to the N–H of residue $i + 4$ all along the backbone, so the helix forms whatever the side chains. Disulfide and ionic bonds involve side chains and do not define the helix."
         },
         {
           "id": "bc-q4",
           "type": "numeric",
           "prompt": "How many net ATP are produced per glucose by glycolysis alone?",
           "answer": 2,
-          "points": 1
+          "points": 1,
+          "explanation": "Glycolysis spends 2 ATP (at hexokinase and phosphofructokinase-1) and makes 4 ATP (two per triose), a net gain of 2. The NADH it makes yields more ATP only later, through oxidative phosphorylation."
         },
         {
           "id": "bc-q5",
@@ -131,7 +135,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Phosphofructokinase-1 makes fructose-1,6-bisphosphate, the first irreversible step unique to glycolysis, and is its main control point. Hexokinase's product, glucose-6-phosphate, can still enter other pathways such as glycogen synthesis."
         },
         {
           "id": "bc-q6",
@@ -158,7 +163,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Cyanide binds the haem iron of cytochrome a₃ in complex IV, so electrons cannot pass to O₂. The whole chain then backs up and proton pumping stops, even though ATP synthase itself is not the target."
         },
         {
           "id": "bc-q7",
@@ -166,7 +172,8 @@
           "prompt": "Alanine has $pK_a$ values 2.34 and 9.69. Find its isoelectric point.",
           "answer": 6.015,
           "tolerance": 0.01,
-          "points": 1
+          "points": 1,
+          "explanation": "For an amino acid with no ionisable side chain, $pI = \\frac{pK_{a1} + pK_{a2}}{2} = \\frac{2.34 + 9.69}{2} = 6.015$."
         }
       ]
     }

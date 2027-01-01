@@ -43,7 +43,8 @@
           "type": "numeric",
           "prompt": "Find the median of 4, 7, 7, 8, 10, 12, 15.",
           "answer": 8,
-          "points": 1
+          "points": 1,
+          "explanation": "The 7 values are already in order, so the median is the middle (4th) value: 8."
         },
         {
           "id": "st-q2",

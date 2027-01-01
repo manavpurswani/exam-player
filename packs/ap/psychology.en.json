@@ -70,7 +70,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Broca's area, in the left frontal lobe, controls speech production; damage leaves speech slow and effortful (Broca's aphasia). Understanding language depends more on Wernicke's area in the temporal lobe."
         },
         {
           "id": "psy-q2",
@@ -97,7 +98,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Motor neurons release acetylcholine at the neuromuscular junction, which triggers muscle contraction. Serotonin and GABA act mainly within the brain, and endorphins reduce pain."
         },
         {
           "id": "psy-q3",
@@ -124,7 +126,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Better recall for the first items (primacy) and the last items (recency) than for the middle is the serial position effect. The spacing and testing effects are about how you study, not where an item sits in a list."
         },
         {
           "id": "psy-q4",
@@ -151,7 +154,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Taking away something unpleasant (the noise) makes the behavior more frequent, which is negative reinforcement. Punishment, positive or negative, would make lever pressing less frequent."
         },
         {
           "id": "psy-q5",
@@ -206,7 +210,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Changing an answer to match a group when no one has ordered it is conformity, as in Asch's line-judgment studies. Obedience means following a direct command from an authority figure."
         },
         {
           "id": "psy-q7",
@@ -233,7 +238,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Explaining someone else's behavior by their character while explaining your own by the situation is the fundamental attribution error; the contrast between self and other is the actor-observer bias."
         },
         {
           "id": "psy-q8",
@@ -260,7 +266,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Erikson placed identity versus role confusion in adolescence. Trust versus mistrust belongs to infancy, industry versus inferiority to the elementary school years, and intimacy versus isolation to young adulthood."
         },
         {
           "id": "psy-q9",
@@ -287,7 +294,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Persistent depressive disorder (formerly dysthymia) is depressed mood on most days for at least two years, usually milder than major depression. Bipolar I requires a manic episode, and generalized anxiety disorder centers on worry rather than mood."
         },
         {
           "id": "psy-q10",
@@ -314,7 +322,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "In a double-blind study neither the participants nor the researchers who work with them know who gets the drug, which guards against both placebo effects and experimenter bias. If only the participants are unaware, the study is single-blind."
         },
         {
           "id": "psy-q11",
@@ -341,7 +350,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The availability heuristic judges how likely something is by how easily examples come to mind. The representativeness heuristic judges by how closely something matches a prototype."
         },
         {
           "id": "psy-q12",
@@ -368,7 +378,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The hippocampus is essential for forming new explicit (declarative) memories. The cerebellum supports implicit procedural memories, the medulla controls vital functions such as breathing, and the occipital lobe processes vision."
         }
       ]
     },

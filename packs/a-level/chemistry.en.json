@@ -44,7 +44,8 @@
           "answer": 0.0979,
           "tolerance": 0.0005,
           "unit": "mol",
-          "points": 1
+          "points": 1,
+          "explanation": "Use $pV = nRT$ in SI units, with $V = 2.40\\times10^{-3}$ m³: $n = \\frac{101\\,000 \\times 2.40\\times10^{-3}}{8.31 \\times 298} \\approx 0.0979$ mol. Leaving the volume in dm³ would give an answer 1000 times too big."
         },
         {
           "id": "alch-q2",
@@ -52,7 +53,8 @@
           "prompt": "Find the pH of 0.025 mol dm⁻³ NaOH at 298 K. Give 2 decimal places.",
           "answer": 12.4,
           "tolerance": 0.01,
-          "points": 1
+          "points": 1,
+          "explanation": "NaOH is a strong base, so $[\\text{OH}^-] = 0.025$ and $[\\text{H}^+] = \\frac{K_w}{0.025} = 4.0\\times10^{-13}$ mol dm⁻³. Then pH $= -\\log_{10}(4.0\\times10^{-13}) \\approx 12.40$."
         },
         {
           "id": "alch-q3",
@@ -60,7 +62,8 @@
           "prompt": "Ethanoic acid has $pK_a = 4.76$. Find the pH of 0.20 mol dm⁻³ ethanoic acid. Give 2 decimal places.",
           "answer": 2.73,
           "tolerance": 0.02,
-          "points": 1
+          "points": 1,
+          "explanation": "For a weak acid, $[\\text{H}^+] \\approx \\sqrt{K_a c} = \\sqrt{10^{-4.76} \\times 0.20} \\approx 1.86\\times10^{-3}$ mol dm⁻³, so pH $\\approx 2.73$. Treating it as fully dissociated would wrongly give pH $0.70$."
         },
         {
           "id": "alch-q4",
@@ -68,7 +71,8 @@
           "prompt": "For $\\text{H}_2 + \\text{I}_2 \\rightleftharpoons 2\\text{HI}$ at equilibrium, $[\\text{H}_2] = 0.20$, $[\\text{I}_2] = 0.40$ and $[\\text{HI}] = 0.80$ mol dm⁻³. Find $K_c$.",
           "answer": 8.0,
           "tolerance": 0.01,
-          "points": 1
+          "points": 1,
+          "explanation": "$K_c = \\frac{[\\text{HI}]^2}{[\\text{H}_2][\\text{I}_2]} = \\frac{0.80^2}{0.20 \\times 0.40} = \\frac{0.64}{0.08} = 8$. The HI concentration is squared because its coefficient in the equation is 2."
         },
         {
           "id": "alch-q5",
@@ -105,7 +109,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The hydroxide ion is a nucleophile: its lone pair attacks the $\\delta+$ carbon bonded to bromine, and the bromide ion leaves, so OH replaces Br. Addition needs a C=C double bond, which bromoethane does not have."
         },
         {
           "id": "alch-q7",
@@ -132,7 +137,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The electron-rich C=C double bond polarises the bromine molecule, and the $\\delta+$ bromine atom acts as an electrophile. Both bromine atoms add across the double bond to give 1,2-dibromoethane; ethene has no leaving group, so substitution cannot happen."
         },
         {
           "id": "alch-q8",
@@ -159,7 +165,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Aldehydes are easily oxidised, so they reduce Tollens' reagent and form a silver mirror; ketones are not oxidised and give no change. Bromine water tests for C=C, and sodium hydrogencarbonate fizzes with carboxylic acids."
         },
         {
           "id": "alch-q9",
@@ -186,7 +193,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Chloride ions are large, so only four fit around the Cu²⁺ ion, and four ligands arrange themselves tetrahedrally. Smaller ligands such as water give six-coordinate octahedral complexes like $[\\text{Cu(H}_2\\text{O)}_6]^{2+}$."
         },
         {
           "id": "alch-q10",
@@ -213,7 +221,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "If rate $\\propto [\\text{A}]^n$, tripling [A] multiplies the rate by $3^n$. The rate triples, so $3^n = 3$ and $n = 1$; second order would make the rate nine times faster."
         }
       ]
     }

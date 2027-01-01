@@ -86,7 +86,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Whatever the other player does, defecting pays each player more, so defection is a dominant strategy and (defect, defect) is the Nash equilibrium. Mutual cooperation pays both more but is not stable, because each gains by deviating."
         },
         {
           "id": "mi-q5",
@@ -141,7 +142,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A per-unit tax equal to the marginal external cost makes producers face the full social cost, so output falls to the efficient level."
         },
         {
           "id": "mi-q7",
@@ -168,7 +170,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Non-rival: one person's use doesn't reduce another's. Non-excludable: nobody can be kept from using it. A club good is excludable, and a common resource is rival."
         }
       ]
     }

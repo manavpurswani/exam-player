@@ -43,7 +43,8 @@
           "prompt": "Two cards are drawn without replacement from a standard 52-card deck. Find the probability both are hearts, to 4 decimal places.",
           "answer": 0.0588,
           "tolerance": 0.0001,
-          "points": 1
+          "points": 1,
+          "explanation": "$\\frac{13}{52} \\times \\frac{12}{51} = \\frac{1}{17} \\approx 0.0588$. The second factor is $\\frac{12}{51}$ because after one heart is drawn, 12 hearts remain among 51 cards."
         },
         {
           "id": "ps-q2",
@@ -51,7 +52,8 @@
           "prompt": "$X$ has density $f(x) = 3x^2$ on $[0, 1]$. Find $E[X]$.",
           "answer": 0.75,
           "tolerance": 1e-09,
-          "points": 1
+          "points": 1,
+          "explanation": "$E[X] = \\int_0^1 x \\cdot 3x^2\\,dx = \\left[\\frac{3x^4}{4}\\right]_0^1 = \\frac34$."
         },
         {
           "id": "ps-q3",
@@ -59,7 +61,8 @@
           "prompt": "For the same $X$, find $\\operatorname{Var}(X)$ to 4 decimal places.",
           "answer": 0.0375,
           "tolerance": 0.0001,
-          "points": 1
+          "points": 1,
+          "explanation": "$E[X^2] = \\int_0^1 3x^4\\,dx = \\frac35$, so $\\operatorname{Var}(X) = E[X^2] - E[X]^2 = \\frac35 - \\frac{9}{16} = \\frac{3}{80} = 0.0375$."
         },
         {
           "id": "ps-q4",
@@ -67,7 +70,8 @@
           "prompt": "Calls arrive as a Poisson process with rate 3 per hour. Find the probability of no calls in an hour, to 4 decimal places.",
           "answer": 0.0498,
           "tolerance": 0.0001,
-          "points": 1
+          "points": 1,
+          "explanation": "$P(N = 0) = \\frac{e^{-3}3^0}{0!} = e^{-3} \\approx 0.0498$."
         },
         {
           "id": "ps-q5",
@@ -75,7 +79,8 @@
           "prompt": "A population has mean 50 and standard deviation 10. Using the CLT, approximate the probability that the mean of a sample of 100 exceeds 52. Give 4 decimal places.",
           "answer": 0.0228,
           "tolerance": 0.0002,
-          "points": 1
+          "points": 1,
+          "explanation": "The sample mean has standard error $\\frac{10}{\\sqrt{100}} = 1$, so $z = \\frac{52 - 50}{1} = 2$ and $P(Z > 2) \\approx 0.0228$. Using the population standard deviation 10 instead of the standard error is the usual slip."
         },
         {
           "id": "ps-q6",
@@ -111,7 +116,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The significance level is $P(\\text{reject } H_0 \\mid H_0 \\text{ true})$, the type I error rate. It is not the probability that either hypothesis is true."
         },
         {
           "id": "ps-q8",
@@ -119,7 +125,8 @@
           "prompt": "A disease affects 1% of people. A test detects it 90% of the time and gives false positives 5% of the time. Given a positive test, find the probability of disease, to 4 decimal places.",
           "answer": 0.1538,
           "tolerance": 0.0002,
-          "points": 1
+          "points": 1,
+          "explanation": "Bayes: $P(D \\mid +) = \\frac{0.01 \\times 0.9}{0.01 \\times 0.9 + 0.99 \\times 0.05} = \\frac{0.009}{0.0585} \\approx 0.1538$. False positives from the large healthy group outnumber the true positives."
         },
         {
           "id": "ps-q9",
@@ -146,7 +153,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The likelihood $p^7(1 - p)^{13}$ is maximised at the sample proportion, $\\hat p = \\frac{7}{20} = 0.35$."
         }
       ]
     }

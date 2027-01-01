@@ -42,7 +42,8 @@
           "type": "numeric",
           "prompt": "La suite $(u_n)$ est géométrique de premier terme $u_0 = 3$ et de raison $2$. Calculez $u_5$.",
           "answer": 96,
-          "points": 1
+          "points": 1,
+          "explanation": "Pour une suite géométrique, $u_n = u_0 \\times q^n$, donc $u_5 = 3 \\times 2^5 = 96$."
         },
         {
           "id": "bac-q2",
@@ -69,7 +70,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "En factorisant par $n^2$ : $\\dfrac{3 + 1/n^2}{1 - 1/n} \\to \\dfrac{3}{1} = 3$. Numérateur et dénominateur ont le même degré, donc la limite est le quotient des coefficients dominants, et non $+\\infty$."
         },
         {
           "id": "bac-q3",
@@ -79,14 +81,16 @@
             "\\ln x",
             "\\ln(x)"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Dérivée d'un produit : $(x\\ln x)' = 1 \\times \\ln x + x \\times \\frac1x = \\ln x + 1$. On retranche la dérivée de $x$, qui vaut $1$ : $f'(x) = \\ln x$."
         },
         {
           "id": "bac-q4",
           "type": "numeric",
           "prompt": "Résolvez $\\ln(2x - 1) = 0$.",
           "answer": 1,
-          "points": 1
+          "points": 1,
+          "explanation": "$\\ln(2x - 1) = 0 \\iff 2x - 1 = e^0 = 1$, soit $x = 1$, qui vérifie bien la condition $2x - 1 > 0$."
         },
         {
           "id": "bac-q5",
@@ -103,7 +107,8 @@
           "prompt": "Une machine produit 10 % de pièces défectueuses. On prélève 10 pièces (tirages indépendants). Quelle est la probabilité d'obtenir au moins 2 pièces défectueuses ? Arrondissez au millième.",
           "answer": 0.264,
           "tolerance": 0.001,
-          "points": 1
+          "points": 1,
+          "explanation": "Le nombre $X$ de pièces défectueuses suit $\\mathcal{B}(10 ; 0{,}1)$. On passe par l'événement contraire : $P(X \\ge 2) = 1 - P(X = 0) - P(X = 1) = 1 - 0{,}9^{10} - 10 \\times 0{,}1 \\times 0{,}9^9 \\approx 0{,}264$."
         },
         {
           "id": "bac-q7",
@@ -158,7 +163,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Le vecteur normal donne une équation $2x - y + 3z + d = 0$. Comme $A$ appartient au plan, $2 - 0 + 6 + d = 0$, d'où $d = -8$. Les équations avec $+8$ ou sans constante ont le bon vecteur normal mais ne passent pas par $A$."
         },
         {
           "id": "bac-q9",

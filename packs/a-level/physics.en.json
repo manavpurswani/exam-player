@@ -45,7 +45,8 @@
           "prompt": "A wire of length 2.0 m and cross-sectional area $1.0\\times10^{-6}$ m² has resistance 0.034 Ω. Find its resistivity in units of $10^{-8}$ Ω m.",
           "answer": 1.7,
           "tolerance": 0.01,
-          "points": 1
+          "points": 1,
+          "explanation": "$\\rho = \\frac{RA}{L} = \\frac{0.034 \\times 1.0\\times10^{-6}}{2.0} = 1.7\\times10^{-8}$ Ω m."
         },
         {
           "id": "alph-q2",
@@ -53,7 +54,8 @@
           "prompt": "Two 6.0 Ω resistors in parallel are connected in series with a 3.0 Ω resistor. Find the total resistance.",
           "answer": 6,
           "unit": "Ω",
-          "points": 1
+          "points": 1,
+          "explanation": "In parallel, $\\frac{1}{R} = \\frac{1}{6.0} + \\frac{1}{6.0}$, so $R = 3.0$ Ω (two equal resistors give half of one). Adding the 3.0 Ω in series gives $6.0$ Ω."
         },
         {
           "id": "alph-q3",
@@ -62,7 +64,8 @@
           "answer": 33.8,
           "tolerance": 0.1,
           "unit": "mJ",
-          "points": 1
+          "points": 1,
+          "explanation": "$E = \\frac12 CV^2 = \\frac12 \\times 470\\times10^{-6} \\times 12^2 \\approx 0.0338$ J, which is $33.8$ mJ."
         },
         {
           "id": "alph-q4",
@@ -71,7 +74,8 @@
           "answer": 4.7,
           "tolerance": 0.01,
           "unit": "s",
-          "points": 1
+          "points": 1,
+          "explanation": "$\\tau = RC = 10\\times10^3 \\times 470\\times10^{-6} = 4.7$ s. Convert kΩ to Ω and µF to F first."
         },
         {
           "id": "alph-q5",
@@ -79,7 +83,8 @@
           "prompt": "A stationary wave on a string of length 1.2 m has three loops. Find the wavelength.",
           "answer": 0.8,
           "unit": "m",
-          "points": 1
+          "points": 1,
+          "explanation": "Each loop is half a wavelength, so $3 \\times \\frac{\\lambda}{2} = 1.2$ m and $\\lambda = 0.8$ m."
         },
         {
           "id": "alph-q6",
@@ -96,16 +101,18 @@
           "prompt": "An electron ($m = 9.11\\times10^{-31}$ kg) is accelerated from rest through 1000 V. Find its speed in units of $10^7$ m s⁻¹, to 3 significant figures.",
           "answer": 1.87,
           "tolerance": 0.01,
-          "points": 1
+          "points": 1,
+          "explanation": "The work done by the field becomes kinetic energy: $eV = \\frac12 mv^2$, so $v = \\sqrt{\\frac{2eV}{m}} = \\sqrt{\\frac{2 \\times 1.60\\times10^{-19} \\times 1000}{9.11\\times10^{-31}}} \\approx 1.87\\times10^7$ m s⁻¹."
         },
         {
           "id": "alph-q8",
           "type": "numeric",
-          "prompt": "Find the internal energy change when 2.0 mol of ideal monatomic gas is heated by 50 K ($U = \\frac32 nRT$), in joules to 3 significant figures.",
-          "answer": 1246,
-          "tolerance": 2,
+          "prompt": "Find the internal energy change when 2.0 mol of ideal monatomic gas is heated by 50 K ($\\Delta U = \\frac32 nR\\Delta T$), in joules to 3 significant figures.",
+          "answer": 1246.5,
+          "tolerance": 4,
           "unit": "J",
-          "points": 1
+          "points": 1,
+          "explanation": "Only the temperature change matters: $\\Delta U = \\frac32 nR\\Delta T = 1.5 \\times 2.0 \\times 8.31 \\times 50 = 1246.5$ J, which is 1250 J to 3 significant figures."
         },
         {
           "id": "alph-q9",
@@ -132,7 +139,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Outside the planet $g = \\frac{GM}{r^2}$, an inverse-square law, so doubling $r$ from $R$ to $2R$ divides $g$ by $2^2 = 4$. Half would be right only if $g$ fell as $\\frac{1}{r}$."
         },
         {
           "id": "alph-q10",
@@ -140,7 +148,8 @@
           "prompt": "Carbon-14 has a half-life of 5730 years. Find its decay constant in units of $10^{-12}$ s⁻¹, to 3 significant figures.",
           "answer": 3.83,
           "tolerance": 0.01,
-          "points": 1
+          "points": 1,
+          "explanation": "$\\lambda = \\frac{\\ln 2}{t_{1/2}}$ with the half-life in seconds: $5730 \\times 365.25 \\times 24 \\times 3600 \\approx 1.81\\times10^{11}$ s, so $\\lambda \\approx 3.83\\times10^{-12}$ s⁻¹."
         }
       ]
     }

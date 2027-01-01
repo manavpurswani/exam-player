@@ -99,7 +99,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "When a substitute becomes cheaper, some buyers switch to it, so demand for this good shifts to the left (decreases). An increase would follow a rise in the substitute's price."
         },
         {
           "id": "mic-q3",
@@ -130,7 +131,8 @@
           "answer": [
             "e"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Below the equilibrium price, quantity demanded rises and quantity supplied falls, so buyers want more than sellers offer: a shortage. A surplus comes from a price floor set above equilibrium."
         },
         {
           "id": "mic-q4",
@@ -161,7 +163,8 @@
           "answer": [
             "e"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Every firm maximizes profit where marginal revenue equals marginal cost, and a price taker's marginal revenue is the price, so the rule becomes $P = MC$. While MR still exceeds MC, producing one more unit adds to profit."
         },
         {
           "id": "mic-q5",
@@ -192,7 +195,8 @@
           "answer": [
             "e"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Fixed costs must be paid in the short run whether or not the firm operates, so it keeps producing only while price covers average variable cost. Below minimum AVC, shutting down loses only the fixed cost, which is less."
         },
         {
           "id": "mic-q6",
@@ -223,7 +227,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A monopolist produces where $MR = MC$. Because marginal revenue lies below the demand curve, that quantity is smaller than the competitive one, and the price read from the demand curve is higher."
         },
         {
           "id": "mic-q7",
@@ -254,7 +259,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "An extra worker adds the marginal revenue product to revenue and the wage to cost. In a competitive labor market the wage is the marginal resource cost, so the firm hires until the MRP equals the wage."
         },
         {
           "id": "mic-q8",
@@ -285,7 +291,8 @@
           "answer": [
             "e"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$MRP = MP \\times P = 4 \\times 15 = 60$ dollars per hour. Adding the two numbers (\\$19) mixes units of output with dollars."
         },
         {
           "id": "mic-q9",
@@ -316,7 +323,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The factory does not pay for the harm to residents, so its private cost is below the social cost. The market supply curve is too low, and output ends up above the socially optimal quantity."
         },
         {
           "id": "mic-q10",
@@ -347,7 +355,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A public good is nonexcludable and nonrival: no ship can be stopped from seeing the light, and one ship's use does not reduce another's. A cable subscription is nonrival but excludable, and the other options are both rival and excludable."
         },
         {
           "id": "mic-q11",
@@ -378,7 +387,8 @@
           "answer": [
             "e"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A strategy that pays more whatever the other player does is a dominant strategy. When both firms play their dominant strategy (low, low), the result is also a Nash equilibrium, so 'never a Nash equilibrium' is wrong."
         },
         {
           "id": "mic-q12",
@@ -409,7 +419,8 @@
           "answer": [
             "e"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "With perfectly inelastic demand, buyers purchase the same quantity at any price, so the price rises by the full amount of the tax and buyers bear all of it. The more inelastic side of a market always bears the larger share."
         }
       ]
     },

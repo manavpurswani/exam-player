@@ -183,7 +183,8 @@
           "type": "numeric",
           "prompt": "What is the value of $2x^2 - 3x$ when $x = -2$?",
           "answer": 14,
-          "points": 1
+          "points": 1,
+          "explanation": "$2(-2)^2 - 3(-2) = 2(4) + 6 = 14$. Square first, so $(-2)^2 = 4$ is positive, and $-3 \\times (-2) = +6$."
         },
         {
           "id": "act-q6",
@@ -210,14 +211,16 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "30% off leaves 70% of the price: $0.70 \\times 40 = 28$. The choice \\$12 is the discount itself, not the sale price."
         },
         {
           "id": "act-q7",
           "type": "numeric",
           "prompt": "What is the slope of the line through $(2, 1)$ and $(5, 7)$?",
           "answer": 2,
-          "points": 1
+          "points": 1,
+          "explanation": "Slope $= \\frac{7 - 1}{5 - 2} = \\frac{6}{3} = 2$."
         },
         {
           "id": "act-q8",
@@ -244,14 +247,16 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$|x - 3| = 5$ means $x - 3 = 5$ or $x - 3 = -5$, so $x = 8$ or $x = -2$. Both check, so \"8 only\" misses the negative case."
         },
         {
           "id": "act-q9",
           "type": "numeric",
           "prompt": "A rectangle has perimeter 30 and length 9. What is its area?",
           "answer": 54,
-          "points": 1
+          "points": 1,
+          "explanation": "Length plus width is half the perimeter, 15, so the width is $15 - 9 = 6$ and the area is $9 \\times 6 = 54$."
         },
         {
           "id": "act-q10",
@@ -278,7 +283,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\log_2 32$ asks which power of 2 gives 32; $2^5 = 32$, so it is 5. The choice 16 is $32 \\div 2$."
         },
         {
           "id": "act-q11",
@@ -350,7 +356,8 @@
             "c"
           ],
           "points": 1,
-          "stimulus": "read"
+          "stimulus": "read",
+          "explanation": "The passage corrects the picture of a seed bank as a freezer: it describes the regular testing and regrowing of seeds and the records kept about each sample. Freezing and festivals are only mentioned in passing."
         },
         {
           "id": "act-q14",
@@ -378,7 +385,8 @@
             "b"
           ],
           "points": 1,
-          "stimulus": "read"
+          "stimulus": "read",
+          "explanation": "The first paragraph says seeds kept too long, even in cold storage, \"slowly lose the ability to sprout,\" so curators grow fresh plants to renew the stock."
         },
         {
           "id": "act-q15",
@@ -406,7 +414,8 @@
             "c"
           ],
           "points": 1,
-          "stimulus": "read"
+          "stimulus": "read",
+          "explanation": "The passage says the wheat \"is only useful if someone knows it is drought-tolerant,\" right after claiming the records \"can matter as much as the seeds.\" The example shows that information about a sample adds to its value."
         },
         {
           "id": "act-q16",
@@ -434,7 +443,8 @@
             "c"
           ],
           "points": 1,
-          "stimulus": "read"
+          "stimulus": "read",
+          "explanation": "The \"conversation\" is between \"past growers and future ones\": the curators pass on what earlier farmers knew about each seed. It is a figure of speech, not literal talk."
         }
       ]
     },
@@ -450,7 +460,8 @@
           "prompt": "At which temperature, in °C, did the enzyme release the most oxygen?",
           "answer": 40,
           "points": 1,
-          "stimulus": "sci"
+          "stimulus": "sci",
+          "explanation": "The largest reading in the table is 30 mL, recorded at 40 °C."
         },
         {
           "id": "act-q18",
@@ -478,7 +489,8 @@
             "d"
           ],
           "points": 1,
-          "stimulus": "sci"
+          "stimulus": "sci",
+          "explanation": "From 40 °C to 60 °C the readings go 30, 24, 8 mL, falling at each step."
         },
         {
           "id": "act-q19",
@@ -535,7 +547,8 @@
             "d"
           ],
           "points": 1,
-          "stimulus": "sci"
+          "stimulus": "sci",
+          "explanation": "The student set the temperature to five chosen values, so it is the independent variable. The oxygen released is what was measured (the dependent variable), and the enzyme and trial time were kept the same."
         }
       ]
     }

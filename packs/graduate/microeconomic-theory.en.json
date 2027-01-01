@@ -62,7 +62,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Cobb-Douglas preferences spend a fixed share $a$ of income on $x$: $p_xx = am$, so $x = \\frac{am}{p_x}$. $(1-a)m$ is the spending on $y$, not on $x$."
         },
         {
           "id": "mt-q2",
@@ -107,7 +108,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Roy's identity is $x_i(p, m) = -\\frac{\\partial v/\\partial p_i}{\\partial v/\\partial m}$ for the indirect utility $v(p, m)$. Differentiating the expenditure function gives Hicksian demand instead (Shephard's lemma)."
         },
         {
           "id": "mt-q5",
@@ -124,7 +126,8 @@
           "prompt": "An agent with $u(w) = \\sqrt w$ faces a 50/50 lottery over 0 and 100. Find the certainty equivalent.",
           "answer": 25.0,
           "tolerance": 1e-09,
-          "points": 1
+          "points": 1,
+          "explanation": "Expected utility is $0.5\\sqrt0 + 0.5\\sqrt{100} = 5$, and the sure wealth with $\\sqrt w = 5$ is $w = 25$. It is below the expected value of 50 because $\\sqrt w$ is concave (risk aversion)."
         },
         {
           "id": "mt-q7",
@@ -151,7 +154,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\frac{\\partial x_i}{\\partial p_j} = \\frac{\\partial h_i}{\\partial p_j} - x_j\\frac{\\partial x_i}{\\partial m}$: the Hicksian term is the substitution effect at constant utility, and the second term is the income effect of the change in purchasing power."
         },
         {
           "id": "mt-q8",

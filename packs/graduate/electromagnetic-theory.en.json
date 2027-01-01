@@ -90,7 +90,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$V = \\frac{\\mathbf p\\cdot\\hat{\\mathbf r}}{4\\pi\\varepsilon_0 r^2}$: the net charge is zero, so the $1/r$ monopole terms of the two charges cancel. It is the dipole's field, not its potential, that falls as $1/r^3$."
         },
         {
           "id": "et-q3",
@@ -99,7 +100,8 @@
           "answer": 8.4,
           "tolerance": 0.1,
           "unit": "mm",
-          "points": 1
+          "points": 1,
+          "explanation": "$\\delta = \\sqrt{2/(\\mu_0\\sigma\\omega)}$ with $\\omega = 2\\pi \\times 60$ rad/s gives $\\delta \\approx 8.4$ mm."
         },
         {
           "id": "et-q4",
@@ -108,7 +110,8 @@
           "answer": 6.55,
           "tolerance": 0.02,
           "unit": "GHz",
-          "points": 1
+          "points": 1,
+          "explanation": "For TE$_{10}$ half a wavelength must fit across the width, so $f_c = \\frac{c}{2a} = \\frac{3.00\\times10^8}{2 \\times 0.0229} \\approx 6.55$ GHz. The height does not enter for this mode."
         },
         {
           "id": "et-q5",
@@ -135,7 +138,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The radiation field is proportional to the part of the dipole moment perpendicular to the line of sight, $p\\sin\\theta$, and power goes as the field squared. So nothing is radiated along the axis and most goes out in the equatorial plane."
         },
         {
           "id": "et-q6",
@@ -162,7 +166,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The field tensor has two Lorentz invariants, $E^2 - c^2B^2$ and $\\mathbf E\\cdot\\mathbf B$. $E^2 + c^2B^2$ is proportional to the energy density, which changes under a boost, and a pure electric field in one frame gains a magnetic field in another."
         },
         {
           "id": "et-q7",
@@ -189,7 +194,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$P = \\frac{q^2a^2}{6\\pi\\varepsilon_0c^3}$. A charge moving at constant velocity does not radiate, which rules out any dependence on speed alone."
         },
         {
           "id": "et-q8",

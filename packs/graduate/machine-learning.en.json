@@ -52,7 +52,8 @@
           "prompt": "A linear SVM has weight vector $\\mathbf w = (3, 4)$. Find the width of its margin, $2/\\|\\mathbf w\\|$.",
           "answer": 0.4,
           "tolerance": 1e-09,
-          "points": 1
+          "points": 1,
+          "explanation": "$\\|\\mathbf w\\| = \\sqrt{3^2 + 4^2} = 5$, so the margin is $2/5 = 0.4$."
         },
         {
           "id": "ml-q3",
@@ -60,7 +61,8 @@
           "prompt": "A node has 8 positive and 8 negative examples. A split sends 6 positive and 2 negative left and 2 positive and 6 negative right. Find the information gain in bits, to 4 decimal places.",
           "answer": 0.1887,
           "tolerance": 0.0002,
-          "points": 1
+          "points": 1,
+          "explanation": "The parent (8:8) has entropy 1 bit. Each child has 8 examples split 3:1, with entropy $H(0.75) \\approx 0.8113$, so the gain is $1 - 0.8113 \\approx 0.1887$."
         },
         {
           "id": "ml-q4",
@@ -87,7 +89,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "With $\\ell = -y\\log\\hat y - (1-y)\\log(1-\\hat y)$ and $\\sigma' = \\sigma(1-\\sigma)$, the factor $\\hat y(1-\\hat y)$ cancels and leaves $(\\hat y - y)\\,\\mathbf x$. $\\hat y(1-\\hat y)\\,\\mathbf x$ is the gradient of $\\hat y$ itself, not of the loss."
         },
         {
           "id": "ml-q5",
@@ -114,7 +117,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "A larger $\\lambda$ shrinks the coefficients toward zero: the fit depends less on the particular sample (lower variance) but is pulled away from the true coefficients (higher bias)."
         },
         {
           "id": "ml-q6",
@@ -141,7 +145,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The first component is the unit vector $\\mathbf v$ with the largest variance $\\mathbf v^\\top\\Sigma\\mathbf v$, and this quadratic form is largest at the top eigenvector of $\\Sigma$, where it equals the largest eigenvalue. The smallest eigenvalue gives the direction of least variance."
         }
       ]
     },

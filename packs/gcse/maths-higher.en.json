@@ -70,7 +70,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\sqrt{50} = \\sqrt{25}\\sqrt2 = 5\\sqrt2$ and $\\sqrt{18} = \\sqrt9\\sqrt2 = 3\\sqrt2$, so the sum is $8\\sqrt2$. Square roots cannot be added by adding the numbers inside: $\\sqrt{50} + \\sqrt{18}$ is not $\\sqrt{68}$."
         },
         {
           "id": "gch-q2",
@@ -106,14 +107,16 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Multiply the top and bottom by $\\sqrt3$: $\\frac{6\\sqrt3}{3} = 2\\sqrt3$. Since $\\sqrt3 \\times \\sqrt3 = 3$, the denominator becomes a whole number."
         },
         {
           "id": "gch-q4",
           "type": "numeric",
           "prompt": "Solve $3x + y = 11$ and $x - 2y = -1$. Give the value of $x$.",
           "answer": 3,
-          "points": 1
+          "points": 1,
+          "explanation": "From the first equation $y = 11 - 3x$. Substitute into the second: $x - 2(11 - 3x) = -1$, so $7x - 22 = -1$, $7x = 21$ and $x = 3$ (then $y = 2$)."
         },
         {
           "id": "gch-q5",
@@ -140,7 +143,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Factorise: $(x + 3)(x - 5) < 0$, with roots $-3$ and $5$. The graph is a U-shaped parabola, so it is below the $x$-axis between the roots: $-3 < x < 5$. The region $x < -3$ or $x > 5$ is where the expression is positive."
         },
         {
           "id": "gch-q6",
@@ -167,7 +171,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$fg(x)$ means apply $g$ first, then $f$: $f(x^2) = 2x^2 + 1$. $(2x + 1)^2$ is $gf(x)$, the composition in the other order."
         },
         {
           "id": "gch-q7",
@@ -247,7 +252,8 @@
           "prompt": "£1200 is invested at 2.5% compound interest per year. Find its value after 5 years, to the nearest penny.",
           "answer": 1357.69,
           "tolerance": 0.005,
-          "points": 1
+          "points": 1,
+          "explanation": "Each year the amount is multiplied by $1.025$, so after 5 years it is $1200 \\times 1.025^5 \\approx £1357.69$. Simple interest ($5 \\times 2.5\\%$ of £1200) would give only £1350."
         },
         {
           "id": "gch-q11",
@@ -256,7 +262,8 @@
           "answer": 314.2,
           "tolerance": 0.05,
           "unit": "cm³",
-          "points": 1
+          "points": 1,
+          "explanation": "$V = \\frac13\\pi r^2 h = \\frac13 \\times \\pi \\times 5^2 \\times 12 = 100\\pi \\approx 314.2$ cm³. Use the perpendicular height (12 cm), not the slant height."
         },
         {
           "id": "gch-q12",

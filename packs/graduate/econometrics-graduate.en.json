@@ -43,14 +43,16 @@
           "prompt": "In a just-identified IV model, $\\operatorname{Cov}(Z, Y) = 3$ and $\\operatorname{Cov}(Z, X) = 1.5$. Find the IV estimate of $\\beta$.",
           "answer": 2.0,
           "tolerance": 1e-09,
-          "points": 1
+          "points": 1,
+          "explanation": "$\\hat\\beta_{IV} = \\frac{\\operatorname{Cov}(Z, Y)}{\\operatorname{Cov}(Z, X)} = \\frac{3}{1.5} = 2$."
         },
         {
           "id": "eg-q2",
           "type": "numeric",
           "prompt": "Average outcomes: treated group 10 before and 16 after; control group 8 before and 11 after. Find the difference-in-differences estimate.",
           "answer": 3,
-          "points": 1
+          "points": 1,
+          "explanation": "The treated group rose by $16 - 10 = 6$ and the control group by $11 - 8 = 3$. Under parallel trends the control change is what would have happened anyway, so the effect is $6 - 3 = 3$."
         },
         {
           "id": "eg-q3",
@@ -77,7 +79,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The Staiger-Stock rule of thumb: with a first-stage $F$ below about 10, 2SLS is biased toward OLS and its usual confidence intervals are unreliable. 0.05 is a significance level, not an $F$ threshold."
         },
         {
           "id": "eg-q4",
@@ -104,7 +107,8 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "With more moment conditions than parameters, $J$ measures how far the sample moments are from zero at the GMM estimate, and it is $\\chi^2$ with (moments minus parameters) degrees of freedom when all moments are valid. In a just-identified model $J$ is identically 0, so it tests nothing there."
         },
         {
           "id": "eg-q5",
@@ -131,7 +135,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "White's sandwich estimator replaces $\\sigma^2X^\\top X$ in the middle with $\\sum \\hat u_i^2x_ix_i^\\top$, so it stays consistent when the error variance differs across observations. $\\hat\\sigma^2(X^\\top X)^{-1}$ is consistent only under homoskedasticity."
         },
         {
           "id": "eg-q6",
@@ -158,7 +163,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Treatment switches on at the cutoff, so the jump in the mean outcome there is the effect, provided potential outcomes would otherwise vary continuously across the cutoff. It says nothing directly about units far from the cutoff."
         },
         {
           "id": "eg-q7",
@@ -185,7 +191,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "$\\rho_\\tau$ weights positive residuals by $\\tau$ and negative ones by $1 - \\tau$, which places the fit at the $\\tau$-th conditional quantile. Equal weights on absolute residuals give only the median, $\\tau = 0.5$."
         }
       ]
     }

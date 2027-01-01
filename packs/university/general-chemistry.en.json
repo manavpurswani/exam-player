@@ -44,7 +44,8 @@
           "answer": 656,
           "tolerance": 1,
           "unit": "nm",
-          "points": 1
+          "points": 1,
+          "explanation": "$\\frac{1}{\\lambda} = R_H\\left(\\frac{1}{2^2} - \\frac{1}{3^2}\\right) = \\frac{5R_H}{36}$, so $\\lambda \\approx 656$ nm, the red Balmer line."
         },
         {
           "id": "gc-q2",
@@ -108,7 +109,8 @@
           "prompt": "A reaction has $\\Delta G^\\circ = -20.0$ kJ/mol at 298 K. Find $K$, to 3 significant figures, in units of $10^3$.",
           "answer": 3.2,
           "tolerance": 0.05,
-          "points": 1
+          "points": 1,
+          "explanation": "$K = e^{-\\Delta G^\\circ/RT} = e^{20\\,000/(8.314 \\times 298)} = e^{8.07} \\approx 3.20\\times10^3$. Convert kJ to J so the units match $R$."
         },
         {
           "id": "gc-q5",
@@ -117,7 +119,8 @@
           "answer": 53.6,
           "tolerance": 0.2,
           "unit": "kJ/mol",
-          "points": 1
+          "points": 1,
+          "explanation": "Arrhenius: $\\ln\\frac{k_2}{k_1} = \\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$, so $E_a = \\frac{8.314\\ln 2}{1/300 - 1/310} \\approx 53.6$ kJ/mol."
         },
         {
           "id": "gc-q6",
@@ -126,7 +129,8 @@
           "answer": -212,
           "tolerance": 1,
           "unit": "kJ/mol",
-          "points": 1
+          "points": 1,
+          "explanation": "$\\Delta G^\\circ = -nFE^\\circ = -2 \\times 96\\,485 \\times 1.10$ J/mol $\\approx -212$ kJ/mol. A positive $E^\\circ$ gives a negative $\\Delta G^\\circ$, a spontaneous reaction."
         },
         {
           "id": "gc-q7",

@@ -61,7 +61,8 @@
           "answer": [
             "d"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The factorisation $p(a)p(b \\mid a)p(c \\mid b)$ gives $p(c \\mid a, b) = p(c \\mid b)$, so observing $B$ blocks the chain. Unobserved, $B$ passes influence along, so $A$ and $C$ are generally dependent."
         },
         {
           "id": "pi-q2",
@@ -88,21 +89,24 @@
           "answer": [
             "a"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "The factorisation $p(a)p(b)p(c \\mid a, b)$ sums over $c$ to $p(a)p(b)$, so the unobserved collider blocks the path. Observing $C$ opens it (explaining away): if $C = A \\lor B$ is true, learning that $A$ is false makes $B$ certain."
         },
         {
           "id": "pi-q3",
           "type": "numeric",
           "prompt": "How many free parameters does an unrestricted joint distribution over 5 binary variables have?",
           "answer": 31,
-          "points": 1
+          "points": 1,
+          "explanation": "The joint table has $2^5 = 32$ entries, and since they must sum to 1, 31 are free."
         },
         {
           "id": "pi-q4",
           "type": "numeric",
           "prompt": "A naive Bayes model has a binary class and 5 binary features. How many free parameters does it have?",
           "answer": 11,
-          "points": 1
+          "points": 1,
+          "explanation": "One parameter for $P(Y = 1)$, plus $P(X_j = 1 \\mid Y = y)$ for each of the 5 features and 2 classes: $1 + 2 \\times 5 = 11$."
         },
         {
           "id": "pi-q5",
@@ -110,7 +114,8 @@
           "prompt": "A two-state Markov chain moves from state 1 to state 2 with probability 0.1 and from state 2 to state 1 with probability 0.5. Find the stationary probability of state 1, to 4 decimal places.",
           "answer": 0.8333,
           "tolerance": 0.0002,
-          "points": 1
+          "points": 1,
+          "explanation": "At stationarity the flows balance: $0.1\\,\\pi_1 = 0.5\\,\\pi_2$. With $\\pi_1 + \\pi_2 = 1$ this gives $\\pi_1 = \\frac{0.5}{0.6} = \\frac56 \\approx 0.8333$."
         },
         {
           "id": "pi-q6",
@@ -137,7 +142,8 @@
           "answer": [
             "b"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "Each of the $T$ steps computes $\\alpha_t(j) = b_j(o_t)\\sum_i \\alpha_{t-1}(i)A_{ij}$ for all $K$ states, a $K$-term sum each, so $O(K^2)$ per step. $O(K^T)$ is the cost of summing over every hidden path directly, which the recursion avoids."
         },
         {
           "id": "pi-q7",
@@ -164,7 +170,8 @@
           "answer": [
             "c"
           ],
-          "points": 1
+          "points": 1,
+          "explanation": "On a tree each message summarises a separate subtree, so one pass toward a root and one back give exact marginals. With cycles, messages feed back into themselves, and loopy belief propagation is only an approximation that may not converge."
         }
       ]
     }
